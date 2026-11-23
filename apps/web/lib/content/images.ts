@@ -9,7 +9,7 @@ export const COVERS = {
   },
   "growth-cover": {
     src: "/images/covers/growth-cover.webp",
-    alt: "A woman reading alone by a bright window",
+    alt: "Bright, warm-toned editorial photograph in cream and tan",
   },
   "relationships-cover": {
     src: "/images/covers/relationships-cover.webp",
