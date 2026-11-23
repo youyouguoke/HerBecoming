@@ -5,6 +5,7 @@ import { usePathname } from "next/navigation";
 import { useState, useRef, useEffect } from "react";
 import { useSession, signIn, signOut } from "next-auth/react";
 import { MobileNav } from "@/components/layout/MobileNav";
+import { Logo } from "@/components/ui/Logo";
 
 const NAV = [
   { href: "/", label: "Home" },
@@ -72,15 +73,10 @@ export function SiteHeader() {
     <>
       <header className="fixed top-0 left-0 right-0 z-50 bg-surface/95 backdrop-blur-md border-b border-outline-variant">
         <div className="h-20 max-w-[1360px] mx-auto px-6 md:px-12 flex items-center justify-between">
-          {/* Logotype */}
+          {/* Logo */}
           <div className="flex items-center gap-6">
-            <Link href="/" className="flex items-center gap-3 group">
-              <span className="font-headline-md text-headline-md tracking-tight text-on-surface group-hover:text-primary transition-colors">
-                HerBecoming
-              </span>
-              <span className="hidden sm:inline-block font-label-caps text-label-caps uppercase text-on-surface-variant tracking-widest pt-1 border-l border-outline-variant pl-3">
-                Edition 2.0
-              </span>
+            <Link href="/" className="flex items-center group" aria-label="HerBecoming home">
+              <Logo variant="header" className="group-hover:opacity-80 transition-opacity" />
             </Link>
           </div>
 

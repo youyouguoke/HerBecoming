@@ -112,7 +112,6 @@ export function SiteFooter() {
         <div className="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 font-body-sm text-body-sm text-outline">
           <div>Published for the self-actualizing mind.</div>
           <div className="flex items-center gap-6 font-label-ui text-label-ui">
-            <span>Edition 2.0</span>
             <Link href="/privacy" className="hover:text-on-surface transition-colors">
               Privacy & Terms
             </Link>

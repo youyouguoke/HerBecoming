@@ -108,7 +108,7 @@ export default function Home() {
             <span className="w-1.5 h-1.5 rounded-full bg-primary" aria-hidden="true" />
             <span>A Space for Women Becoming</span>
             <span className="text-outline-variant" aria-hidden="true">•</span>
-            <span>Edition 2.0 — Intentional Living</span>
+            <span>Intentional Living</span>
           </div>
           <div className="mt-2 sm:mt-0 font-light tracking-[0.16em]">
             A Knowledge Magazine • Published Continuously
@@ -140,7 +140,7 @@ export default function Home() {
                 were never truly ours to carry.”
               </p>
               <cite className="block not-italic font-sans text-[11px] tracking-[0.22em] uppercase text-primary font-medium mt-4">
-                — Editorial Notebook, Edition 2.0
+                — Editorial Notebook
               </cite>
             </blockquote>
           </div>
@@ -169,7 +169,7 @@ export default function Home() {
         <div className="max-w-[1360px] mx-auto px-6 md:px-12 flex flex-wrap items-center justify-between gap-6 text-[11px] tracking-[0.18em] uppercase text-on-surface-variant">
           <div className="flex items-center gap-2.5">
             <span className="text-primary text-[17px] leading-none" aria-hidden="true">✦</span>
-            <span className="text-on-surface font-medium">Curated Indices: Edition 2.0</span>
+            <span className="text-on-surface font-medium">Curated Indices</span>
           </div>
           <div className="hidden md:flex items-center gap-8">
             <span>Emotional Autonomy</span>

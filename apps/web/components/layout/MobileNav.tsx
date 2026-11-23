@@ -4,6 +4,7 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useState, useEffect } from "react";
 import { useSession, signIn, signOut } from "next-auth/react";
+import { Logo } from "@/components/ui/Logo";
 
 const NAV = [
   { href: "/", label: "Home" },
@@ -62,7 +63,7 @@ export function MobileNav() {
           {/* Panel */}
           <div className="absolute top-0 right-0 h-full w-[300px] max-w-[85vw] bg-surface shadow-veil border-l border-outline-variant flex flex-col animate-slide-in">
             <div className="h-20 px-6 flex items-center justify-between border-b border-outline-variant">
-              <span className="font-headline-sm text-headline-sm text-on-surface">HerBecoming</span>
+              <Logo variant="header" width={107} />
               <button
                 aria-label="Close menu"
                 onClick={() => setOpen(false)}
