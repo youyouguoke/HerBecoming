@@ -1,0 +1,268 @@
+// HerBecoming 2.0 — Case Study library (8 entries)
+// Source: 女性成长导师·知识蒸馏全档 (00 女性成长导师·知识蒸馏.md)
+// All cases are de-identified editorial analyses distilled from the mentor's
+// documented case patterns (第六板块: 150个实战案例核心规律). No real names or
+// identifying details are used. Per PRD §4.5: fact / opinion / experience are
+// distinguished, relationships are not reduced to pure benefit calculation,
+// and no anonymous case experience is presented as verifiable fact.
+
+import type { CaseStudy } from "./types";
+
+export const CASES: CaseStudy[] = [
+  {
+    kind: "case",
+    slug: "not-locking-onto-one-option",
+    title: "When One Prospect Becomes the Whole Plan",
+    summary:
+      "A reader who invested all her emotional energy in a single dating prospect learned the documented \"tender-bid\" mindset: do not lock onto one option while nothing is committed.",
+    category: "relationships",
+    topic: "dating",
+    tags: ["Case Study", "Perspective", "Reflection"],
+    scenario:
+      "Early-stage dating anxiety caused by single-thread emotional investment.",
+    background:
+      "A reader in her late 20s was seeing one man who had not defined the relationship. She found herself checking her phone constantly, over-thinking every delayed reply, and adjusting her schedule around his availability.",
+    problem:
+      "With all emotional capital placed on one uncommitted prospect, every ambiguous signal felt existential. The documented pattern calls this locking onto a single bid (围标心态): the less committed the other side is, the more anxious and over-invested she became — which further weakened her position.",
+    actions:
+      "Following the archived case pattern on relationship positioning, she stopped treating one prospect as the plan and rebuilt a distributed social and dating life. She kept emotional investment proportional to the other side's demonstrated commitment, and let actions — not words or hope — set her level of engagement.",
+    outcome:
+      "As documented in this pattern, her anxiety dropped once her sense of options returned, and the dynamic with the original prospect shifted: she no longer pursued, and he had to show up or fade out. The case archive presents this as a recurring direction of the pattern, not a guaranteed result.",
+    analysis:
+      "From the mentor's perspective (an opinion grounded in exchange thinking), anxiety in early dating is often a structural problem: over-investment without reciprocity creates a low position, and a low position produces more anxiety. From an editorial standpoint, two cautions apply. First, 'keeping options open' is a strategy for managing one's own attachment, not a license to deceive anyone about exclusivity — honesty about expectations remains a baseline. Second, the experience reported in the archive is that distributed attention reduces anxiety; that is a useful observation, not a universal law, and some people find multi-dating itself stressful. The pattern is best read as: match your investment to demonstrated commitment.",
+    lessons: [
+      "Emotional over-investment before commitment tends to increase anxiety and decrease leverage simultaneously.",
+      "Let demonstrated actions, not verbal ambiguity, calibrate how much you invest.",
+      "A distributed social life is a stabilizer, not a game — its main function is your own steadiness.",
+      "Reducing pursuit often reveals the other person's actual level of interest.",
+    ],
+    limitations:
+      "Individual case analysis, not a universal pattern. Distilled from the mentor's case archive; outcomes are directional observations, not verified results. Not applicable where exclusivity has been explicitly agreed.",
+    readingTime: 3,
+  },
+  // source: 第六板块·案例六大分类/关系经营与定位（围标心态、不锁死一个人）+ 七大核心规律/量变对抗不确定性
+  {
+    kind: "case",
+    slug: "asking-for-investment-early",
+    title: "Words Were Plenty, Investment Wasn't",
+    summary:
+      "A reader dating a higher-earning partner used the archive's documented four-step approach to invite material investment instead of accepting endless verbal promises.",
+    category: "relationships",
+    topic: "value-reciprocity",
+    tags: ["Case Study", "Perspective", "Reflection"],
+    scenario:
+      "A committed-sounding partner who gives affection and promises but minimal tangible investment.",
+    background:
+      "A reader in her early 30s had been dating a successful man for several months. He talked about the future constantly but had made almost no concrete investment of time, effort, or money, while she contributed planning, emotional labor, and convenience on demand.",
+    problem:
+      "The relationship ran on verbal commitment with zero demonstrated investment. She feared that raising the topic would make her 'materialistic', yet quietly resented the imbalance — the documented trap of accepting language as a substitute for action (语言是目的，行动是态度).",
+    actions:
+      "Working from the archive's documented four-step investment-guidance sequence — find shared interests, build a shared vision, align emotional tone, then make the request when the other side signals willingness — she raised investment at natural moments rather than as a confrontation. The archived scripts frame the stance as: 'I can choose not to ask, but you cannot choose not to offer.' She also scaled requests upward gradually, letting small consistent responses build a habit of follow-through.",
+    outcome:
+      "In the documented pattern, partners who genuinely intended commitment responded to clear, calmly delivered requests; those who only intended low-cost companionship revealed it by deflecting. Her case followed the first path: investment began to match words, and the unspoken resentment dissolved. The archive notes the second path — exposure of hollow intent — is also a valid outcome.",
+    analysis:
+      "The mentor's core claim is an opinion presented as experience across many cases: consistent demonstrated investment is the most reliable signal of serious intent, because language is cheap and behavior is costly. Editorial perspective adds balance. A relationship is not a ledger, and counting contributions can itself corrode trust when applied to everything; the healthier reading of this pattern is about detecting systematic one-sidedness, not metering every gesture. It is also worth stating plainly: some partners are simply oblivious rather than calculating, and respond well to direct, non-strategic communication. The method documented here is one path; honest directness is a legitimate alternative.",
+    lessons: [
+      "Verbal commitment without demonstrated investment is information, not a promise.",
+      "Requests land best when timed to the other side's own signals of willingness.",
+      "Gradual escalation works better than one large, high-pressure ask.",
+      "Resentment from unspoken imbalance often costs the relationship more than the conversation would have.",
+    ],
+    limitations:
+      "Individual case analysis, not a universal pattern. The four-step sequence reflects the mentor's documented approach and opinion; direct communication may serve better in low-context relationships. Financial dynamics in relationships carry high personal impact — adapt to your own values.",
+    readingTime: 4,
+  },
+  // source: 第六板块·案例六大分类/引导付出与话术（要人先要钱、大额开口逻辑）+ 第二板块/三、引导付出的系统方法
+  {
+    kind: "case",
+    slug: "recognizing-pig-butchering-scam",
+    title: "The Online Romance That Kept Mentioning Money",
+    summary:
+      "A reader who met a warm, attentive man online recognized the documented mechanics of a 'pig-butchering' romance scam before any money moved.",
+    category: "relationships",
+    topic: "reading-behavior",
+    tags: ["Case Study", "Perspective", "Reflection"],
+    scenario:
+      "Online romantic contact that escalates quickly and gradually steers toward investment opportunities.",
+    background:
+      "A reader in her mid-30s matched with a man on a dating platform. He was attentive, messaged daily, shared photos of a comfortable life, and within weeks spoke of a shared future. Then he began mentioning a trading platform and small, profitable opportunities.",
+    problem:
+      "The warmth felt real, and doubting it felt cruel. Yet the documented signature of the pig-butchering pattern (猪猪盘) was present: accelerated emotional intimacy, an unavailable-to-meet persona, and a steady drift toward money. The conflict between evidence and emotional attachment is exactly what this scam design exploits.",
+    actions:
+      "Using the archive's fraud-prevention framework — verify identity, never move money to a platform someone introduces, and treat any romance-plus-investment combination as a red flag — she stopped responding to financial topics, asked to meet in person, and was met with excuses. She then cut contact and reported the account. No funds were lost.",
+    outcome:
+      "The documented direction of this pattern is that early recognition plus immediate disengagement is the only reliable protection; recovery after money moves is rare and slow. Her case ended at the recognition stage — blocked, reported, shaken but financially intact. The archive frames the emotional aftermath, grief over a person who likely never existed, as a real loss that deserves time and support.",
+    analysis:
+      "The mechanics of pig-butchering scams are established fact, documented by law enforcement worldwide: scripted emotional grooming, fabricated identity, and a controlled fake investment platform. The mentor's case archive contributes the experience-level observation of who tends to be targeted — people at transition points seeking serious commitment — which is a pattern across reported cases, not a judgment of victims. An editorial caution: awareness should never slide into blanket distrust of all online connection; the distinguishing features are specific (money introduction, refusal to meet, urgency and secrecy). Anyone who has sent money is a victim of organized crime and should report to police and their bank promptly, without shame.",
+    lessons: [
+      "Romance that steers toward investment opportunities follows a documented scam script — treat it as a red flag, not a coincidence.",
+      "A refusal to meet in person, early and repeatedly, is decisive evidence regardless of emotional intimacy.",
+      "Never transfer money or crypto to any platform introduced by an online contact.",
+      "Losing an online 'relationship' to a scam is a real loss; allow yourself grief and support, and report the account.",
+    ],
+    limitations:
+      "Individual case analysis, not a universal pattern. Scam mechanics are documented fact, but case outcomes are archive-level observations. If you suspect you are being scammed, prioritize safety and professional help (police, bank, platform reporting) over any relationship strategy.",
+    readingTime: 4,
+  },
+  // source: 第六板块·案例六大分类/危机处理与防骗（猪猪盘底层逻辑）
+  {
+    kind: "case",
+    slug: "exiting-low-cost-holding",
+    title: "Kept Around at Minimal Cost",
+    summary:
+      "A reader recognized she was being maintained in a 'low-cost holding' relationship — kept with just enough contact to prevent leaving, never enough to grow.",
+    category: "relationships",
+    topic: "reading-behavior",
+    tags: ["Case Study", "Perspective", "Reflection"],
+    scenario:
+      "A long, undefined relationship with minimal investment and a gradual decline in the woman's wellbeing.",
+    background:
+      "A reader in her early 30s had been seeing a man for over a year. Contact ran on his schedule: he appeared when convenient, went quiet without explanation, and framed any request for more as pressure. Meanwhile she managed logistics, moods, and availability around him.",
+    problem:
+      "The documented low-cost holding pattern (低成本持有): the partner expends the minimum — occasional warmth, intermittent contact, future-shaped talk — sufficient to keep her available, while investing nothing structural. Her own markers were deteriorating: rising anxiety, eroding self-worth, shrinking social life. The archive lists these as stop-loss signals (脾气越来越暴躁焦虑、状态越来越糟、价值越来越低、失去信任).",
+    actions:
+      "She applied the archive's stop-loss criteria honestly: a relationship in which both people decline together, or in which only one side grows, is a candidate for ending, not repairing. She named the pattern to herself, ended the arrangement without a negotiation she already knew would produce only new promises, and redirected the recovered time into work, friends, and health.",
+    outcome:
+      "The pattern's documented direction held: once the minimum-effort option was removed, the man's contact attempts stopped within weeks — confirming the investment level had been strategic, not circumstantial. Her recovery of sleep, focus, and mood was the primary positive outcome she reported; the archive treats this self-reported improvement as experience, not verified data.",
+    analysis:
+      "The mentor's framing treats relationships through an exchange lens; here that lens does surface a real dynamic — intermittent reinforcement is a well-documented mechanism for sustaining attachment at low cost. But an editorial view resists reducing this to calculation: for the man, the behavior may be ambivalence or conflict-avoidance rather than strategy, and the label matters less than her observable reality — chronic anxiety, shrinking life, one-sided effort. The ethical reading of this case is not 'play the game better' but 'trust your own deterioration signals'. A further boundary: if deterioration co-occurs with fear, monitoring, or coercion, this is no longer a strategy question but a safety question, and support resources come first.",
+    lessons: [
+      "Intermittent warmth at minimal cost is a maintenance behavior, not a foundation.",
+      "Your own trajectory — anxiety, shrinking life, eroding confidence — is the most honest diagnostic available.",
+      "Ending without negotiating against empty promises preserves energy for actual recovery.",
+      "A partner's effort after you leave, or its absence, is clarifying information.",
+    ],
+    limitations:
+      "Individual case analysis, not a universal pattern. Deterioration signals can also indicate issues unrelated to the relationship (including health and mental health); assessment by a professional is a valid step before any major decision.",
+    readingTime: 4,
+  },
+  // source: 第六板块·案例六大分类/危机处理与防骗（低成本持有应对、PUA应对）+ 第二板块/四、关系危机处理（及时止损的信号）
+  {
+    kind: "case",
+    slug: "no-contact-and-position",
+    title: "She Tried No-Contact to Win Him Back",
+    summary:
+      "A reader learned the archive's core rule before using silence as a strategy: no-contact only works from a position of strength — otherwise it simply completes the breakup.",
+    category: "relationships",
+    topic: "crisis-stop-loss",
+    tags: ["Case Study", "Perspective", "Reflection"],
+    scenario:
+      "Using withdrawal of contact as a tactic to reverse a breakup or a fading relationship.",
+    background:
+      "A reader in her late 20s had been progressively de-prioritized by her boyfriend: shorter replies, cancelled plans, visible effort going elsewhere. Friends advised her to 'go no-contact — he'll come running.' She was tempted, but the relationship had clearly already cooled on his side.",
+    problem:
+      "Silence is not neutral; its effect depends on position. The archive's documented rule (位置决定策略) is that no-contact works only when the woman holds high position on both axes — practical (事实层面高位) and emotional (情感层面高位). From low position, silence removes the last thread of connection and accelerates the ending she feared.",
+    actions:
+      "Instead of deploying silence as a tactic, she assessed honestly: he held practical high ground (she pursued, he withdrew), and emotional high ground (he was less attached). The documented conclusion for this configuration is that withdrawal-as-strategy is misapplied. She chose instead to accept the direction of the relationship, stop pursuing, and redirect energy — using distance for her own recovery rather than as a lever on him.",
+    outcome:
+      "The archive's pattern held: where position is low, tactical withdrawal functions as confirmation, and the relationship ended quietly. Her decision to frame the distance as self-recovery rather than strategy meant the same behavior served a different, reliable purpose — restoring sleep, focus, and self-respect. The archive notes that where position is genuinely high, no-contact can reset a dynamic; it is a conditional tool, not a universal one.",
+    analysis:
+      "The mentor's positional analysis is presented as experience across cases and aligns with a plain observation: tactics cannot substitute for the underlying balance of attachment. Editorial balance adds two points. First, the deeper issue is rarely the tactic but the asymmetry itself — no script repairs a one-sided attachment; only the attachment, or the acceptance of it, can. Second, modern relationship literature widely debates no-contact, often framing it primarily as a boundary for healing rather than a retrieval technique — the archive's conditional framing is actually consistent with that healthier reading. Treating distance as self-care rather than leverage is the version of this pattern least likely to cause harm.",
+    lessons: [
+      "Assess position honestly before choosing any withdrawal tactic; the same action lands differently from different positions.",
+      "Silence from a low position reads as absence, not as strength.",
+      "Distance serves two different purposes — retrieval and recovery — and only the second is under your control.",
+      "Rebuilding your own life is the reliable component of any post-relationship strategy.",
+    ],
+    limitations:
+      "Individual case analysis, not a universal pattern. 'Position' is the mentor's analytical frame, an opinionated lens rather than a measurable fact. If a relationship involves shared children, finances, or safety concerns, no-contact may be impossible or inappropriate — seek situational guidance.",
+    readingTime: 4,
+  },
+  // source: 七大核心规律/位置决定策略 + 第二板块/四、关系危机处理（断联的正确使用）
+  {
+    kind: "case",
+    slug: "reframing-a-weakness",
+    title: "Turning the Shortcoming Into the Sentence",
+    summary:
+      "A reader stuck on one perceived flaw learned the archive's cognitive technique: re-narrate the shortcoming until it reads as an advantage — a reframe, not a denial.",
+    category: "growth",
+    topic: "self-worth",
+    tags: ["Case Study", "Perspective", "Reflection"],
+    scenario:
+      "Self-limitation caused by a fixed negative narrative about one personal trait.",
+    background:
+      "A reader in her early 30s believed her non-prestigious background disqualified her in professional and dating contexts. She filtered every opportunity through this belief, preemptively declining rooms she assumed would reject her.",
+    problem:
+      "A single unexamined narrative was setting her ceiling. The documented pattern (把短板重新造句变优势) observes that most 'flaws' are narrated, not factual: the same trait, placed in a different sentence, reads as strength — unconventional background becomes independent path; careful becomes rigorous; quiet becomes observant.",
+    actions:
+      "Following the archive's reframing method (转念思维), she audited her self-descriptions and rewrote each one twice: once as neutral fact, once as framed advantage. She then tested the reframes behaviorally — speaking about her background as a differentiated path in interviews and introductions — rather than merely repeating affirmations.",
+    outcome:
+      "The documented direction of this pattern is that behavioral use of a reframe, not the reframe alone, produces change: her interview performance and social confidence shifted within months, and she reported being evaluated on her actual work. The archive presents this as a recurring case experience; it is not a controlled result and does not imply every environment rewards the same framing.",
+    analysis:
+      "Reframing has genuine support beyond the mentor's archive: cognitive-behavioral practice treats narrative distance from harsh self-labels as an established technique, so this sits closer to shared experience with mainstream psychology than to the mentor's more opinionated claims elsewhere. The editorial caution is precision: a reframe is a different lens on real facts, not a denial of them, and a frame that contradicts observable reality collapses under pressure. Used honestly — 'my path was different, and it taught me X' — it changes how others read the same facts. Used dishonestly, it becomes bravado that perceptive people discount. The distinction between fact (what happened), interpretation (what it means), and presentation (how you tell it) is the entire technique.",
+    lessons: [
+      "Identify the fixed sentence you repeat about yourself; it is a choice of wording, not a fact.",
+      "Rewrite the trait as neutral fact first, then as framed strength — test both against reality.",
+      "Reframes only work when acted on; behavior is what makes a new narrative believable to others.",
+      "A frame that contradicts observable facts will fail under scrutiny; honesty is the constraint that makes reframing durable.",
+    ],
+    limitations:
+      "Individual case analysis, not a universal pattern. Reframing is a self-narrative technique, not a substitute for building actual skill or addressing real gaps. Persistent negative self-narratives that resist reframing may benefit from professional support.",
+    readingTime: 3,
+  },
+  // source: 第六板块·案例六大分类/认知提升与心态（把短板重新造句变优势、转念思维）
+  {
+    kind: "case",
+    slug: "selling-what-you-know",
+    title: "The Skill Was Already There; the Money Wasn't",
+    summary:
+      "A reader with a marketable skill kept waiting to feel 'ready' — until the archive's principle of doing the work closest to money, and selling before feeling ready, broke the stall.",
+    category: "career",
+    topic: "business",
+    tags: ["Case Study", "Perspective", "Reflection"],
+    scenario:
+      "Monetizing an existing skill through small, direct offers instead of endless preparation.",
+    background:
+      "A reader in her late 20s had solid skills in visual design but earned only a salary. For two years she planned a side business — courses taken, branding drafted, website half-built — while never making a single offer to a real customer.",
+    problem:
+      "Preparation had become the project. The documented pattern identifies two blockers she exhibited: wanting the result of being an earner without the discomfort of selling (想赚钱 vs 想有钱), and treating information and skill gaps as reasons to wait rather than as the product itself — the archive's information-gap principle (信息差是搞钱的第一性原理) holds that what you know that others don't is itself sellable.",
+    actions:
+      "Applying the documented sequence — do the work closest to money first (做离钱最近的事), sell before you feel ready (先卖出去再说), run a small closed loop before scaling — she packaged one concrete offer from skills she already had (presentation cleanup for small business owners), priced it modestly, and pitched ten people directly. Delivery was figured out per-client, not in advance.",
+    outcome:
+      "Per the documented pattern, the first sales were clumsy but real; within months repeat clients and referrals replaced cold outreach, and the small closed loop gave her pricing and positioning data no course could have. The archive frames the turning point as the first offer, not the first revenue milestone — once selling started, learning velocity jumped. Outcomes beyond that are individual and not guaranteed.",
+    analysis:
+      "The strongest element of this pattern is consistent with mainstream entrepreneurship experience: customer contact beats preparation, and small loops teach faster than big plans. Two editorial qualifications matter. First, 'sell before you're ready' applies to service offers where delivery risk is manageable; for regulated, safety-relevant, or high-stakes work, competence gates come first — the archive's own principle of credibility (承诺必须兑现) implies as much. Second, the information-gap framing can slide into overvaluing trivial knowledge; durable advantage usually comes from skill depth plus distribution, not secrecy. Read charitably, the case teaches a bias for contact with reality over preparation theater.",
+    lessons: [
+      "Distinguish wanting to 'be someone who earns' from being willing to sell — the second is the actual bottleneck.",
+      "Package what you already know into one concrete, priced offer before building anything else.",
+      "Small closed loops beat big launches: ten real customers teach more than a year of preparation.",
+      "Raise prices and scope only after the loop runs and referrals appear.",
+    ],
+    limitations:
+      "Individual case analysis, not a universal pattern. Not applicable where licensing, safety, or professional standards gate the work. Income outcomes vary widely; this case describes a mechanism, not an earnings promise.",
+    readingTime: 3,
+  },
+  // source: 第六板块·案例六大分类/事业成长与自我经营（做离钱最近的事、信息差赚钱）+ 第三板块/一、搞钱思维的核心认知
+  {
+    kind: "case",
+    slug: "upward-networking-without-begging",
+    title: "Standing in the Room Without Shrinking",
+    summary:
+      "A reader who froze around accomplished people applied the archive's upward-social rules: contribute first, enter through common ground, deepen through distinctive value — and let self-presentation catch up with reality.",
+    category: "career",
+    topic: "upward-networking",
+    tags: ["Case Study", "Perspective", "Reflection"],
+    scenario:
+      "Building genuine connections with more accomplished people without flattery, begging, or pretense.",
+    background:
+      "A reader in her early 30s, newly promoted into an industry where her peers were older and better connected, avoided events because she felt like an impostor. When she did attend, she either over-talked nervously or stood silently at the edge — and came home convinced networking was not for her.",
+    problem:
+      "The documented obstacle is not lack of access but posture: entering higher rooms with a beggar's or spectator's stance (紧绷感、穷酸感), which reads as either neediness or invisibility. The archive's counter-principle is that accomplished people are approached constantly by takers, and respond to the rare person who is calm, prepared, and contributory.",
+    actions:
+      "Using the documented rules — give before you ask (先付出后索取), enter circles through genuine common ground (以共性入圈), deepen through a distinctive, useful strength (以个性深交), and hold self-presentation slightly ahead of current reality without lying (Fake it until you make it as posture, not fabrication) — she prepared one substantive contribution for each event (an introduction, a data point, a solved small problem), asked questions instead of pitching herself, and followed up by being useful rather than by requesting anything.",
+    outcome:
+      "The documented direction of this pattern: within a year she had a small network of senior contacts who knew her for a specific competence, and opportunities began arriving as referrals rather than applications. The archive emphasizes that upward networking rarely pays immediately — its documented function is visibility into where value flows (让你知道钱在哪儿), not instant transactions. Her self-reported shift from dread to calm is treated as case experience, not a guaranteed trajectory.",
+    analysis:
+      "Reciprocity-first networking is the pattern here with the broadest support outside the mentor's archive — it matches mainstream professional-community practice, which is why this case sits closer to shared experience than to the archive's more contested opinions. Editorial cautions: 'fake it till you make it' must be strictly bounded — posture, preparation, and presentation can be upgraded, claims cannot be fabricated without eventual cost, and the archive's own credibility principle (不轻易承诺，承诺必须兑现) is the binding constraint. There is also a values boundary worth naming: instrumentalizing every relationship as a channel corrodes the very trust the strategy depends on; the documented version works because contribution is real, not performed.",
+    lessons: [
+      "Posture, not access, is usually the bottleneck: prepared, calm contribution beats both flattery and silence.",
+      "Give something real before asking for anything — introductions, information, solved small problems.",
+      "Enter circles through genuine common ground; be remembered for one specific competence.",
+      "Let self-presentation lead reality by a step, never by a fabrication.",
+    ],
+    limitations:
+      "Individual case analysis, not a universal pattern. Network effects compound slowly and depend on industry, seniority, and sustained contribution. Where power differences are extreme, boundaries and professional norms deserve priority over any networking strategy.",
+    readingTime: 4,
+  },
+  // source: 第三板块/三、向上社交策略 + 第六板块·案例六大分类/事业成长与自我经营
+];

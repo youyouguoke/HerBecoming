@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Script from "next/script";
-import { Playfair_Display, DM_Sans } from "next/font/google";
+import { Playfair_Display, Manrope } from "next/font/google";
 import { AuthProvider } from "@/components/providers/AuthProvider";
-import { GlobalHeader } from "@/components/ui/GlobalHeader";
+import { AppChrome } from "@/components/layout/AppChrome";
 import { I18nProvider } from "@/components/providers/I18nProvider";
 import { ChatHeaderActionsProvider } from "@/components/chat/ChatHeaderActionsProvider";
 import { PageWrapper } from "./PageWrapper";
@@ -15,20 +15,20 @@ const playfair = Playfair_Display({
   weight: ["400", "500", "600", "700"],
 });
 
-const dmSans = DM_Sans({
+const manrope = Manrope({
   subsets: ["latin"],
-  variable: "--font-dm-sans",
+  variable: "--font-manrope",
   display: "swap",
-  weight: ["400", "500", "700"],
+  weight: ["300", "400", "500", "600", "700"],
 });
 
 export const metadata: Metadata = {
   title: {
-    default: "HerBecoming — AI Mentor for Career, Relationship & Life Decisions",
+    default: "HerBecoming — Women's Growth & Knowledge Platform",
     template: "%s | HerBecoming",
   },
   description:
-    "Talk through real decisions about work, relationships, and who you're becoming. HerBecoming is an AI mentor that helps you think clearly — not just chat.",
+    "A knowledge magazine and practice platform for women's growth: self-awareness, relationships, career and wealth, conversation scripts, real-life cases, and A Mentor — an AI guide grounded in the platform's editorial knowledge.",
   metadataBase: new URL("https://herbecoming.app"),
   alternates: {
     canonical: "/",
@@ -74,8 +74,27 @@ export default function RootLayout({
 }: Readonly<{
   children: React.ReactNode;
 }>) {
+  const siteSchema = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        name: "HerBecoming",
+        url: "https://herbecoming.app",
+        description:
+          "A knowledge magazine and practice platform for women's growth: cognition, relationships, career and wealth, with conversation scripts, real-life cases and A Mentor.",
+      },
+      {
+        "@type": "Organization",
+        name: "HerBecoming",
+        url: "https://herbecoming.app",
+        logo: "https://herbecoming.app/apple-touch-icon.png",
+      },
+    ],
+  };
+
   return (
-    <html lang="en" className={`${playfair.variable} ${dmSans.variable}`}>
+    <html lang="en" className={`${playfair.variable} ${manrope.variable}`}>
       <head>
         <Script
           defer
@@ -90,11 +109,15 @@ export default function RootLayout({
           strategy="afterInteractive"
         />
       </head>
-      <body className="antialiased bg-background text-on-background flex flex-col min-h-screen">
+      <body className="antialiased bg-surface text-on-surface flex flex-col min-h-screen">
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }}
+        />
         <AuthProvider>
           <I18nProvider>
             <ChatHeaderActionsProvider>
-              <GlobalHeader />
+              <AppChrome />
               <PageWrapper>
                 {children}
               </PageWrapper>

@@ -1,0 +1,435 @@
+// HerBecoming 2.0 — knowledge magazine articles (English editorial)
+// Source: 女性成长导师·知识蒸馏全档 (00 女性成长导师·知识蒸馏.md)
+// Editorial rules per 03 UIUX Spec §7.2: every article preserves the mentor's
+// original viewpoint with attribution, contextualizes absolute claims, and
+// separates perspective from fact. No fabricated data, research, or quotes.
+
+import type { Article } from "./types";
+
+const AUTHOR = { name: "HerBecoming Editorial", role: "Editorial Team" } as const;
+const PUBLISHED = "2026-11-23";
+
+export const ARTICLES: Article[] = [
+  // ---------------------------------------------------------------------------
+  // source: 第一板块 认知觉醒 / 二、强势文化 vs 弱势文化 + 三、思维转变路径 + 四、实操方法
+  {
+    kind: "article",
+    slug: "strong-vs-fragile-mindset",
+    title: "Strong Culture, Fragile Culture: The Mindset That Quietly Shapes a Life",
+    subtitle:
+      "The mentor's most foundational distinction — two operating systems for how the world responds to you, and where the edges of that lens actually lie.",
+    summary:
+      "A distilled reading of the strong-versus-fragile culture framework, the twelve mindset shifts it prescribes, and how to apply them without turning them into a new dogma.",
+    category: "growth",
+    topic: "strong-weak-mindset",
+    tags: ["Perspective", "Framework"],
+    cover: "art-self-awareness",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 8,
+    takeaways: [
+      "The source framework divides mindsets into 'fragile culture' (waiting to be saved, emotional decisions, claiming) and 'strong culture' (exchange thinking, self-reliance, reason over mood).",
+      "Twelve named shifts — from claiming to exchanging, from chasing to attracting, from external validation to inner confidence — form the mentor's core curriculum.",
+      "配得感 (the felt sense of deserving) matters, but the source itself pairs it with focused skill-building; confidence without competence is bravado.",
+      "Environment is treated as destiny-adjacent: the mentor prescribes changing rooms, cities, and circles as deliberately as changing habits.",
+    ],
+    sections: [
+      {
+        heading: "Two Operating Systems for One World",
+        body: `The source document opens its cognition chapter with a deliberately uncomfortable binary: what it calls 弱势文化 (fragile culture) versus 强势文化 (strong culture). Fragile culture, in the mentor's account, is the water most of us swim in: dependence on the moral expectations of stronger people, hope for a savior, decisions driven by feeling, and relationships built on claiming rather than giving. It is, the document notes pointedly, easy to learn and easy to spread — which is exactly why it stays popular.
+
+Strong culture is described as the inverse and far rarer: following the actual laws of how things work, treating exchange rather than sentiment as the basis of relationship, letting reason lead while emotion serves as a tool, and accepting that strengthening yourself is the only durable solution to your problems. The mentor goes further than most readers will be comfortable with: what decides a life, she argues, is not education or skill but 文化属性 — the cultural programming absorbed from the people around you since childhood, a kind of herd effect.
+
+We present this as a lens, not as social science. The strong/fragile distinction is a heuristic — a sharpening tool for self-observation, not a peer-reviewed theory of class or personality. Used well, it asks a useful question: where in my life am I waiting to be chosen, and where am I doing the choosing? Used badly, it becomes a new cage, with 'strong' as a performance to maintain. The document's own remedy points elsewhere: change your inputs, and the operating system updates on its own.`,
+        insight: `"顺应别人的人性，对抗自己的人性，你就能超越大部分人。" — Go along with other people's human nature; go against your own, and you will pass most people. (Source: 认知觉醒 / 底层认知 · 3)`,
+      },
+      {
+        heading: "Twelve Shifts, One Direction",
+        body: `What keeps the framework from staying abstract is the document's list of twelve concrete mindset transitions. Read them in sequence, a pattern emerges: nearly every shift moves agency inward. Claiming thinking becomes exchange thinking — before asking a higher-value person for anything, first let them benefit. Consumer thinking becomes investor thinking; the student who collects certificates becomes the person who solves real problems. Black-and-white moralizing gives way to a gray-zone, human-nature perspective. Resentment is converted into fuel. Chasing becomes attracting. Nostalgia for what no longer fits becomes the willingness to discard and update.
+
+Two of the twelve deserve special attention because they run against the loudest self-help clichés. The first replaces frantic wanting — 用力过猛 — with devotion to something you genuinely love, on the theory that desperation reads as low value while absorption reads as magnetism. The second reframes kindness: not from doormat to cruel, but from unstrategized goodness to goodness with edges, the kind that can say no and mean it.
+
+None of these are meant as overnight conversions. The document presents them as a path, and its own practical section assumes years, not weekends.`,
+      },
+      {
+        heading: "The Permission Slip: 配得感",
+        body: `The single most quoted line in the cognition chapter is about deserving: 你别管我行不行,我觉得自己行,我就能得到 — "Never mind whether I'm capable; if I believe I'm worthy, I can obtain it." The mentor names this 配得感, the felt sense of being entitled to good things, and frames it as the precondition for receiving anything at all. Her diagnosis is sharp: the fragile mindset waits for conditions to be met before daring to want; the strong mindset moves first and lets conditions catch up.
+
+Here the editorial balancing matters most, because this is the claim most likely to be misread as magical thinking. The document itself supplies the corrective. In the same chapter's practical methods, the mentor prescribes years of focused depth in one skill — 选定一个技能专注深耕,变专业后降维打击 — and describes self-confidence as something built *through* focus, not before it. In other words: the felt sense of deserving and the accumulation of competence are a loop, each feeding the other. Confidence opens the door to attempts; attempts build the evidence that sustains confidence.
+
+A useful way to hold the original claim, then: act as if you are worthy while doing the work that makes you worthy. The first without the second is performance; the second without the first often never begins.`,
+      },
+      {
+        heading: "From Insight to Environment",
+        body: `The chapter's practical methods make one thing unmistakable: this philosophy is environmental before it is motivational. Clean your surroundings — distance yourself from energy-draining people, stop being a free emotional dumping ground, discard old objects and stale relationships. Change jobs, cities, circles if they are pulling you down. The mentor treats 圈子 (your circle) as a second genome: your origins may script your first twenty years, she writes, but your circle scripts everything after.
+
+Two of her tactical rules reward attention. The 打蚊子法则 — the mosquito-swatting rule — says: when something triggers urgency, do not move. Pause, observe, learn the pattern, and choose your timing; most 'emergencies' dissolve under watching. And the 主场 rule: identify the arena where you can be the protagonist, set the rules, and build authority there, even if you must fake it until it is true.
+
+We close with the same caution we opened with. A line like 强者无情绪 — "the strong have no emotions" — is a memorable exaggeration, and the document elsewhere contradicts it by calling emotion a *tool*, which presupposes feeling it. Read the chapter as a set of levers to pull under pressure, not as a demand to become a machine. The goal the mentor actually names is warmer than her rhetoric: a woman who likes herself more every year, lit from within rather than reflected off other people's approval.`,
+      },
+    ],
+    practicalApplication: `This week, run one pass of the twelve-shift audit. Pick the single transition that stings most — claiming to exchange, chasing to attracting, validation-seeking to confidence-building — and write down one concrete behavior that belongs to the strong-culture side of that shift. Then make one environmental edit, however small: leave one draining group chat, decline one obligation you accepted out of guilt, or spend one hour in the skill you have chosen to deepen. Repeat weekly; the document's own logic says the mindset follows the behavior, not the reverse.`,
+    reflectionQuestions: [
+      "Where in your life are you still waiting to be chosen — and what would 'choosing yourself' look like there this month?",
+      "Which of the twelve shifts feels least true for you, and what evidence from your own experience supports or contradicts it?",
+      "Whose voices set the culture you currently live by, and do you still consent to those voices?",
+    ],
+    relatedScripts: ["defining-your-own-role", "if-you-leave-i-wont-cling"],
+    relatedCases: ["reframing-a-weakness"],
+    relatedInsights: ["attitude-follows-perceived-strength", "anxiety-dissolves-into-specifics"],
+    relatedArticles: ["emotional-stability", "career-leverage"],
+  },
+
+  // ---------------------------------------------------------------------------
+  // source: 第一板块 认知觉醒 / 五、情绪管理方法 + 第五板块 金句精华库/情绪管理与心态
+  {
+    kind: "article",
+    slug: "emotional-stability",
+    title: "Emotional Stability Is a Practice, Not a Personality",
+    subtitle:
+      "On 情绪稳定, 反内耗, and the mentor's most practical idea: the antidote to anxiety is specificity.",
+    summary:
+      "The source's emotion-management chapter treats calm not as a temperament you inherit but as a discipline you train — through focus, concrete thinking, and deliberate desensitization.",
+    category: "growth",
+    topic: "emotional-wellbeing",
+    tags: ["Practical Guide", "Perspective"],
+    cover: "art-emotional-wellbeing",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 7,
+    takeaways: [
+      "The source frames emotional stability (情绪稳定) as a top-tier discipline: able to hold things inside, hold words back, and stay level at both highs and lows.",
+      "反内耗 (anti-internal-friction) has a precise definition: focus on your own affairs, stop trying to change anyone else, and redirect rumination into goals.",
+      "焦虑的反义词是具体 — the antidote to anxiety is specificity: sort every worry into 'doesn't matter,' 'no solution,' or 'can act.'",
+      "The mentor's 钝感 (deliberate thick skin) is a trainable skill, not a trait — and it pairs, in her own text, with treating hardship as practice rather than verdict.",
+    ],
+    sections: [
+      {
+        heading: "Calm as Craft, Not Temperament",
+        body: `The document states its standard plainly: 情绪稳定是顶级修养 — emotional stability is a top-tier form of self-cultivation. The phrasing matters. The mentor does not say emotional stability is a gift or a temperament; she ranks it among cultivated arts, alongside any other discipline that takes repetition. Her working definition is bracingly concrete: 心里藏得住事,嘴上忍得住话 — able to keep things inside the heart and hold words back on the tongue; unmoved at the high points, uncrushed at the low ones.
+
+This is worth pausing on, because much contemporary culture sells the opposite: that authenticity means saying everything, immediately, at full volume. The mentor's counter-claim is that untransmitted emotion is not suppression but storage — material that can be spent later, at a chosen moment, toward a chosen end. Elsewhere she sharpens this into a power analysis: people are easiest to use when they are emotional; therefore, the more emotional the other party becomes, the calmer you should become.
+
+We would soften one implied edge: stability practiced as armor can curdle into distance, and a life with no expressed feeling is not the goal the rest of her system points toward — her relationship chapters, after all, prize the skillful *use* of warmth. The discipline is about timing and sovereignty, not about becoming unreadable to the people you love.`,
+        insight: `"人只有在情绪化时才更容易被利用。对方越情绪化,我们就应该越淡定。" — People are easiest to take advantage of precisely when they are emotional; the more emotional the other side becomes, the steadier we should be. (Source: 认知觉醒 / 情绪管理 · 金句)`,
+      },
+      {
+        heading: "Ending the Internal Tug-of-War",
+        body: `The chapter's anti-rumination prescription, 反内耗, is almost suspiciously simple: focus on your own affairs and stop managing other people's. Its most quoted line gives the mechanism: 内耗的本质是你没有在思考目标,你在思考爱 — the essence of internal friction is that you are not thinking about your goal, you are thinking about love (or approval, or belonging). Rumination, in this framing, is misdirected computation — the mind chewing on relationships when it was built for problems.
+
+Two corollaries follow. The first: do not try to change anyone. The document is absolute here, and while "never influence anyone" would be an overreading — her own relationship work is full of skillful influence — the intended boundary is about *emotional dependency*: stop spending your inner budget on minds you do not control. The second corollary is about energy hygiene: people are contagious. Distance yourself from those who drain you, and when a frequency feels wrong, disengage quickly — the document calls this the 烂苹果 effect, one rotten apple softening the whole drawer.
+
+As an editorial note: if rumination is chronic and heavy, the mentor's reframe is a genuine tool but not a substitute for support — friendship, community, or professional care. Her own system elsewhere treats suffering as a training ground; no training ground requires going it alone.`,
+      },
+      {
+        heading: "Concrete Over Anxious",
+        body: `The most practically original idea in the chapter is a single aphorism: 焦虑的反义词是具体 — the antonym of anxiety is the concrete. The mentor's method follows directly. Take any diffuse anxiety and force it through a three-way sort: 没关系 (it doesn't actually matter), 没办法 (there is genuinely nothing to be done), or 能解决 (there is something to do — in which case the only remaining question is what, today, and for how long). Most anxieties, she observes, dissolve on contact with the first two bins, and the third converts the remainder into a task list.
+
+She pairs this with a training regimen for the sensitivity itself: 钝感与厚脸皮 — cultivated dullness and thick skin. Do not fear embarrassment; stop auditing yourself through other people's imagined evaluations; stop the internal self-PUA. The document treats fear of disapproval as a muscle that atrophies with deliberate exposure: take the small social risk, survive the small awkwardness, and the next one costs less. The same chapter adds a body-level anchor that modern readers will recognize as broadly sound: 精神内守 — attention turned inward, watching the breath and the body until the nervous system settles, borrowing the old phrase 恬淡虚无,真气从之.
+
+Anxiety, in this system, is not an enemy to be crushed but a signal to be translated — and translation is a skill.`,
+      },
+      {
+        heading: "Hardship as Practice, Not Verdict",
+        body: `The chapter's closing move is its most philosophical: 苦难即道场 — hardship is the training ground. Money trouble, marriage trouble, friction with people: each is a pass-fail course. Passing, the document says, is called awakening; failing is called calamity. The same spirit appears in the quotes library: 一切发生必有利于我 — everything that happens works in my favor, a line the mentor wields not as optimism but as a reframe command: find the usable angle in whatever arrived.
+
+A balanced reading matters here, because this is the section where the source's absolutism is most costly if swallowed whole. Reframing works for setbacks that are real but survivable; it becomes toxic positivity when applied to genuine harm that deserves anger, protection, or exit. The mentor's own crisis-handling chapters assume that women will, at times, walk away from things — which requires first acknowledging that something was wrong. Suffering-as-practice is the second move, not the first. Name the thing accurately, decide what it costs you, act — and only then ask what it taught you.
+
+The full arc of the chapter, then: stability is trained, rumination is redirected, anxiety is specified, hardship is metabolized. None of it requires a serene disposition — only repetition.`,
+      },
+    ],
+    practicalApplication: `Try the three-bin sort tonight. Write down every worry currently looping in your head, then force each into one of three columns: "doesn't matter," "nothing to be done," or "can act." For every item in the third column, write the single smallest physical action and a time tomorrow when you will do it. For one week, close each day by moving one worry out of column three through action. The mentor's claim — that most anxiety is unstructured, not unsolvable — is cheap to test.`,
+    reflectionQuestions: [
+      "Which of your recurring worries have you never actually sorted into 'matters / unfixable / actionable' — and which bin would they land in?",
+      "Where are you spending inner budget trying to change someone who has shown no sign of wanting to change?",
+      "What is your current relationship with embarrassment — and what small, survivable awkwardness could you deliberately choose this week to train the muscle?",
+    ],
+    relatedScripts: ["stepping-back-with-love", "unkept-promises"],
+    relatedCases: ["no-contact-and-position"],
+    relatedInsights: ["emotional-stability-as-discipline", "anxiety-dissolves-into-specifics"],
+    relatedArticles: ["strong-vs-fragile-mindset", "healthy-boundaries-in-love"],
+  },
+
+  // ---------------------------------------------------------------------------
+  // source: 第二板块 关系智慧 / 一、关系核心认知(18条铁律) + 五、关系经营核心理论
+  {
+    kind: "article",
+    slug: "relationships-as-exchange",
+    title: "Relationships Run on Exchange: Reading the Mentor's Hardest Truth",
+    subtitle:
+      "Eighteen 'iron rules' and seven governing theories — a clear-eyed anatomy of what sustains relationships, and what that lens can and cannot see.",
+    summary:
+      "The relationship chapter's central claim is that all relationships are, at bottom, exchange. This article presents that framework faithfully, then maps its boundaries — where exchange explains everything, and where it explains too little.",
+    category: "relationships",
+    topic: "relationship-fundamentals",
+    tags: ["Perspective", "Framework"],
+    cover: "art-relationship-basics",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 9,
+    takeaways: [
+      "The source's first iron rule: the essence of every relationship is exchange — there are no eternal relationships, only eternal interests.",
+      "Longevity tracks perceived value matching, not depth of feeling; the document treats 价值匹配度 as the load-bearing variable.",
+      "Rules (立规则) protect both parties; the document attributes most relationship collapse to substituting sentiment for structure.",
+      "Loyalty is treated as conditional — adults hold their bottom line after weighing cost, not because of moral pressure.",
+      "The balanced use of this lens: as inoculation against manipulation and over-investment, not as a license for coldness.",
+    ],
+    sections: [
+      {
+        heading: "Exchange Is the Undercurrent",
+        body: `The relationship chapter does not ease you in. Its first iron rule states: 一切感情的本质都是为了利益 — the essence of all affection is interest. No eternal relationships, only eternal interests. Rule four adds the mechanism: how far a relationship travels depends not on how deep the feeling is but on 价值匹配度 — the degree of value match between the two people. Any relationship whose long-term value falls out of balance, the document says flatly, ends in rupture.
+
+Before dismissing this as cynicism, it is worth noticing what the framework is *for*. The mentor's archive was distilled from thousands of live consultation cases, many involving women who had over-invested, over-given, and been discarded. For that audience, the exchange lens is corrective medicine: a way to see that unilateral devotion does not purchase devotion back, that 对一个人越好越容易换来背叛 — the better you treat someone one-sidedly, the more likely gratitude curdles into entitlement.
+
+We keep the original claim and its attribution, per our editorial standard, while noting its boundary: exchange describes the floor of most relationships remarkably well — who shows up, who stays, who leaves — but it under-describes the ceiling. The moments people cite as the best of their lives often involve exactly the non-transactional: loyalty that cost something, generosity with no ledger. The mentor's own text smuggles this back in through the back door — her ideal relationship is one where both people 彼此成就, build each other up.`,
+        insight: `"关系的本质是交换。" — The essence of relationship is exchange. "没有永恒的关系,只有永恒的利益。" — There are no eternal relationships, only eternal interests. (Source: 关系智慧 / 关系核心认知 · 铁律 1)`,
+      },
+      {
+        heading: "Rules Protect Everyone",
+        body: `Iron rule nine is the chapter's most quietly radical: 立规则是保护双方利益 — establishing rules protects both parties' interests. The document's diagnosis of most relationship collapse is structural, not emotional: people use talk about feelings (谈感情) as a substitute for agreed rules, and then act shocked when ambiguity is exploited. Its 会员制逻辑 — membership logic — follows: a relationship at stage one gets stage-one benefits; commitment, access, and sacrifice scale with verified investment, not with hope.
+
+This principle generalizes far beyond romance, which is why we place it near the center of the framework. Any recurring relationship — business partners, family, close friendships — benefits from the question the document implies: what are the actual rules here, and did we ever agree on them, or have we been running on assumptions and resentment? Rules, in this framing, are not the death of warmth but its container; the mentor notes that relationships without reciprocal exchange slowly drain, 有互换就是补,没有互换就是耗 — with mutual exchange the account is replenished, without it the account is drawn down.
+
+A fair boundary on the boundary-setting: rules work where both parties can negotiate them. Where power is wildly unequal — a junior employee, a dependent partner — "just set rules" understates the risk. The document elsewhere handles this with its positioning theory, to which we turn next.`,
+      },
+      {
+        heading: "Position, Perception, and Reciprocity",
+        body: `Rules six and seventeen form the framework's spine. Rule six: how others treat you depends on your strength and perceived value — people admire the strong and test the weak; when you are strong, even offhand remarks land as wisdom, and when you are weak, even correct ones get picked apart. The seven theories at the chapter's end supply the dynamics: 高低位理论 (high-low position) says early-stage relationships follow objective position — who supports whom — while deeper ones follow emotional position, where the one who has invested more sits lower.
+
+Two further laws complete the machinery. 沉没成本定律 — the sunk-cost law — argues that investment binds: someone who has committed time, effort, and money becomes harder to walk away from. 预期管理定律 — expectation management — warns that wrong expectations produce wrong emotions produce distorted actions; set expectations from present facts, not from hoped-for futures.
+
+The editorial caution is the same one we attached to 配得感 in the mindset article: perceived value is real in its consequences but is not the same as human worth. A person at a low point in life is not worth less; they are *read* as worth less, by a reading that the document both describes and teaches its readers to exploit. Use the reading to protect yourself; be careful about becoming the reader.`,
+      },
+      {
+        heading: "Loyalty Without Fairy Tales",
+        body: `The chapter's most quoted rule is its bleakest: 没有绝对忠诚 — there is no absolute loyalty. Whether a partner stays faithful, the document argues, depends on four resources: time, space, money, and energy — and on whether the cost of betrayal exceeds its price. The accompanying line is pure mentor: 成年人不会因为道德压迫而不出轨,他只会在衡量了成本之后觉得划不来而守住自己的底线 — adults do not abstain because of moral pressure; they abstain after weighing the cost and finding it not worth it.
+
+Weigh this claim carefully, because it is the one most likely to be either swallowed whole or rejected whole — and both errors cost. As a description of *risk management*, it is shrewd: people are more faithful in environments where betrayal is expensive, attention is present, and the relationship keeps delivering value. As a *complete theory of human beings*, it fails; plenty of people stay from identity, faith, attachment, or plain decency, not arithmetic. The document itself holds both: its prescription for the woman reading is 过情关 — passing the emotional gate: knowing clearly that no one can mentally manipulate you or create lasting physical dependence in you.
+
+That final idea is, we would argue, the real payload. Whether or not the cynicism about others is accurate, the freedom from *needing* it to be false is worth having. A relationship chosen without desperation is the only kind in which the exchange framework ever stops being load-bearing.`,
+      },
+    ],
+    practicalApplication: `Audit one important relationship this week against three questions from the framework: (1) What is actually being exchanged here — time, money, care, access, energy — and is the flow reciprocal or one-directional? (2) What rules exist, and were they ever explicitly agreed, or merely assumed? Name one rule you want and raise it. (3) What expectations am I holding that current facts do not support? Downgrade one expectation to match reality, and notice whether your emotional state stabilizes. The goal is not to ledger-ize love; it is to find the one leak you have been pretending not to see.`,
+    reflectionQuestions: [
+      "In your closest relationship, what is exchanged — and when did you last check whether the exchange is mutual?",
+      "Which of the eighteen iron rules do you instinctively resist, and what does that resistance protect?",
+      "Where are you holding expectations that present facts stopped supporting months ago?",
+    ],
+    relatedScripts: ["giving-vs-asking", "spending-shows-love"],
+    relatedCases: ["asking-for-investment-early", "exiting-low-cost-holding"],
+    relatedInsights: ["relationships-run-on-exchange", "value-is-signaled-not-self-declared"],
+    relatedArticles: ["healthy-boundaries-in-love"],
+  },
+
+  // ---------------------------------------------------------------------------
+  // source: 第二板块 关系智慧 / 四、关系危机处理 + 第一板块 认知觉醒 / 四、实操方法(建立边界)
+  {
+    kind: "article",
+    slug: "healthy-boundaries-in-love",
+    title: "Boundaries, Exit Signs, and the Dignity of Not Explaining",
+    subtitle:
+      "The mentor's crisis-handling chapter: how to set rules before warmth, read the signals that say leave, and exit without self-destruction.",
+    summary:
+      "From 先小人后君子 to the stop-loss signals of a dying relationship — a practical guide to boundaries that protect both people, and to leaving without losing yourself.",
+    category: "relationships",
+    topic: "boundaries",
+    tags: ["Practical Guide", "Framework"],
+    cover: "art-boundaries",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 8,
+    takeaways: [
+      "The source's boundary method is 先小人后君子 — be the 'villain' first: establish cool, clear rules before offering warmth, so warmth lands as generosity rather than default.",
+      "Stop-loss signals are concrete: rising irritability and anxiety, worsening state, falling self-worth, lost trust, mutual suspicion and internal friction.",
+      "The document treats adult dignity as brevity: non-reply is refusal, answering beside the point is reluctance to tell the truth, and over-explaining weakens your position.",
+      "Accepting departure is framed as clarity, not failure: someone leaving usually means they no longer need you — which says nothing about your worth.",
+    ],
+    sections: [
+      {
+        heading: "Rules Before Warmth",
+        body: `The document's boundary formula has a deliberately provocative name: 先小人后君子 — be the petty person first, the gentleman second. The sequence is the substance. When entering any consequential relationship, the mentor prescribes establishing the rules while you are still cool-headed and slightly distant: what you will and will not accept, what costs what, what behavior ends things. Only after the rules are standing do you add warmth. The psychology is sound for the framework's own logic: generosity that was always going to be there is read as the baseline and exploited; generosity that follows structure is read as a gift.
+
+Rule-setting, in her system, is not hostile. Iron rule nine in the relationship chapter states the protective function plainly: 立规则是保护双方利益 — rules protect both parties. Ambiguity is not kindness; it is a loan both sides will eventually call in. A partner who knows exactly where the lines are spends no energy testing them, and a partner who tests them anyway has given you information cheaply.
+
+The editorial boundary: 先小人后君子 works in relationships where both parties have real exit options and roughly comparable leverage. Where there is a large power gap, rules set coldly can simply be overridden. The document's own remedy is the wider framework — build your value and alternatives until your rules have weight — which is a slower answer but a more honest one than any script.`,
+        insight: `"先小人后君子。" — Be the petty person first, the gentleman second: establish the rules while you are still cool, then add warmth on top of structure. (Source: 认知觉醒 / 实操方法 · 3)`,
+      },
+      {
+        heading: "The Signals That Say Leave",
+        body: `The crisis-handling chapter opens not with tactics but with a checklist of stop-loss signals: 脾气越来越暴躁焦虑 — temper growing more irritable and anxious; 状态越来越糟 — your overall condition worsening; 价值越来越低 — your sense of your own value falling; 失去信任,没有安全感 — trust gone, security gone; 互相猜疑内耗 — mutual suspicion and internal friction. The document's summary sentence is worth quoting exactly: 好的感情一定彼此成就,一起堕落就止损 — a good relationship necessarily builds both people up; if you are decaying together, cut the loss.
+
+Notice what the list measures: not the other person's crimes, but your own trajectory. The mentor does not ask "did they cheat" as the primary question; she asks what the relationship is doing to your nervous system, your self-regard, your direction. This is a more robust diagnostic than the dramatic-event test, because decay usually arrives quietly — a slow drop in sleep quality, a slow rise in self-doubt, a slow narrowing of your world — long before any single provable offense.
+
+As a balance: every long relationship contains rough stretches, and the checklist cannot tell you which stretch is weather and which is climate. The distinguishing question the document implies is directional — is this rough patch moving us toward mutual building or mutual decline? Trends, not snapshots.`,
+      },
+      {
+        heading: "The Dignity of Not Explaining",
+        body: `Few sections of the source are as quoted as its rules of adult dignity. 不回复就是拒绝 — no reply is a refusal. 答非所问就是不想说真话 — answering beside the question means not wanting to tell the truth. 沉默就是拒绝 — silence is a refusal. 忽冷忽热就是你偶尔有点用但又不是很有用 — hot-and-cold means you are occasionally somewhat useful, but not very. And the command that follows: 别解释 — do not explain. The more you explain, the document says, the weaker your presence becomes, and the more openings you hand others to pick at.
+
+There is real craft here, and it deserves fair statement. Explanation, in the mentor's analysis, is rarely information transfer; it is usually a bid for approval or a bid to reverse a decision the other party has already made. Neither bid works. The person who has decided to leave does not stay for your closing argument, and the person testing your boundaries reads your justification as negotiability. Brevity — a closed door, a short sentence, a change of subject — is the only register that cannot be argued with.
+
+The balanced view, which the document's own relationship-maintenance sections support: inside a healthy, ongoing relationship, silence is not a tool but a toxin, and explanation is not weakness but maintenance. These rules are for exits, tests, and boundary violations — the moments when words have stopped being currency. Used inside a good relationship, they will corrode it. Know which room you are in.`,
+      },
+      {
+        heading: "Walking Away Whole",
+        body: `The chapter's philosophy of departure rests on one reframe: 别人离开不是你做错什么,是他不再需要你了 — someone leaving is not evidence you did something wrong; it is evidence they no longer need you. Need, the document insists, is the engine of most attachment; when the need moves, the attachment moves. Internalizing this is presented as liberation — from the audit, from the apology tour, from the reconstruction of every mistake you might have made.
+
+Its most famous line handles betrayal with the same unsentimental register: 男人就像一张钞票,掉到地上沾到了狗屎,捡不捡,取决于他是美元,还是索马里币 — a man is like a banknote that fell on dog excrement; whether you pick it up depends on whether it is a dollar or Somali shillings. The point, beneath the shock phrasing, is a genuine decision principle: betrayal does not automatically end a relationship; value does. Rebuild where the underlying relationship is worth rebuilding; discard where it is not — and make the call on worth, not on pride or on sunk time.
+
+We add the editorial note this framing earns: a relationship's "denomination" is not only its financial value, and a reader who prices only money will reproduce the same error in reverse. Count also what the relationship does to your health, your growth, your other bonds. The mentor's wider system — 彼此成就 as the test — already contains that fuller ledger.`,
+      },
+    ],
+    practicalApplication: `Run the stop-loss checklist against your current closest relationship this week, scoring each signal from zero (absent) to three (severe): rising irritability, worsening overall state, falling self-worth, lost trust, lost security, mutual suspicion. If the total surprises you upward, do not act on the surprise — act on the highest-scoring item. Name it to yourself precisely, then decide whether it is weather (a phase with a cause and an end) or climate (a trend with a direction). If it is climate, apply the document's next rule: quiet, brief, no over-explanation.`,
+    reflectionQuestions: [
+      "Which of your rules have you never actually stated out loud — and what do you predict would happen if you did?",
+      "Looking at your last relationship's end: which of the six stop-loss signals were visible six months before the ending?",
+      "Where in your life are you still explaining to someone who has already decided? What would brevity cost you, and what might it buy?",
+    ],
+    relatedScripts: ["declining-an-expensive-gift", "if-you-leave-i-wont-cling"],
+    relatedCases: ["exiting-low-cost-holding", "not-locking-onto-one-option"],
+    relatedInsights: ["know-when-to-cut-losses", "value-is-signaled-not-self-declared"],
+    relatedArticles: ["relationships-as-exchange", "emotional-stability"],
+  },
+
+  // ---------------------------------------------------------------------------
+  // source: 第三板块 事业成长 / 一、搞钱思维的核心认知 + 二、财富积累的具体方法
+  {
+    kind: "article",
+    slug: "wealth-mindset",
+    title: "Money Follows Value: The Career Chapter's Core Economics",
+    subtitle:
+      "On exchange, position, and leverage — why the mentor says the person staring at money never makes any.",
+    summary:
+      "The wealth chapter distilled: earning is exchange, position decides price, poverty is an outcome of systems rather than a verdict on character, and the long game beats the fast one.",
+    category: "career",
+    topic: "wealth-mindset",
+    tags: ["Perspective", "Framework", "Practical Guide"],
+    cover: "art-wealth-mindset",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 8,
+    takeaways: [
+      "赚钱的本质是交换和买卖 — earning is exchange: you are paid for solving problems, and the person staring at money rarely makes it while the person doing the work does.",
+      "位置决定价值 — position decides value: the same stone sells for twenty at a market and two thousand outside an antique shop.",
+      "The highest-leverage move is converting single-sale time into multiply-sale assets — having your own 生产资料 (means of production).",
+      "穷 is framed as a 果 — an outcome of thinking, habits, and disposition — which makes it changeable, not a life sentence.",
+      "Wealth compounds through systems and relationships long before it shows up as income; 钱不是慢慢赚出来的.",
+    ],
+    sections: [
+      {
+        heading: "Earning Is Exchange",
+        body: `The career chapter opens by refusing the most common framing of money. 赚钱的本质是交换和买卖 — the essence of earning is exchange, buying and selling; you are paid because you solve a problem or provide value for someone. From this follows the chapter's most quoted inversion: the person who stares at money does not earn it, and the person who concentrates on doing the thing well finds money arriving as a byproduct. 钱不是你追来的,而是被你吸引来的 — money is not chased down; it is attracted.
+
+For readers raised on salary thinking, the sharper version of the same point is rule three: convert single-sale time into multiply-sale time. A job sells the same eight hours once, every day, forever. A film, a course, a product, a system — each is built once and sold without end. The document names the underlying asset with Marxist vocabulary worn smooth by use: 生产资料, the means of production. The advice is not to quit and make content; it is to notice which of your hours are being sold once and to begin, however slowly, building something that sells twice.
+
+The balanced frame: exchange-thinking explains earned income well and inherited or rent-extracted wealth poorly, and "just build assets" underestimates the risk-bearing it requires. But as a daily lens — what problem did I solve today, for whom, and did anyone pay for it — it is bracingly clarifying.`,
+        insight: `"盯着钱的人赚不到钱,把事做好的人钱自然来。" — The person who stares at money cannot earn it; the person who does the work well finds money arriving on its own. (Source: 事业成长 / 搞钱思维 · 1)`,
+      },
+      {
+        heading: "Position Decides Price",
+        body: `The chapter's most teachable image is a stone. The same rock sells for twenty at a street market and two thousand outside an antique shop: 位置决定价值 — position determines value. The corollary stings: 最辛苦的人赚钱最少 — the hardest-working people earn the least, because effort is priced where it is performed, and most effort is performed in low-priced positions. Sweat is abundant; positioned sweat is not.
+
+This principle extends in every direction the document cares about. Geography is position — the same skills command different prices in different cities, which is why the mentor lists 换城市 among her legitimate life edits. Niche is position. Platform is position. Even social positioning is position: a later section of the same chapter notes that recognition from people without purchasing power is worth nothing, while a single introduction from the right room can redirect a career. None of this negates skill; it says skill is multiplied or divided by where it stands.
+
+We note the boundary carefully, because this lens can curdle into contempt for honest low-position work. Position is partly choice and partly inheritance; not everyone can or should relocate, and a society where only positioned effort is valued is a worse society. The practical takeaway stands anyway: audit your position before you double your effort. Effort in the wrong market is a treadmill.`,
+      },
+      {
+        heading: "Poverty as Outcome, Not Verdict",
+        body: `The chapter's most absolute claim — and the one requiring the most careful editorial handling — is rule four: 穷是一种果. Poverty, in the mentor's framing, is a fruit: the result of thinking, cognition, mindset, character, and habits compounded over years. 想脱贫,必须和以往的认知、习惯、天性对着干 — to escape it, you must actively fight your former cognition, habits, and nature. She adds a first principle for the doing: 信息差是搞钱的第一性原理 — information asymmetry is the first principle of making money; treat the search for information gaps as daily as breathing and eating.
+
+Stated as the mentor states it, this is a psychology of total self-responsibility. Its power is real: it returns agency to the person in the mirror and forbids the comfort of a fixed verdict. Its danger is equally real: it slides easily into blame — of oneself, and worse, of the poor — and it underweights structure, luck, health, and starting conditions, which the mentor elsewhere acknowledges when she treats 出身 as scripting a life's first twenty years. We keep both. The frame is medicine for a specific patient: the able, healthy, connected reader who has quietly concluded that her situation is permanent. It is not a theory of why poverty exists.
+
+The practical half of the chapter reinforces the agency reading: 不要等万事俱备,先做了再说 — do not wait for perfect conditions; successful people are forced onto the stage with the ducks still unherded. 先卖出去再说 — sell it first, learn as you deliver. Imperfect motion beats perfect waiting, because only motion generates the feedback that improvement requires.`,
+      },
+      {
+        heading: "The Long Game and the Lever",
+        body: `The chapter closes by correcting the timeline most people imagine. 钱不是慢慢赚出来的 — money is not earned slowly, year by year; it is what happens after years of relationship-building, cognition-building, and skill-building converge at a point, and one opportunity is seized for a large result. 赚长远的钱 — earn long-money, not fast money: build the system and the customer base early; the explosion comes at a node, not along a slope. The mentor's metaphor is agricultural: 农耕逻辑 — farming logic — over 游牧思维 — nomad logic; plant, tend, harvest, in that order, resisting the游牧 urge to wander to the next patch whenever this one looks slow.
+
+Two instruments complete the kit. The first is 敢于做取舍 — the courage to choose: every decision asks only two questions — what do I actually want, and what can I give up for it? 纠结等于慢性自杀 — endless deliberation is slow suicide; the document's action rule (treated fully in the companion method on decision-making) is to decide by moving. The second is 杠杆 — leverage: external levers of trend and city, internal levers of network, repeat-purchase products, team, and technology. Find the lever rather than the extra shift.
+
+None of this is fast, and the document does not pretend otherwise. Its promise is directional: the person who stops selling hours once, starts standing in better positions, and builds things that sell twice is playing a different game — one whose scoreboard becomes visible only after years.`,
+      },
+    ],
+    practicalApplication: `This week, do three audits the chapter implies. First, the position audit: list where your current income comes from and honestly name the market that prices it — would the same skill earn more in a different niche, platform, or city? Second, the single-sale audit: count your weekly hours and mark which are sold once; pick the smallest viable piece of work that could be sold twice and give it two hours this week. Third, the two-question audit on your largest current indecision: write what you actually want, write what you are willing to give up for it, and if both answers are real, act within seven days.`,
+    reflectionQuestions: [
+      "Where are you working twice as hard to avoid the risk of changing position?",
+      "Which of your hours are sold once, and what would the smallest 'sold-twice' version of your work look like?",
+      "What are you currently 'waiting until ready' on — and what would selling it first actually cost you?",
+    ],
+    relatedScripts: ["working-with-benefactors"],
+    relatedCases: ["selling-what-you-know", "asking-for-investment-early"],
+    relatedInsights: ["earn-by-solving-sell-time-once", "give-first-in-upward-relationships"],
+    relatedArticles: ["career-leverage"],
+  },
+
+  // ---------------------------------------------------------------------------
+  // source: 第三板块 事业成长 / 三、向上社交策略 + 四、个人品牌与价值提升 + 五、精力管理与效率 + 六、事业经营原则
+  {
+    kind: "article",
+    slug: "career-leverage",
+    title: "Beyond Hard Work: Upward Circles, Personal Brand, and Energy Economics",
+    subtitle:
+      "The career chapter's second movement — where growth actually comes from when effort stops being the bottleneck.",
+    summary:
+      "Once effort is table stakes, the source says, careers are built through the rooms you enter, the brand you broadcast, the energy you protect, and decisions made by moving.",
+    category: "career",
+    topic: "career-growth",
+    tags: ["Practical Guide", "Framework"],
+    cover: "art-career-growth",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 8,
+    takeaways: [
+      "向上社交而非向下炫耀 — socialize upward, not downward: the same dinner compounds differently depending on the table.",
+      "With people of higher position: give first, never poach, carry gratitude in your language — and let uniqueness, not flattery, deepen the bond.",
+      "Speaking well is the lowest-cost marketing; a personal brand is built on content with value, emotional texture, and shareability.",
+      "精力管理比时间管理更重要 — energy management beats time management; focus over frequency, and sleep as the base layer.",
+      "行动推动决策 — decisions are made by moving: set the action standard, and make the choice correct rather than waiting to find the correct choice.",
+    ],
+    sections: [
+      {
+        heading: "Climb Sideways First: Upward Socializing",
+        body: `The career chapter's social section opens with a rule of direction: 向上社交而非向下炫耀 — socialize upward, not downward. Do not take the homecoming-tour mindset to your old circle to display how far you have come; the same evening, spent at a better table, compounds. The section's most quoted line states the return with unusual honesty: 向上社交不一定能让你马上挣到钱,但它可以让你知道钱在哪儿 — upward socializing may not earn you money immediately, but it shows you where the money is. Information about opportunity, in this framing, flows through rooms before it flows through job boards.
+
+The etiquette the document prescribes runs against the grain of anxious ambition. With people of higher position: do not take first — give first; do not poach their clients; never treat access as owed; and keep gratitude explicit in your language. The underlying principle is 去功利化的无痕社交 — de-mercantilized, traceless socializing: be of service to everyone as a baseline disposition, so that no single relationship carries the visible weight of an ask. Entry is by common ground — a shared origin, industry, interest — but depth is by individuality: 以共性入圈,以个性深交. You enter the room on what you share; you stay in it on what only you bring.
+
+The editorial caveat, given the framework's own exchange theory: giving-first works as a long game only if you protect yourself from becoming a utility. The document assumes a reader building her own base in parallel — which its brand and value sections supply.`,
+      },
+      {
+        heading: "A Brand, Not a Billboard",
+        body: `The personal-brand section begins with the cheapest asset in the kit: 把话说好是营销自己最低成本的方式 — speaking well is the lowest-cost form of marketing yourself. Its formula: content with genuine value, emotional texture, and social transmissibility. The mentor's blunt corollary — 会造梦的人就能赚到钱 — those who can build dreams for others can earn, names the emotional function of all branding: not information but aspiration, a picture of a life the audience wants to enter.
+
+Her most concrete advice concerns the modern shop window, the social feed: roughly thirty percent presence, fifty percent substance — accumulated experience and forward-looking thinking — and twenty percent daily life; more soft presence than hard selling. Around this she builds the differentiation strategy: compete on multiple dimensions — appearance, horizon, cognition, craft — but ultimately 聚焦最长板, focus the longest board. A brand is not a well-rounded person; it is one unmistakable strength, visible from a distance.
+
+Two notes of context per our editorial standard. First, the document's famous Fake it until you make it is presented here as aesthetic — when the shell becomes beautiful, vitality follows — which is at best half true; shells without substance collapse on contact, and the same chapter's insistence on real skill and kept promises is the necessary counterweight. Second, 被没有购买力的人认可毫无意义 — recognition from people without purchasing power means nothing — is a market statement, not a human one. A brand has a market; a person has a life. Confusing the two is the section's principal risk.`,
+        insight: `"不是找到正确的选项,而是让选择变正确。" — It is not about finding the correct option; it is about making your choice correct. (Source: 事业成长 / 事业经营原则 · 6)`,
+      },
+      {
+        heading: "Energy Is the Real Currency",
+        body: `The efficiency section re-prices the resource most planning systems treat as scarce. 精力管理比时间管理更重要 — managing energy matters more than managing time; the hours exist, but only some of them are spendable, and the spender must be funded. Its base layer is almost comically unfashionable: 睡足觉是能量来源 — adequate sleep is the energy source. Life is a marathon, the document notes, and the under-slept run at low frequency and underperform everywhere at once.
+
+Above the base sit three disciplines. 聚焦而非高频 — focus, not frequency: outcomes are set by intensity and depth, not by repetition; one profound hour outperforms five shallow ones. 延迟满足 — delay gratification: high-value, high-return work requires sediment and accumulation, and the appetite for instant results is precisely what the farming-logic section of the wealth article warns against. And 破除焦虑,拥抱松弛 — dissolve anxiety, embrace slack — with the now-familiar tool: anxiety's antonym is the concrete; a vague dread becomes a task list the moment it is specified.
+
+We flag the cultural context for balance: the document was distilled from a creator-economy mentor whose clientele skews toward self-employed women, for whom energy genuinely is the production input. A salaried parent of small children may find "protect your energy" read as one more demand. The portable core is smaller and sturdier: name your two or three highest-value hours, defend them for your highest-value work, and treat sleep as infrastructure rather than indulgence.`,
+      },
+      {
+        heading: "Decide by Moving",
+        body: `The career chapter's closing principle resolves the analysis-paralysis its own abundance of strategy could induce. 行动推动决策 — action drives decision. The document's formulation: do not search for the right option; set an action standard or metric for the other party or for the situation — if the results meet the standard, advance; if not, withdraw. 不是找到正确的选项,而是让选择变正确 — the task is not to find the correct choice but to make the choice correct. Waiting for certainty, in this logic, is itself a decision — usually the most expensive one, since it spends the only non-renewable input: the time in which compounding could have happened.
+
+The principle appears everywhere once seen. Selling before you feel ready is action-driven decision; so is the two-question choice rule from the wealth article (what do I want, what will I give up); so is the mentor's pricing doctrine that price filters the customer base — you do not find your market by thinking, you find it by quoting and watching. Even the social section assumes it: access to better rooms begins with showing up in them imperfectly.
+
+As the career block's summary, then: effort buys admission; position multiplies it; rooms redirect it; brands broadcast it; energy funds it; and decisions about all of the above are made by moving, not by waiting to see the whole board. The document's final career advice is also its first — 强大自己是解决问题的唯一出路 — with the word "strong" now carrying its full, unsentimental, practical weight.`,
+      },
+    ],
+    practicalApplication: `Choose one room, one broadcast, one energy rule, and one decision. Room: identify the single gathering, community, or person one tier above your current circle and engineer one genuine contribution into it this month — help first, ask nothing. Broadcast: publish one piece of substantive thinking in your field, weighted toward value rather than promotion. Energy: name your two best hours and defend them for your highest-value work, plus a fixed sleep floor. Decision: take the stalled choice, write the action standard that would settle it, and act on whatever the next seven days reveal.`,
+    reflectionQuestions: [
+      "Which room is one tier above yours right now, and what could you genuinely contribute there before asking for anything?",
+      "What is your single longest board — and are your daily hours actually stacked behind it?",
+      "Which decision are you currently treating as a search for the right option when it could be treated as an experiment to make one option right?",
+    ],
+    relatedScripts: ["working-with-benefactors"],
+    relatedCases: ["upward-networking-without-begging", "selling-what-you-know"],
+    relatedInsights: ["earn-by-solving-sell-time-once", "value-is-signaled-not-self-declared"],
+    relatedArticles: ["wealth-mindset", "strong-vs-fragile-mindset"],
+  },
+];

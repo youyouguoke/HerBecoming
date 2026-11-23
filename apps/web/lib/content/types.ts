@@ -4,6 +4,8 @@
 // attribution, contextualize absolute claims, separate opinion from fact,
 // never fabricate data. Cases are de-identified and framed as analysis.
 
+import type { CoverKey } from "./images";
+
 export type CategoryKey = "growth" | "relationships" | "career" | "toolkit";
 
 export interface ContentMeta {
@@ -26,7 +28,7 @@ export interface ArticleSection {
 export interface Article extends ContentMeta {
   kind: "article";
   subtitle: string;
-  cover: string; // image key from lib/content/images.ts
+  cover: CoverKey; // image key from lib/content/images.ts
   author: { name: string; role: string };
   publishedAt: string; // ISO date
   readingTime: number; // minutes

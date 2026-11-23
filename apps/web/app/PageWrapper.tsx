@@ -2,7 +2,7 @@
 
 import { usePathname } from "next/navigation";
 import { ReactNode } from "react";
-import { Footer } from "@/components/ui/Footer";
+import { SiteFooter } from "@/components/layout/SiteFooter";
 
 interface PageWrapperProps {
   children: ReactNode;
@@ -15,7 +15,7 @@ export function PageWrapper({ children }: PageWrapperProps) {
   return (
     <>
       {children}
-      {!isChat && <Footer />}
+      {!isChat && <SiteFooter />}
     </>
   );
 }
