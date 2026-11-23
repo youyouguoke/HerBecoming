@@ -156,10 +156,6 @@ export default function Home() {
                 className="object-cover grayscale-[15%] contrast-[105%] hover:scale-[1.01] transition-transform duration-700 ease-out"
               />
             </div>
-            <div className="pt-4 flex items-baseline justify-between text-[11px] tracking-[0.14em] text-on-surface-variant uppercase">
-              <span>Inquiry N° 042 — Solitude</span>
-              <span className="font-editorial italic normal-case text-[13px]">The Archive</span>
-            </div>
           </div>
         </div>
       </section>
