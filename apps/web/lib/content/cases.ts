@@ -108,9 +108,9 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "exiting-low-cost-holding",
-    title: "Kept Around at Minimal Cost",
+    title: "Reading a One-Sided Relationship: Effort, Anxiety, and the Exit",
     summary:
-      "A reader recognized she was being maintained in a 'low-cost holding' relationship — kept with just enough contact to prevent leaving, never enough to grow.",
+      "A reader came to see that intermittent warmth and minimal investment were maintaining the relationship without building it — and chose to trust her own deterioration signals over renewed promises.",
     category: "relationships",
     topic: "reading-behavior",
     tags: ["Case Study", "Perspective", "Reflection"],
@@ -119,13 +119,13 @@ export const CASES: CaseStudy[] = [
     background:
       "A reader in her early 30s had been seeing a man for over a year. Contact ran on his schedule: he appeared when convenient, went quiet without explanation, and framed any request for more as pressure. Meanwhile she managed logistics, moods, and availability around him.",
     problem:
-      "The documented low-cost holding pattern (低成本持有): the partner expends the minimum — occasional warmth, intermittent contact, future-shaped talk — sufficient to keep her available, while investing nothing structural. Her own markers were deteriorating: rising anxiety, eroding self-worth, shrinking social life. The archive lists these as stop-loss signals (脾气越来越暴躁焦虑、状态越来越糟、价值越来越低、失去信任).",
+      "In the archive's exchange-based framing this configuration is called 'low-cost holding' (低成本持有): the claim that a partner may expend the minimum — occasional warmth, intermittent contact, future-shaped talk — sufficient to keep someone available while investing nothing structural. Whether or not one accepts that framing, her own markers were deteriorating: rising anxiety, eroding self-worth, shrinking social life. The archive lists such deterioration as a stop-loss signal (脾气越来越暴躁焦虑、状态越来越糟、价值越来越低、失去信任).",
     actions:
       "She applied the archive's stop-loss criteria honestly: a relationship in which both people decline together, or in which only one side grows, is a candidate for ending, not repairing. She named the pattern to herself, ended the arrangement without a negotiation she already knew would produce only new promises, and redirected the recovered time into work, friends, and health.",
     outcome:
-      "The pattern's documented direction held: once the minimum-effort option was removed, the man's contact attempts stopped within weeks — confirming the investment level had been strategic, not circumstantial. Her recovery of sleep, focus, and mood was the primary positive outcome she reported; the archive treats this self-reported improvement as experience, not verified data.",
+      "Once the minimum-effort option was removed, the man's contact attempts stopped within weeks — a sequence consistent with strategic minimal investment, though no one can verify another person's motives. Her recovery of sleep, focus, and mood was the primary positive outcome she reported; the archive treats this self-reported improvement as experience, not verified data.",
     analysis:
-      "The mentor's framing treats relationships through an exchange lens; here that lens does surface a real dynamic — intermittent reinforcement is a well-documented mechanism for sustaining attachment at low cost. But an editorial view resists reducing this to calculation: for the man, the behavior may be ambivalence or conflict-avoidance rather than strategy, and the label matters less than her observable reality — chronic anxiety, shrinking life, one-sided effort. The ethical reading of this case is not 'play the game better' but 'trust your own deterioration signals'. A further boundary: if deterioration co-occurs with fear, monitoring, or coercion, this is no longer a strategy question but a safety question, and support resources come first.",
+      "The mentor's framing treats relationships through an exchange lens; here that lens does surface a real dynamic — intermittent reinforcement is a well-documented mechanism for sustaining attachment at low cost. But an editorial view resists reducing this to calculation: for the man, the behavior may be ambivalence or conflict-avoidance rather than strategy, and the label matters less than her observable reality — chronic anxiety, shrinking life, one-sided effort. The ethical reading of this case is not 'play the game better' but 'trust your own deterioration signals'. HerBecoming does not present exit decisions as moves in a contest; leaving here was an act of self-respect, not a tactic. A further boundary: if deterioration co-occurs with fear, monitoring, or coercion, this is no longer a strategy question but a safety question, and support resources come first.",
     lessons: [
       "Intermittent warmth at minimal cost is a maintenance behavior, not a foundation.",
       "Your own trajectory — anxiety, shrinking life, eroding confidence — is the most honest diagnostic available.",
@@ -140,28 +140,28 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "no-contact-and-position",
-    title: "She Tried No-Contact to Win Him Back",
+    title: "Silence After a Breakup: Recovery, Not Leverage",
     summary:
-      "A reader learned the archive's core rule before using silence as a strategy: no-contact only works from a position of strength — otherwise it simply completes the breakup.",
+      "A reader weighed her friends' advice to use silence to win back a fading relationship. The archive's rule of thumb claims withdrawal 'works' only from a position of strength — a contested framing. The more reliable distinction is simpler: distance used for recovery serves you; distance used as leverage depends on the other person.",
     category: "relationships",
     topic: "crisis-stop-loss",
     tags: ["Case Study", "Perspective", "Reflection"],
     scenario:
-      "Using withdrawal of contact as a tactic to reverse a breakup or a fading relationship.",
+      "The temptation to use withdrawal of contact as a tactic to reverse a breakup or a fading relationship — and the difference between leverage and recovery.",
     background:
       "A reader in her late 20s had been progressively de-prioritized by her boyfriend: shorter replies, cancelled plans, visible effort going elsewhere. Friends advised her to 'go no-contact — he'll come running.' She was tempted, but the relationship had clearly already cooled on his side.",
     problem:
-      "Silence is not neutral; its effect depends on position. The archive's documented rule (位置决定策略) is that no-contact works only when the woman holds high position on both axes — practical (事实层面高位) and emotional (情感层面高位). From low position, silence removes the last thread of connection and accelerates the ending she feared.",
+      "Silence is not neutral in its effects, whatever the intention. In the archive's exchange-based framing (位置决定策略 — 'position determines strategy'), no-contact is claimed to 'work' only when the woman holds high position on both axes — practical (事实层面高位) and emotional (情感层面高位). From low position, the framing predicts, silence removes the last thread of connection and accelerates the ending she feared. This is the mentor's analytical lens — an opinionated frame, not a measured fact.",
     actions:
-      "Instead of deploying silence as a tactic, she assessed honestly: he held practical high ground (she pursued, he withdrew), and emotional high ground (he was less attached). The documented conclusion for this configuration is that withdrawal-as-strategy is misapplied. She chose instead to accept the direction of the relationship, stop pursuing, and redirect energy — using distance for her own recovery rather than as a lever on him.",
+      "Instead of deploying silence as a tactic, she assessed honestly: he held practical high ground (she pursued, he withdrew), and emotional high ground (he was less attached). Under the archive's own framing, withdrawal-as-strategy was misapplied in her situation. She chose instead to accept the direction of the relationship, stop pursuing, and redirect energy — using distance for her own recovery rather than as a lever on him.",
     outcome:
-      "The archive's pattern held: where position is low, tactical withdrawal functions as confirmation, and the relationship ended quietly. Her decision to frame the distance as self-recovery rather than strategy meant the same behavior served a different, reliable purpose — restoring sleep, focus, and self-respect. The archive notes that where position is genuinely high, no-contact can reset a dynamic; it is a conditional tool, not a universal one.",
+      "What followed matched the framing's prediction: where attachment is one-sided, tactical withdrawal functions as confirmation, and the relationship ended quietly. Her decision to frame the distance as self-recovery rather than strategy meant the same behavior served a different, reliable purpose — restoring sleep, focus, and self-respect. The archive notes that where position is genuinely high, no-contact can reset a dynamic; it is a conditional tool, not a universal one — and its endorsed use is protection, never punishment or testing.",
     analysis:
-      "The mentor's positional analysis is presented as experience across cases and aligns with a plain observation: tactics cannot substitute for the underlying balance of attachment. Editorial balance adds two points. First, the deeper issue is rarely the tactic but the asymmetry itself — no script repairs a one-sided attachment; only the attachment, or the acceptance of it, can. Second, modern relationship literature widely debates no-contact, often framing it primarily as a boundary for healing rather than a retrieval technique — the archive's conditional framing is actually consistent with that healthier reading. Treating distance as self-care rather than leverage is the version of this pattern least likely to cause harm.",
+      "The mentor's positional analysis is presented as experience across cases and aligns with a plain observation: tactics cannot substitute for the underlying balance of attachment. Editorial balance adds two points. First, the deeper issue is rarely the tactic but the asymmetry itself — no script repairs a one-sided attachment; only the attachment, or the acceptance of it, can. Second, modern relationship literature widely debates no-contact, often framing it primarily as a boundary for healing rather than a retrieval technique — the archive's conditional framing is actually consistent with that healthier reading. HerBecoming does not recommend silence as a standard technique for building healthy relationships; treating distance as self-care rather than leverage is the only version of this pattern the editorial line endorses.",
     lessons: [
-      "Assess position honestly before choosing any withdrawal tactic; the same action lands differently from different positions.",
-      "Silence from a low position reads as absence, not as strength.",
-      "Distance serves two different purposes — retrieval and recovery — and only the second is under your control.",
+      "Tactics whose effect depends on the other person's attachment put the outcome outside your control.",
+      "Silence meant to pressure someone often reads simply as absence — and can accelerate the ending.",
+      "Distance serves two different purposes — leverage and recovery — and only the second is under your control.",
       "Rebuilding your own life is the reliable component of any post-relationship strategy.",
     ],
     limitations:

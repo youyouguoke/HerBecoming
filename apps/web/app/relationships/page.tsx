@@ -51,9 +51,9 @@ export default function RelationshipsPage() {
         pillarTitle: "Four Dimensions of Relational Inquiry",
         pillarNote:
           "Structured frameworks designed to replace reactive habits with conscious presence and rigorous emotional self-regard.",
-        featuredSlug: "relationships-as-exchange",
+        featuredSlug: "healthy-boundaries-in-love",
         featuredEyebrow: "Lead Monograph",
-        featuredBadge: "Foundational Essay",
+        featuredBadge: "Cover Essay",
         featuredLayout: "image-wide",
         gridEyebrow: "The Reading Room",
         gridTitle: "Latest Perspectives",

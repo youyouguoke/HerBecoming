@@ -530,6 +530,11 @@ export function ColumnLanding({
                 Anonymized, editorially reviewed dilemmas from the archive — how the frameworks
                 translate into living practice.
               </p>
+              <p className="mt-4 text-[13px] text-on-surface-variant leading-relaxed border-l-2 border-outline-variant pl-4">
+                Each case is one person&apos;s documented situation, read through the archive&apos;s
+                perspective with an editorial counterweight. Cases are discussions of experience —
+                not universal rules, and not prescriptions for how relationships should be run.
+              </p>
             </div>
             <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16">
               {config.caseSlugs.map((slug) => {
@@ -563,7 +568,7 @@ export function ColumnLanding({
                     </div>
                     <div className="mt-auto pt-4 border-t border-outline-variant/40 flex items-center justify-between gap-4">
                       <span className="text-label-caps font-label-caps uppercase text-tertiary tracking-widest">
-                        {c.outcome.split(".")[0]}
+                        Individual case — not a universal pattern
                       </span>
                       <TextLink href={`/toolkit/cases/${c.slug}`}>Read Complete Case Analysis</TextLink>
                     </div>
