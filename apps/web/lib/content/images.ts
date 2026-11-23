@@ -83,6 +83,22 @@ export const COVERS = {
     src: "/images/covers/art-own-desire.webp",
     alt: "A woman painting outdoors in a sunlit forest",
   },
+  "art-reading-lines": {
+    src: "/images/covers/art-reading-lines.webp",
+    alt: "A woman with her phone in a lamplit room at night",
+  },
+  "art-leaving": {
+    src: "/images/covers/art-leaving.webp",
+    alt: "A woman leaving through a doorway with a suitcase",
+  },
+  "art-own-timeline": {
+    src: "/images/covers/art-own-timeline.webp",
+    alt: "A woman sitting by a window above the city, unhurried",
+  },
+  "art-unasked-care": {
+    src: "/images/covers/art-unasked-care.webp",
+    alt: "Tea being poured on a wooden tray in a warm kitchen",
+  },
 } as const;
 
 export type CoverKey = keyof typeof COVERS;

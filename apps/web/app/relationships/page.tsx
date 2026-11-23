@@ -61,6 +61,18 @@ export default function RelationshipsPage() {
           "Essays and field cases from the relationships archive — exchange, boundaries, and reading behavior, honestly observed.",
         featureCard: { kind: "insight", slug: "relationships-run-on-exchange" },
         caseSlugs: ["exiting-low-cost-holding", "no-contact-and-position"],
+        spotlight: {
+          eyebrow: "The Questions Beneath the Questions",
+          title: "What This Column Refuses to Simplify",
+          note:
+            "Reading anxiety, the arithmetic of leaving, the deadline that was never yours, and the care that invoices — the relationship questions most advice reduces, taken whole.",
+          articleSlugs: [
+            "reading-between-the-lines",
+            "the-sunk-cost-of-staying",
+            "when-settling-down-is-an-instruction",
+            "the-care-nobody-asked-for",
+          ],
+        },
         mentorCta: {
           eyebrow: "Intelligent Relational Reflection",
           title: "Working Through a Complex Relationship Question?",

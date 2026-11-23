@@ -867,4 +867,200 @@ Then the archive's decision method closes the loop: 行动推动决策 — let a
     relatedArticles: ["a-grand-demystification", "wealth-mindset"],
     relatedInsights: ["earn-by-solving-sell-time-once"],
   },
+  // ---------------------------------------------------------------------------
+  // source: 知识蒸馏心态章金句(L424) + 焦虑章(L256/L409) + 关系危机章止损信号(L180-181) + 编辑部原创展开。
+  // 引句已核对原文。
+  {
+    kind: "article",
+    slug: "reading-between-the-lines",
+    title: "Reading Between the Lines Will Not Keep You Safe",
+    subtitle:
+      "The third reading of his last message will not produce new information. The archive has a stricter rule: do not litigate what cannot be verified.",
+    summary:
+      "Interpretive anxiety feels like diligence but yields nothing testable. Two archive rules — don't litigate the unverifiable, convert anxiety into specifics — applied to the modern message-decoding habit.",
+    topic: "reading-behavior",
+    category: "relationships",
+    cover: "art-reading-lines",
+    tags: ["Relationship", "Framework", "anxiety", "reading-behavior"],
+    author: AUTHOR,
+    publishedAt: "2026-11-23",
+    readingTime: 7,
+    sections: [
+      {
+        heading: "The Tribunal in Your Pocket",
+        body: "A message arrives. It is eleven words. By midnight it has been read eleven times, parsed for tone, compared against previous messages, submitted to a panel of imaginary analysts. This feels like diligence — like reading the situation carefully enough to stay safe. The archive names what it actually is: **litigating the unverifiable**. Whether a short reply means indifference or a dead battery is not decidable from the evidence you hold, and your twelfth reading produces exactly as much information as your first. The habit is not harmless entertainment. It trains you to treat your own anxiety as data and the other person's ambiguity as a verdict.",
+      },
+      {
+        heading: "Two Rules That Survive Scrutiny",
+        body: "The mentor archive states two rules that the editorial board finds sound on their own terms, without any power vocabulary attached. First: do not argue about what cannot be verified. A motive you cannot test is not a case you can win; set it down. Second: the opposite of anxiety is specificity. Convert the fog into answerable questions — not “does he still care” but “did he confirm Saturday, yes or no” — and act only on what answers. The claim that this reduces danger is an experiential one, not a measured fact; but it is falsifiable in your own week, and it passes. Anxiety is a search engine that returns only your own query, phrased as his reply.",
+        insight: "\"不为无法验证的事情辩驳，不为无法改变的事情焦虑。\" — Do not argue over what cannot be verified, and do not agonize over what cannot be changed. (Source: 金句精华库; paired with \"焦虑的反义词是具体\" — the opposite of anxiety is specificity)",
+      },
+      {
+        heading: "What Verification Actually Looks Like",
+        body: "Notice what the two rules leave intact: real evidence. Words are cheap, and the archive's behavior-reading case studies repeat a single instruction — watch what people do over a long window, not what they say in a charged one. Verification in a relationship is not decoding; it is **accumulation**. Does the pattern of actions, across ordinary months, match the pattern of words? That comparison is decidable, and no midnight rereading is required to conduct it. The editorial board adds one caution in the other direction: verification has a floor. If you find yourself needing constant verification, the accumulating evidence has already answered you, and the question is no longer interpretive — it is about what you will do with the answer.",
+      },
+    ],
+    takeaways: [
+      "Twelve readings of an ambiguous message yield no more information than one.",
+      "Convert fog into answerable questions; act only on what actually answers.",
+      "Verification is accumulation of actions over time — not decoding words in a charged moment.",
+    ],
+    practicalApplication:
+      "Next time the rereading loop starts, write one answerable yes/no question the situation actually poses. Gather its answer from observable behavior within a week. Decide one thing based only on that.",
+    reflectionQuestions: [
+      "What am I trying to verify, and is it verifiable at all from what I hold?",
+      "Which of my recurring anxieties would dissolve if converted into one specific question?",
+      "If the accumulating evidence already answered me, what am I waiting for?",
+    ],
+    relatedScripts: [],
+    relatedCases: ["no-contact-and-position"],
+    relatedArticles: ["relationships-as-exchange", "emotional-stability"],
+    relatedInsights: ["anxiety-dissolves-into-specifics"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 知识蒸馏金句库(L438) + 危机止损信号(L180-181)；沉没成本定律(L209/L452) 仅作被讨论观点 + 编辑平衡。
+  {
+    kind: "article",
+    slug: "the-sunk-cost-of-staying",
+    title: "The Sunk Cost of Staying",
+    subtitle:
+      "The years are the argument your fear makes for the relationship. The archive's sharpest line about loss cuts both ways — read it slowly.",
+    summary:
+      "Staying because of what you have already spent is arithmetic done on the wrong column. What the archive's stop-loss signals look like when translated out of strategy language.",
+    topic: "crisis-stop-loss",
+    category: "relationships",
+    cover: "art-leaving",
+    tags: ["Relationship", "Framework", "decision", "loss"],
+    author: AUTHOR,
+    publishedAt: "2026-11-23",
+    readingTime: 7,
+    sections: [
+      {
+        heading: "The Wrong Column",
+        body: "Every faltering relationship contains a silent ledger, and the heaviest entries are always the years: the time invested, the moves made, the families introduced, the person you were when you chose this and have been ever since. The arithmetic feels responsible — walking away now would waste everything spent. But the years are not an asset of the relationship; they are a cost already borne, and costs already borne belong to no column of any future decision. The only question the future answers is what the coming years will be like **in** or **out**. That your fear dresses itself as bookkeeping does not make the books real.",
+      },
+      {
+        heading: "What the Archive Actually Says About Staying",
+        body: "The mentor archive contains one line on this subject worth keeping verbatim, because it cuts in both directions: the wise know when to stop loss; the very wise know when to stop winning. The first half is the familiar one — the archive lists concrete deterioration signals: rising irritability and anxiety, worsening state, eroding trust, mutual suspicion and inner friction; a good relationship lifts both people, and one that drags both downward is a candidate for ending. The second half is the discipline people skip: a relationship can also be left too late *in the good years*, out of nothing but appetite for more. Both errors are the same error — letting the past's arithmetic vote on the future.",
+        insight: "\"有智慧的人懂得人生要止损；有大智慧的人懂得人生要止盈。\" — The wise know when to cut their losses; the very wise know when to stop while ahead. (Source: 金句精华库)",
+      },
+      {
+        heading: "A Claim We Discuss, Not Endorse",
+        body: "The archive also frames investment strategically — that sunk cost in a partner creates binding, so increasing it secures the relationship. HerBecoming discusses this as the archive's viewpoint, not as guidance. As a description it has a partial truth: people do weigh what they have spent. As a method it fails its own test, because a bond maintained by accumulated cost is a debt collection, not a relationship, and it collapses the moment either party does the same arithmetic. The editorial position is simpler and applies symmetrically: invest where the present is good, not to make leaving expensive. And for the person on the other side of the ledger — if you are staying because the years were expensive, you are not in a relationship; you are servicing a loan.",
+      },
+    ],
+    takeaways: [
+      "Years already spent are costs borne, not assets; they belong to no column of a forward decision.",
+      "The same arithmetic error produces both staying too long and leaving too late.",
+      "Sunk cost as a bonding method is debt collection, not relationship — discuss it, don't use it.",
+    ],
+    practicalApplication:
+      "Write the ledger honestly: what the coming three years look like in, and out. Then write the sentence: “I am staying because the present is good” — or correct it. Decide from the corrected sentence.",
+    reflectionQuestions: [
+      "Whose voice does the “waste of years” argument actually belong to?",
+      "If the next three years looked exactly like the last three, would I choose them freely?",
+      "Am I maintaining this bond, or servicing a loan?",
+    ],
+    relatedScripts: ["if-you-leave-i-wont-cling"],
+    relatedCases: ["exiting-low-cost-holding"],
+    relatedArticles: ["healthy-boundaries-in-love", "reading-between-the-lines"],
+    relatedInsights: ["know-when-to-cut-losses"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 编辑部原创专题 — 主题: 催婚脚本与自主选择；祛魅纲领(L489) 提供「婚姻祛魅」支点。
+  {
+    kind: "article",
+    slug: "when-settling-down-is-an-instruction",
+    title: "When \"Settle Down\" Is an Instruction, Not a Question",
+    subtitle:
+      "The timetable was written by people who will not live your marriage. Demystifying the deadline without demeaning the choice.",
+    summary:
+      "For many women, partnering is issued as a deadline with a penalty. The pressure is real and external; the decision, when it is yours, is still allowed to take its time.",
+    topic: "dating",
+    category: "relationships",
+    cover: "art-own-timeline",
+    tags: ["Relationship", "Perspective", "choice", "timeline"],
+    author: AUTHOR,
+    publishedAt: "2026-11-23",
+    readingTime: 7,
+    sections: [
+      {
+        heading: "A Deadline With a Hidden Author",
+        body: "Somewhere between twenty-five and thirty-five, many women notice that a timetable has been installed in their lives without their signature. It arrives in questions at dinner tables, in the tone of congratulations that has a question mark underneath, in the way a person's achievements are filed under *meanwhile*. The first honest step is to name the document: a deadline with a hidden author. The people who issue it will not live your marriage, fund it, or dissolve it; they will, at most, attend the wedding and depart before the first hard winter. This is not an argument against partnership. It is an argument against signing contracts written by people who bear none of the terms.",
+      },
+      {
+        heading: "Demystify the Deadline, Not the Marriage",
+        body: "The archive's demystification program extends explicitly to marriage itself, and the editorial board applies it here with one careful distinction. Demystify the **deadline**: the idea that a life stage expires, that a year of being unpartnered is a year deducted rather than a year lived, that the question is ever *why aren't you* rather than *do you want to*. These are inherited images, and inherited images are precisely what demystification is for. Do not demystify the marriage. A good partnership remains one of the substantial goods a life can hold, and treating it as scenery is the same pedestal error in reverse. The archive pairs its demystification with a second clause — independence as the precondition — and this essay pairs the deadline's dissolution with the choice's seriousness: take your time, and take the question seriously. Both clauses, or neither.",
+      },
+      {
+        heading: "Choosing Under Real Pressure, Honestly",
+        body: "Editorial honesty requires the third paragraph this topic is usually denied. The pressure is not imaginary, and it is not evenly distributed: women absorb penalties for timing that men do not, from family sanction to fertility windows to economies built for couples. A person who chooses a partner partly to relieve real pressure is not weak; she is answering real constraints, and this publication does not score her freedom for purity. What can still be protected under pressure is the difference between **defaulting** and **deciding**. Even a constrained choice can be made with eyes open — criteria named, terms examined, the difference between wanting this person and wanting the pressure to stop written down plainly. That sentence, written once and kept, is worth more than any timetable. It is the difference between a marriage and a compliance.",
+      },
+    ],
+    takeaways: [
+      "The timetable is a document with a hidden author — name who wrote it and who bears its terms.",
+      "Demystify the deadline, not the marriage; both clauses or neither.",
+      "Under real pressure, protect the difference between defaulting and deciding.",
+    ],
+    practicalApplication:
+      "Write the compliance test: complete \"I am pursuing partnership because…\" three times honestly. If the third sentence contains the pressure rather than the person, name that in writing before the next step.",
+    reflectionQuestions: [
+      "Whose deadline am I answering to, and who bears its costs and its benefits?",
+      "Can I tell the difference between wanting the person and wanting the pressure to stop?",
+      "What would my own timetable say if I were its only author?",
+    ],
+    relatedScripts: ["defining-your-own-role"],
+    relatedCases: [],
+    relatedArticles: ["a-grand-demystification", "healthy-boundaries-in-love"],
+    relatedInsights: ["emotional-stability-as-discipline"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 知识蒸馏关系智慧章(L126 情人/老婆心态命题，仅作被讨论观点) + 交换定律 + 编辑部原创展开（大半为编辑立场）。
+  {
+    kind: "article",
+    slug: "the-care-nobody-asked-for",
+    title: "The Care Nobody Asked For",
+    subtitle:
+      "Unrequested care looks like love and often is. But it keeps a ledger, and the ledger always presents its bill as resentment.",
+    summary:
+      "The unrequested-care loop: giving what was never asked, then invoicing the relationship for it. The archive's blunt framing, discussed and corrected.",
+    topic: "value-reciprocity",
+    category: "relationships",
+    cover: "art-unasked-care",
+    tags: ["Relationship", "Practical Guide", "giving", "resentment"],
+    author: AUTHOR,
+    publishedAt: "2026-11-23",
+    readingTime: 7,
+    sections: [
+      {
+        heading: "The Generosity With a Hidden Invoice",
+        body: "Some of the most exhausting women to be in a relationship with are also the most giving. The giving is real: the remembered preferences, the handled logistics, the smoothed days. But much of it was never requested, and unrequested care keeps a ledger. The entries accumulate invisibly until, one ordinary Tuesday, the bill is presented — as hurt, as “after everything I do,” as evidence in a trial the other person never knew they were attending. The receiver feels ambushed because from where they stood, the gifts were gifts. The giver feels unseen because from where she stood, the gifts were installments. Both are standing in the same kitchen, holding different contracts.",
+      },
+      {
+        heading: "The Archive's Frame, Discussed",
+        body: "The mentor archive names this pattern from the inside and states it with characteristic bluntness: a \"wife-mindset\" of unrequested, managing care reads as a tiresome governess, while the alternative it praises is lighter and less servile. As a frame, it explains something real — care offered as management does not feel like love to receive. As guidance it overcorrects: it risks teaching women that any domestic care is debasing, which is the same error inverted. The editorial correction keeps the kernel: the problem was never care itself but **care deployed without consent, then charged with interest**. The archive's exchange lens sees a transaction that failed to price itself. The kinder, more accurate lens sees a gift that was never allowed to be only a gift.",
+        insight: "The archive's claim, paraphrased: unrequested managing care recites as \"for your own good\" and lands as control; what reads as warmth is presence, not administration. (Source: 关系智慧; discussed as the mentor's framing — HerBecoming rejects the ranking of wives and lovers, keeps the diagnosis of the invoice.)",
+      },
+      {
+        heading: "Giving Without the Ledger",
+        body: "Three practices retire the ledger. First, **ask before solving**: offer the care as a question — want me to handle it, or just hear about it? — and accept no without injury. The no is information about the relationship's shape, not a rejection of you. Second, **give what you would give freely**: if a form of care would make you resentful if never noticed, that is not a gift, it is a loan — decline to make it, or renegotiate its terms out loud. Third, **invoice in daylight or not at all**: if something matters enough to be acknowledged, say so as a request, at the time, in words — not as compound interest collected in a quarrel six months later. Care that survives these three filters is smaller in volume and unrecognizably larger in weight.",
+      },
+    ],
+    takeaways: [
+      "Unrequested care keeps a hidden ledger; the bill always arrives as resentment.",
+      "The problem is care deployed without consent and then charged — never care itself.",
+      "Ask before solving; give only what you would give freely; invoice in daylight or not at all.",
+    ],
+    practicalApplication:
+      "For one week, label every care act before performing it: gift or loan? Perform only the gifts. For one loan you catch mid-formation, convert it into a spoken request instead.",
+    reflectionQuestions: [
+      "Which of my acts of care would I stop performing if no one ever noticed?",
+      "Where is my ledger, and when did I last present its bill?",
+      "What do I actually want — the care to be received, or the care to be priced?",
+    ],
+    relatedScripts: ["giving-vs-asking"],
+    relatedCases: ["exiting-low-cost-holding"],
+    relatedArticles: ["healthy-boundaries-in-love", "relationships-as-exchange"],
+    relatedInsights: ["relationships-run-on-exchange"],
+  },
 ];
