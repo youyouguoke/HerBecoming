@@ -51,6 +51,22 @@ export const COVERS = {
     src: "/images/covers/art-relationship-basics.webp",
     alt: "Two cups and an unhurried conversation",
   },
+  "art-career-reentry": {
+    src: "/images/covers/career-reentry.webp",
+    alt: "A woman back at her own table, morning light and an open laptop",
+  },
+  "art-hidden-rules": {
+    src: "/images/covers/hidden-rules.webp",
+    alt: "A woman listening carefully in a working meeting",
+  },
+  "art-financial-autonomy": {
+    src: "/images/covers/financial-autonomy.webp",
+    alt: "Honest numbers: a calculator, notebook and coffee on a home desk",
+  },
+  "art-family-career": {
+    src: "/images/covers/family-career.webp",
+    alt: "A mother working on a sofa while children play nearby",
+  },
 } as const;
 
 export type CoverKey = keyof typeof COVERS;

@@ -432,4 +432,242 @@ As the career block's summary, then: effort buys admission; position multiplies 
     relatedInsights: ["earn-by-solving-sell-time-once", "value-is-signaled-not-self-declared"],
     relatedArticles: ["wealth-mindset", "strong-vs-fragile-mindset"],
   },
+
+  // ---------------------------------------------------------------------------
+  // source: 编辑部原创专题（editorial original） — 主题: 女性职业中断后重返职场。
+  // 方法论嫁接自源文档：认知篇「把短板重新造句」(reframing)、财富篇「离钱最近/先卖出去」、
+  // 事业篇「Z字形/先付出」。无虚构数据；结构性论述为编辑观点，均明示。
+  {
+    kind: "article",
+    slug: "returning-after-a-pause",
+    title: "Returning After a Pause: Re-Entry Without Apology",
+    subtitle:
+      "Career breaks are a common reality of women's working lives and a strangely unwritten topic. What actually helps when you go back — narrative, evidence, and the discipline of not apologizing.",
+    summary:
+      "An editorial essay on going back to work after a break: why the gap is a fact rather than a verdict, how to tell the story as continuity, and how to treat re-entry as a market problem instead of an identity problem.",
+    category: "career",
+    topic: "career-reentry",
+    tags: ["Perspective", "Practical Guide"],
+    cover: "art-career-reentry",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 7,
+    takeaways: [
+      "The gap is a fact of your timeline, not a verdict on your capability; the apology habit costs more than the gap itself.",
+      "Re-entry storytelling works as continuity — the pause reframed as part of the arc, not a hole in it.",
+      "Under the archive's exchange logic, re-entry is a market problem: prove value in small, visible loops rather than pleading for a fresh chance.",
+      "Protecting earning capacity during the break — even in miniature — changes the negotiating position later.",
+    ],
+    sections: [
+      {
+        heading: "The Gap Is a Fact, Not a Verdict",
+        body: `Career pauses arrive uninvited and almost never announce themselves as temporary. Care for children or parents, a relocation, illness, a burned-out resignation that was necessary at the time — the reasons differ, but the shape is familiar: one day you are a professional, and then, for a season, you are something else. The first thing to name honestly is the asymmetry this pause creates. The world of work keeps moving while you are away: tools update, networks cool, the version of you that colleagues remember quietly expires.
+
+What makes re-entry harder than it needs to be is rarely the gap itself. It is the story told about the gap — most of all by the person returning. The instinct to apologize, to minimize, to say "I was just home with the kids" in a tone that asks forgiveness, concedes the frame before anyone else has imposed it. The archive's cognition chapter has a useful idea here, borrowed from its treatment of perceived weaknesses: 把短板重新造句 — re-sentence the shortcoming. The pause is not a hole in the résumé. It is a documented stretch of your life in which you ran something harder than most projects: a household, a recovery, a transition, often with no staff and no budget.
+
+We state this as editorial position, not as research: we know of no honest dataset that settles what employers "really" think of career breaks, and anyone who quotes one confidently should be asked for it. What is observable is simpler — candidates who narrate the pause as continuity get to keep the pen. Candidates who apologize hand it over.`,
+      },
+      {
+        heading: "Tell the Story as Continuity",
+        body: `The re-sentence idea deserves practical use, because it changes what you say. The apology version of a pause sounds like: "I took some time off to be with my family, but I'm ready to get back to it now." The continuity version sounds like: "I spent three years running the hardest operations role of my life; here is what it taught me about logistics, negotiation under constraint, and finishing things. Now I'm returning to paid work, and I've kept my skills current in these specific ways." Both describe the same life. Only one of them lets the listener see a professional.
+
+The archive's own case material supports the mechanics, if not the setting. In the documented reframing case, a reader with an undistinguished profile stopped repeating the deficit and started narrating the capability — the same facts, re-ordered around what she could do — and then verified the new story with small, checkable actions. Re-entry follows the same sequence. First the narrative: the pause as part of the arc, with skills named rather than implied. Then the evidence: the narrative is worthless if it is only prettier, which is why the next step matters more.`,
+        insight: `"把短板重新造句" — Re-sentence the shortcoming: the same facts, re-ordered around capability rather than deficit, then verified with small actions. (Source: 认知觉醒 / 实操方法 · reframing case)`,
+      },
+      {
+        heading: "Re-Entry Is a Market Problem, Not an Identity Problem",
+        body: `Here the archive's exchange logic earns its keep. In its framing, income follows reliably delivered value; doors open for demonstrated capability, not for deservingness. Translated to re-entry, this is actually good news, because it means the task is concrete: build small, visible proofs of value, priced low enough to be hired quickly and scoped tightly enough to finish well.
+
+The archive's business chapter prescribes the same move for beginners: do the thing closest to money first, and sell it before you feel ready — 先卖出去再说. A returning professional has a faster version available: one freelance project, one advisory call, one volunteer rebuild of a broken process at a school or nonprofit, one visible artifact with a name and a date on it. Each loop converts the abstract question "am I still employable?" into a smaller, answerable one. And because the exchange lens cuts both ways, it also justifies protecting your position during the pause itself: keeping a foot in the market — part-time work, maintenance of a license, a standing relationship with former colleagues — is not ambition leaked away from the family. It is insurance, and it changes the negotiating position on the day you return.
+
+A final editorial note on scope: this essay describes a strategy for one common situation. It does not pretend that structural obstacles — discrimination, thin childcare options, credential regimes — disappear with better narrative. They do not. The frame offered here is only about what remains yours to control, which, after honest accounting, is still quite a lot.`,
+      },
+    ],
+    practicalApplication:
+      "Write both versions of your pause story — the apology and the continuity — in three sentences each, aloud. Then list the smallest paid or unpaid loop you could complete in the next thirty days that would give the continuity version a piece of verifiable evidence. Schedule it before editing the résumé; the story is easy once the proof exists.",
+    reflectionQuestions: [
+      "Where in your current narrative about your working life are you still apologizing — and who taught you that tone?",
+      "What is the smallest visible artifact you could ship in the next month that would make your continuity story checkable?",
+      "During your last or next pause, what is the one thread of market contact you will deliberately keep alive?",
+    ],
+    relatedScripts: ["working-with-benefactors"],
+    relatedCases: ["reframing-a-weakness"],
+    relatedInsights: ["earn-by-solving-sell-time-once"],
+    relatedArticles: ["career-leverage", "financial-autonomy-first-freedom"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 认知觉醒/三、道德与人性是两套规则 + 事业成长/贵人相处之道(先付出) +
+  // 关系智慧/价值是被信号出来的 — 职场语境下的编辑迁移，各出处已在 insight 块标注
+  {
+    kind: "article",
+    slug: "the-unwritten-rules",
+    title: "The Unwritten Rules: Reading How Workplaces Actually Work",
+    subtitle:
+      "Every organization runs on two rulebooks — the published one and the practiced one. The archive's unsentimental lens on the second, and where to draw the line at becoming it.",
+    summary:
+      "How to read the informal layer of workplaces — visibility, reciprocity, and quiet power — through the archive's exchange lens, with the editorial boundary that reading a game is not the same as playing it cynically.",
+    category: "career",
+    topic: "value-exchange",
+    tags: ["Perspective", "Practical Guide"],
+    cover: "art-hidden-rules",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 7,
+    takeaways: [
+      "The mentor's premise: moral rules and human-nature rules are two different rulebooks (道德与人性是两套规则); careers run on both, and confusing them causes most early-career pain.",
+      "Value is signaled before it is believed — the archive's claim that worth is read from environment and behavior, not self-description.",
+      "Reciprocity opens doors: the documented rule for dealing with benefactors is to give first, concretely, without accounting.",
+      "The editorial boundary: learn the unwritten rules to stop being blindsided — not to become someone you would not respect.",
+    ],
+    sections: [
+      {
+        heading: "Two Rulebooks",
+        body: `The source document states its premise about organizations in one flat line: 道德与人性是两套规则 — moral rules and human-nature rules are two separate rulebooks. The published rulebook says work is evaluated on merit, promotions follow effort, and loyalty is rewarded. The practiced rulebook says something more tangled: visibility matters as much as output, alliances carry information, and people are read constantly through signals they did not know they were sending. The mentor's unsentimental claim is that most early-career pain comes from studying rulebook one while the organization runs on rulebook two.
+
+The claim is a lens, and it should be worn with care. Organizations genuinely do run partly on merit; the unwritten layer is a supplement to the formal one, not a replacement for it, and workplaces vary enormously in how dark their informal layer runs. What survives translation across most of them is the narrower observation underneath: effort that is never observed is indistinguishable, at decision time, from effort that never happened. That single fact justifies learning to read the second rulebook — without requiring you to believe that everything is politics.`,
+        insight: `"道德与人性是两套规则" — Moral rules and human-nature rules are two separate rulebooks. (Source: 认知觉醒 · 3)`,
+      },
+      {
+        heading: "Value Is Signaled, Not Announced",
+        body: `From the archive's relationship chapter comes a claim the career chapter quietly depends on: value is 被信号出来的 — signaled, not self-declared. People read your worth from your environment, your posture, and the company you keep long before they read it from your self-description. In the workplace this shows up everywhere. The person who narrates their wins in every meeting is not believed; the person whose work arrives finished, early, and legible acquires a reputation that precedes them into the room.
+
+The practical consequence is a discipline, not a performance: make value legible in the artifact, not in the commentary. Write the one-page summary that lets a busy person forward your work. Finish the thing that was only asked at eighty percent. Let your commitments be slightly smaller than your capability, so the delivery is never in doubt. These are signals in the archive's sense — evidence arranged so that it can be read by someone who has thirty seconds. None of them require self-promotion in the corrosive sense, and none of them work, for long, without the substance underneath.`,
+      },
+      {
+        heading: "Give First, Without Becoming Invisible",
+        body: `The archive's documented rule for dealing with benefactors — 贵人相处之道 — is disarmingly simple: 不要先索取，要先付出. Do not take first; give first. Do not poach, do not presume, and keep the gratitude specific and spoken. In workplace terms: before asking a senior person for sponsorship, give them something real — a cleaned-up analysis, a solved annoyance, a favor done without invoice. Reciprocity, in this frame, is not flattery; it is the currency of the second rulebook.
+
+Two boundaries keep this from curdling. The first is the archive's own: giving is not performing, and it does not license exploitation — the moment generosity becomes an expectation with no return, the account is closed, politely and finally. The second is editorial. The unwritten rules are best used as a map of hazards, not a manual for manipulation. Reading the room so you stop being blindsided is a skill. Engineering the room so that others are blindsided is a choice — and it is the choice this publication will never endorse.`,
+        insight: `"不要先索取，要先付出" — Do not take first; give first, with specific and spoken gratitude. (Source: 事业成长 · 贵人相处之道)`,
+      },
+    ],
+    practicalApplication:
+      "Pick one project you are inside right now and write the thirty-second version of its value — the version a busy sponsor could forward without editing. Then identify one senior person whose problem you could solve in under two hours this month, and solve it without mentioning it again. Those two acts are rulebook-two literacy in practice.",
+    reflectionQuestions: [
+      "Where have you been studying rulebook one while your organization visibly runs on rulebook two?",
+      "What does your current work signal to someone who has thirty seconds — and is that the signal you intend?",
+      "Whose generosity have you received without ever making the gratitude specific?",
+    ],
+    relatedScripts: ["working-with-benefactors"],
+    relatedCases: ["upward-networking-without-begging"],
+    relatedInsights: ["value-is-signaled-not-self-declared", "give-first-in-upward-relationships"],
+    relatedArticles: ["career-leverage", "returning-after-a-pause"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 财富篇金句 —「经济独立是人格独立的第一步」「财富代表话语权……金钱是给了你
+  // 说不的权利」「钱不是你追来的，而是被你吸引来的」+ 搞钱篇「做离钱最近的事」
+  {
+    kind: "article",
+    slug: "financial-autonomy-first-freedom",
+    title: "Financial Autonomy Is the First Freedom",
+    subtitle:
+      "The archive's most repeated career claim is blunt: economic independence is the first step of personal independence. What that line gets right, where it overreaches, and how to build the autonomy it points at.",
+    summary:
+      "A grounded reading of the archive's financial-independence doctrine — the right to say no, money as attracted rather than chased, and the practical arithmetic of autonomy without worship of money itself.",
+    category: "career",
+    topic: "wealth-mindset",
+    tags: ["Perspective", "Practical Guide"],
+    cover: "art-financial-autonomy",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 7,
+    takeaways: [
+      "The archive's founding claim: 经济独立是人格独立的第一步 — economic independence is the first step of personal independence.",
+      "Its sharpest corollary: money is the thing that buys you the right to say no.",
+      "Money, in this system, is not chased but attracted — earned through value delivered, positioned close to where money moves.",
+      "The editorial boundary: autonomy is an instrument of dignity, not a scoreboard; a life reduced to its balance sheet is its own dependency.",
+    ],
+    sections: [
+      {
+        heading: "Why Money Comes First in This Archive",
+        body: `Among the hundred-plus distilled aphorisms of the source, two about money recur most often, and they are placed deliberately early in the curriculum. The first: 财富代表话语权 — wealth represents the right to speak — and, in the fuller line, money is the thing that buys you the right to refuse. 金钱是给了你说不的权利. The second is the ordering claim: 经济独立是人格独立的第一步. Economic independence is the first step of personal independence.
+
+Read in context, these are not materialism; they are a sequencing argument. The archive's reasoning runs: every other freedom a woman reaches for — to leave a bad relationship, to decline a degrading offer, to disagree with a room more powerful than she is — has a hidden prerequisite, which is the ability to absorb the cost of the refusal. A dependent position quietly vetoes options before they are ever spoken aloud. Hence the ordering: put your economic floor in first, because every other floor rests on it.
+
+The editorial balance belongs in the same paragraph. Money is an instrument of autonomy, not a measure of worth; the archive itself says as much elsewhere, and any reading that turns these lines into "wealth is character" should be rejected on the source's own terms. The claim worth keeping is narrower and sturdier: a person who can say no without catastrophe is structurally freer than one who cannot. Everything else in this essay is footnotes to that.`,
+        insight: `"经济独立是人格独立的第一步。" — Economic independence is the first step of personal independence. (Source: 金句库 · 财富认知)`,
+      },
+      {
+        heading: "Earned Through Value, Not Chased",
+        body: `The archive's second financial aphorism changes the earning strategy itself: 钱不是你追来的，而是被你吸引来的. Money is not chased; it is attracted. Behind the aphorism sits the exchange logic that runs through the whole business chapter — income follows reliably delivered value, and value compounds when it is positioned where money already moves.
+
+The practical translation, from the same chapter, is the instruction to do the thing closest to money (做离钱最近的事): choose work that touches revenue, margin, or cost — the places where value is already priced — rather than work one step removed and forever explaining its worth. The claim is the archive's opinionated lens, not an economic law; plenty of legitimate careers sit far from the cash register. But as a bias-correction for people socialized to undersell, it points in a useful direction: toward the direct question — what do I do that someone would pay for, this month? — and away from the deferral rituals of endless preparation.`,
+        insight: `"钱不是你追来的，而是被你吸引来的。" — Money is not chased; it is attracted. (Source: 金句库 · 搞钱与事业成长)`,
+      },
+      {
+        heading: "Autonomy in Practice",
+        body: `Strip the doctrine down to arithmetic and the actionable core is small enough to write on an index card. Know your real monthly number — the floor, not the aspiration. Know your runway — how many months the floor is covered without any income at all. Separate the account from which a refusal can be funded. And notice, without drama, which refusals you currently cannot afford: that list is the honest map of where your autonomy ends today.
+
+Two cautions keep the practice clean. First, nothing in this essay is investment or financial advice, and the archive's bolder financial claims — including the more speculative ones in its later chapters — should be tested against ordinary skepticism before any money moves. Second, autonomy built as hoarding has a known failure mode: the person who cannot spend, cannot give, and cannot rest is not free either; the dependency has simply changed objects. The freedom the archive points at is the ability to choose — which requires both a floor and a life above it.`,
+      },
+    ],
+    practicalApplication:
+      "This week, write down your real monthly floor and your current runway in months, on one page. Then list the three refusals you would make immediately if the runway doubled — and mark which of them could be rehearsed now, at a fraction of the imagined cost. Autonomy usually starts smaller than the fantasy of it.",
+    reflectionQuestions: [
+      "Which no in your life is currently being vetoed by arithmetic — and by whom, historically, was the dependence arranged?",
+      "Where does your work sit relative to where money actually moves — and is that distance chosen or inherited?",
+      "If your runway were twelve months, what would you do differently next week? What stops you from beginning one tenth of that now?",
+    ],
+    relatedScripts: [],
+    relatedCases: [],
+    relatedInsights: ["earn-by-solving-sell-time-once"],
+    relatedArticles: ["wealth-mindset", "career-leverage", "choosing-under-real-constraints"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 社交话术/反框架(354行「我倒喜欢像我妈妈那样的女人…」)+ 认知篇全面祛魅(489行)
+  // + 方法论「行动推动决策」 — 家庭责任与职业选择的编辑原创论述
+  {
+    kind: "article",
+    slug: "choosing-under-real-constraints",
+    title: "Choosing Under Real Constraints: Family, Ambition, and the Math of a Life",
+    subtitle:
+      "The family-versus-career question is usually asked as a contest between love and ambition. It is better asked as an allocation problem under real constraints — with the script inspected first.",
+    summary:
+      "An editorial essay on the hardest allocation question in a working woman's life: whose script you are reading, how to make the trade-off visible as math, and why deciding by moving beats deciding in the abstract.",
+    category: "career",
+    topic: "career-growth",
+    tags: ["Perspective", "Reflection"],
+    cover: "art-family-career",
+    author: AUTHOR,
+    publishedAt: PUBLISHED,
+    readingTime: 8,
+    takeaways: [
+      "The family-versus-career question is an allocation problem under constraints, not a contest between love and ambition — asking it as a contest produces only guilt.",
+      "The archive's anti-script instinct applies at home too: the documented reframe against prescribed roles (贤妻良母) works because it answers the frame, not because it wins an argument.",
+      "Make the trade-off visible as math — money floor, time ledger, custody of the resume — because invisible constraints make silent decisions.",
+      "Decide by moving: small reversible trials beat abstract agonizing, per the archive's own decision method.",
+    ],
+    sections: [
+      {
+        heading: "The Question Behind the Question",
+        body: `"Family or career?" is almost never the question being asked. The real questions are older and more specific: Whose income can this household absorb losing, and for how long? Whose hours are treated as flexible by default, and who decided that? What happens to the career that pauses — does it wait, or does it quietly expire? Asked honestly, these are engineering questions about a shared life, and they deserve engineering answers: numbers, ledgers, explicit assumptions, and a review date.
+
+The archive's cognition chapter contributes one load-bearing idea to this inspection: 祛魅 — disenchantment. In its fuller form, the prescription is to strip the halo from love, marriage, and ready-made scripts all at once, and to hold what remains with clear eyes. Applied here, disenchantment means refusing the two stock fairy tales in one motion: neither "a good marriage makes the career question moot" nor "a career makes the family question moot." Both are ways of not doing the math. What survives disenchantment is neither cynicism nor romance; it is the actual life, which is workable precisely because it is no longer being asked to be a story.`,
+        insight: `全面祛魅与独立 — Disenchant, then choose: strip the halo from love, marriage, and inherited scripts; economic independence is named the first step of the independent life that remains. (Source: 认知觉醒 / 核心规律 · 3)`,
+      },
+      {
+        heading: "Whose Script Are You Reading?",
+        body: `Before the allocation can be made honestly, the script underneath it has to be inspected — because most households are running one they never wrote. The archive keeps a small, sharp piece of dialogue for exactly this inspection. When a man says he prefers the 贤妻良母 type — the virtuous wife-and-mother model — the documented reframe does not argue; it answers the frame with a person: "I happen to admire women like my mother — she lives well, keeps her own small career, and is deeply loved. I'd want to be that kind of woman." The move is worth noticing. It declines the role without contempt, it names a concrete alternative, and it relocates the standard from a man's preference to a woman's self-respect.
+
+The same inspection applies inward, and more uncomfortably. Many women are not running a husband's script but their own mother's — or its exact inversion, which is still the mother's script with a minus sign. The test the archive would apply is its oldest one: is this expectation mine to carry, or was it imported without consent? Careers have been abandoned and families postponed on scripts no living person remembered authoring. Finding the actual author is not a reason to reverse any decision; it is the precondition for owning it.`,
+      },
+      {
+        heading: "Design the Trade-Off Deliberately",
+        body: `With the script inspected, the allocation can be designed rather than drifted into. Three instruments do most of the work. The money floor from the financial-independence chapter: know the household's real monthly number and each partner's contribution to it, so that any pause is a modeled event rather than a surprise. The time ledger: one honest week of logging, split by person, so that "flexible" stops meaning "hers by default." And custody of the resume: whatever the arrangement, the career that pauses needs a maintenance plan — a kept license, a standing professional relationship, a dated re-entry point — because the resume, unlike the marriage, does not wait.
+
+Then the archive's decision method closes the loop: 行动推动决策 — let action drive the decision. Large life choices made in the abstract tend to stall precisely because the mind cannot simulate them. The alternative is to decide by moving: take the reduced-hours month and observe what it actually costs; trial the return to full-time for a quarter and watch the household absorb it. The archive's framing is transactional in vocabulary and pragmatic in substance — choices become real only when they have been lived at small scale. A trade-off examined this way stops being a verdict on a woman's priorities. It becomes what it always was: a budget, a plan, and a review date.`,
+      },
+    ],
+    practicalApplication:
+      "Hold one honest household meeting this month with three documents on the table: the real monthly floor, one logged week of time, and a written maintenance plan for whichever career is currently pausing or at risk of pausing. End the meeting by scheduling the review date before leaving the room.",
+    reflectionQuestions: [
+      "Which decision in your household was actually made by default — and when did anyone last check it against the current reality?",
+      "Whose script are you running on the question of whose career yields — and what would you choose if the author were finally you?",
+      "What small, reversible trial of your next arrangement could begin within sixty days?",
+    ],
+    relatedScripts: ["defining-your-own-role"],
+    relatedCases: [],
+    relatedInsights: ["anxiety-dissolves-into-specifics"],
+    relatedArticles: ["financial-autonomy-first-freedom", "career-leverage", "returning-after-a-pause"],
+  },
 ];

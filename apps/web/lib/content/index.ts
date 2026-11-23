@@ -61,8 +61,9 @@ export const CATEGORY_TOPICS: Record<Extract<CategoryKey, "growth" | "relationsh
   ]),
   career: buildTopics([
     ["wealth-mindset", "Wealth Mindset", "How you think about money decides what it does for you.", ["career-growth", "upward-networking", "business"]],
-    ["value-exchange", "Earning & Value Exchange", "Income follows the value you can reliably deliver."],
-    ["career-growth", "Career Growth", "Moving up by building rare, visible capability.", ["wealth-mindset", "upward-networking", "business"]],
+    ["value-exchange", "Earning & Value Exchange", "Income follows the value you can reliably deliver.", ["career-growth", "upward-networking", "wealth-mindset"]],
+    ["career-reentry", "Career Re-Entry", "Returning to work after a pause — without apology, with evidence.", ["career-growth", "wealth-mindset"]],
+    ["career-growth", "Career Growth", "Moving up by building rare, visible capability.", ["wealth-mindset", "upward-networking", "business", "career-reentry"]],
     ["business", "Business & Entrepreneurship", "From idea to first revenue without fantasy accounting.", ["wealth-mindset", "career-growth", "upward-networking"]],
     ["upward-networking", "Upward Networking", "Building a network as a giver, not a collector.", ["career-growth", "wealth-mindset", "business"]],
     ["personal-brand", "Personal Brand", "Letting your work be findable, credible, and memorable."],

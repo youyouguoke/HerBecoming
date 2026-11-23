@@ -83,6 +83,13 @@ export interface ColumnLandingConfig {
   caseSlugs?: string[];
   /** Career only — Guiding Axiom margin note. */
   axiom?: { label: string; quote: string };
+  /** Spotlight essays band — e.g. career: inquiries particular to women's working lives. */
+  spotlight?: {
+    eyebrow: string;
+    title: string;
+    note: string;
+    articleSlugs: string[];
+  };
   /** Career only — Index teaser row above the footer. */
   indexTeaser?: { title: string; body: string; ctaLabel: string; ctaHref: string };
   mentorCta: {
@@ -462,6 +469,61 @@ export function ColumnLanding({
           )}
         </div>
       </section>
+
+      {/* ————— S4b Spotlight essays band ————— */}
+      {config.spotlight && (
+        <section className="w-full py-16 lg:py-24 border-b border-outline-variant/40 bg-surface-container-low/40">
+          <div className="max-w-[1280px] mx-auto px-6 md:px-12">
+            <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 border-b border-outline-variant pb-6 mb-12">
+              <div>
+                <span className="text-label-caps font-label-caps uppercase text-primary font-semibold tracking-widest block mb-2">
+                  {config.spotlight.eyebrow}
+                </span>
+                <h2 className="font-editorial text-headline-lg text-on-surface">{config.spotlight.title}</h2>
+              </div>
+              <p className="text-body-sm font-body-sm text-on-surface-variant max-w-sm leading-relaxed">
+                {config.spotlight.note}
+              </p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-10 lg:gap-14">
+              {config.spotlight.articleSlugs.map((slug) => {
+                const a = articleBySlug(slug);
+                if (!a) return null;
+                return (
+                  <Link key={slug} href={`/articles/${a.slug}`} className="group flex gap-6 lg:gap-8 items-start">
+                    <div className="relative w-32 lg:w-40 aspect-[4/5] shrink-0 overflow-hidden bg-surface-container">
+                      {/* eslint-disable-next-line jsx-a11y/alt-text */}
+                      <Image
+                        src={cover(a.cover).src}
+                        alt={cover(a.cover).alt}
+                        fill
+                        sizes="160px"
+                        className="object-cover grayscale-[10%] transition-transform duration-700 ease-out group-hover:scale-[1.02]"
+                      />
+                    </div>
+                    <div className="flex flex-col">
+                      <div className="flex items-center gap-2 text-[11px] tracking-[0.18em] uppercase mb-2.5">
+                        <span className="text-primary">{topicLabel(a.topic)}</span>
+                        <span className="text-outline-variant" aria-hidden="true">•</span>
+                        <span className="text-on-surface-variant">{a.readingTime} min read</span>
+                      </div>
+                      <h3 className="font-editorial text-[22px] leading-snug text-on-surface mb-3 group-hover:text-primary transition-colors">
+                        {a.title}
+                      </h3>
+                      <p className="text-[14px] text-on-surface-variant leading-relaxed line-clamp-3">
+                        {a.summary}
+                      </p>
+                      <span className="mt-4 text-[11px] tracking-[0.16em] uppercase text-on-surface group-hover:text-primary transition-colors">
+                        Read Essay →
+                      </span>
+                    </div>
+                  </Link>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* ————— S5a Growth: Reflection inquiry card ————— */}
       {config.reflection && <ReflectionBlock config={config.reflection} />}

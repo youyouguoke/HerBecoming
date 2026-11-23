@@ -63,6 +63,18 @@ export default function CareerPage() {
         gridNote:
           "Career and wealth inquiry from the archive — exchange, position, leverage, and energy, priced honestly.",
         featureCard: { kind: "case", slug: "upward-networking-without-begging" },
+        spotlight: {
+          eyebrow: "Women's Career Realities",
+          title: "Inquiries the General Career Sites Rarely Ask",
+          note:
+            "Re-entry after a pause, the rules nobody writes down, money as the first freedom, and choosing under real constraints — the questions particular to women's working lives, taken seriously.",
+          articleSlugs: [
+            "returning-after-a-pause",
+            "the-unwritten-rules",
+            "financial-autonomy-first-freedom",
+            "choosing-under-real-constraints",
+          ],
+        },
         axiom: {
           label: "Guiding Axiom",
           quote:
