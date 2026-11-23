@@ -18,6 +18,7 @@ import { ArticleActions } from "@/components/content/ArticleActions";
 import { ArticleToc, type TocItem } from "@/components/content/ArticleToc";
 import { CopyScriptButton } from "@/components/content/CopyScriptButton";
 import { Markdown } from "@/components/content/Markdown";
+import { RelatedTopics } from "@/components/content/RelatedTopics";
 
 const BASE_URL = "https://herbecoming.app";
 
@@ -472,6 +473,8 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
           </div>
         </div>
       </section>
+
+      <RelatedTopics topicSlug={article.topic} eyebrow="Continue Your Inquiry" title="Take This Line of Thinking Further" />
     </main>
   );
 }

@@ -9,6 +9,7 @@ import {
 } from "@/lib/content";
 import { DispatchCard } from "@/components/content/DispatchCard";
 import { TextLink } from "@/components/content/SectionHeader";
+import { RelatedTopics } from "@/components/content/RelatedTopics";
 
 type ColumnCategory = Extract<CategoryKey, "growth" | "relationships" | "career">;
 
@@ -116,6 +117,8 @@ export function TopicArchive({
           </>
         )}
       </section>
+
+      <RelatedTopics topicSlug={topicSlug} />
     </main>
   );
 }

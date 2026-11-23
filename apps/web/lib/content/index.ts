@@ -22,42 +22,75 @@ export interface Topic {
   slug: string;
   label: string;
   description: string;
+  /** Topic slugs that naturally extend this line of inquiry (resolved globally, may cross categories). */
+  related?: string[];
+}
+
+function buildTopics(
+  items: [string, string, string, string[]?][]
+): Topic[] {
+  return items.map(([slug, label, description, related]) => ({
+    slug,
+    label,
+    description,
+    ...(related ? { related } : {}),
+  }));
 }
 
 export const CATEGORY_TOPICS: Record<Extract<CategoryKey, "growth" | "relationships" | "career">, Topic[]> = {
-  growth: [
-    { slug: "fundamental-cognition", label: "Fundamental Cognition", description: "The underlying logic of how you see yourself and the world." },
-    { slug: "mindset-shift", label: "Mindset Shift", description: "From passive reaction to active authorship of your life." },
-    { slug: "strong-weak-mindset", label: "Strength vs. Weakness Mindset", description: "Recognizing scarcity thinking and building an abundance posture." },
-    { slug: "self-awareness", label: "Self-Awareness", description: "Knowing your patterns, triggers, and real motivations." },
-    { slug: "self-worth", label: "Self-Worth", description: "Where confidence actually comes from — and how it compounds." },
-    { slug: "emotional-wellbeing", label: "Emotional Wellbeing", description: "Working with emotion instead of being run by it." },
-    { slug: "environment-circle", label: "Environment & Circle", description: "The people and places around you quietly shape your ceiling." },
-    { slug: "self-improvement", label: "Self-Improvement Methods", description: "Practical, repeatable methods that hold up in real life." },
-  ],
-  relationships: [
-    { slug: "relationship-fundamentals", label: "Relationship Fundamentals", description: "What relationships actually run on — honestly observed." },
-    { slug: "value-reciprocity", label: "Value & Reciprocity", description: "Giving and receiving without scorekeeping or self-erasure." },
-    { slug: "dating", label: "Dating & Partner Choice", description: "Choosing with clarity instead of anxiety." },
-    { slug: "marriage", label: "Marriage & Long-Term", description: "Sustaining a long relationship without losing yourself." },
-    { slug: "reading-behavior", label: "Reading Behavior", description: "Learning to see what people do, not what they say." },
-    { slug: "communication", label: "Relationship Communication", description: "Saying the true thing in a way that can be heard." },
-    { slug: "boundaries", label: "Personal Boundaries", description: "Where you end and others begin — and how to hold the line." },
-    { slug: "conflict", label: "Conflict", description: "Fighting without destroying; disagreeing without disappearing." },
-    { slug: "crisis-stop-loss", label: "Crisis & Stop-Loss", description: "Knowing when to repair, and when to leave." },
-  ],
-  career: [
-    { slug: "wealth-mindset", label: "Wealth Mindset", description: "How you think about money decides what it does for you." },
-    { slug: "value-exchange", label: "Earning & Value Exchange", description: "Income follows the value you can reliably deliver." },
-    { slug: "career-growth", label: "Career Growth", description: "Moving up by building rare, visible capability." },
-    { slug: "business", label: "Business & Entrepreneurship", description: "From idea to first revenue without fantasy accounting." },
-    { slug: "upward-networking", label: "Upward Networking", description: "Building a network as a giver, not a collector." },
-    { slug: "personal-brand", label: "Personal Brand", description: "Letting your work be findable, credible, and memorable." },
-    { slug: "resource-integration", label: "Resource Integration", description: "Combining what you have into more than the parts." },
-    { slug: "energy-management", label: "Time & Energy", description: "Managing the real constraint: sustained attention." },
-    { slug: "long-termism", label: "Long-Termism", description: "Small advantages, compounded deliberately for years." },
-  ],
+  growth: buildTopics([
+    ["fundamental-cognition", "Fundamental Cognition", "The underlying logic of how you see yourself and the world."],
+    ["mindset-shift", "Mindset Shift", "From passive reaction to active authorship of your life."],
+    ["strong-weak-mindset", "Strength vs. Weakness Mindset", "Recognizing scarcity thinking and building an abundance posture.", ["emotional-wellbeing", "self-worth"]],
+    ["self-awareness", "Self-Awareness", "Knowing your patterns, triggers, and real motivations."],
+    ["self-worth", "Self-Worth", "Where confidence actually comes from — and how it compounds.", ["emotional-wellbeing", "strong-weak-mindset", "boundaries"]],
+    ["emotional-wellbeing", "Emotional Wellbeing", "Working with emotion instead of being run by it.", ["self-worth", "strong-weak-mindset"]],
+    ["environment-circle", "Environment & Circle", "The people and places around you quietly shape your ceiling."],
+    ["self-improvement", "Self-Improvement Methods", "Practical, repeatable methods that hold up in real life."],
+  ]),
+  relationships: buildTopics([
+    ["relationship-fundamentals", "Relationship Fundamentals", "What relationships actually run on — honestly observed.", ["boundaries", "value-reciprocity", "dating"]],
+    ["value-reciprocity", "Value & Reciprocity", "Giving and receiving without scorekeeping or self-erasure.", ["relationship-fundamentals", "dating", "reading-behavior"]],
+    ["dating", "Dating & Partner Choice", "Choosing with clarity instead of anxiety.", ["relationship-fundamentals", "reading-behavior", "crisis-stop-loss"]],
+    ["marriage", "Marriage & Long-Term", "Sustaining a long relationship without losing yourself."],
+    ["reading-behavior", "Reading Behavior", "Learning to see what people do, not what they say.", ["dating", "value-reciprocity", "crisis-stop-loss"]],
+    ["communication", "Relationship Communication", "Saying the true thing in a way that can be heard."],
+    ["boundaries", "Personal Boundaries", "Where you end and others begin — and how to hold the line.", ["self-worth", "crisis-stop-loss", "relationship-fundamentals"]],
+    ["conflict", "Conflict", "Fighting without destroying; disagreeing without disappearing."],
+    ["crisis-stop-loss", "Crisis & Stop-Loss", "Knowing when to repair, and when to leave.", ["boundaries", "dating", "reading-behavior"]],
+  ]),
+  career: buildTopics([
+    ["wealth-mindset", "Wealth Mindset", "How you think about money decides what it does for you.", ["career-growth", "upward-networking", "business"]],
+    ["value-exchange", "Earning & Value Exchange", "Income follows the value you can reliably deliver."],
+    ["career-growth", "Career Growth", "Moving up by building rare, visible capability.", ["wealth-mindset", "upward-networking", "business"]],
+    ["business", "Business & Entrepreneurship", "From idea to first revenue without fantasy accounting.", ["wealth-mindset", "career-growth", "upward-networking"]],
+    ["upward-networking", "Upward Networking", "Building a network as a giver, not a collector.", ["career-growth", "wealth-mindset", "business"]],
+    ["personal-brand", "Personal Brand", "Letting your work be findable, credible, and memorable."],
+    ["resource-integration", "Resource Integration", "Combining what you have into more than the parts."],
+    ["energy-management", "Time & Energy", "Managing the real constraint: sustained attention."],
+    ["long-termism", "Long-Termism", "Small advantages, compounded deliberately for years."],
+  ]),
 };
+
+/** All topics flattened with their category, for global slug resolution. */
+export function allTopicsWithCategory(): { category: string; topic: Topic }[] {
+  return (Object.entries(CATEGORY_TOPICS) as [string, Topic[]][]).flatMap(([category, topics]) =>
+    topics.map((topic) => ({ category, topic }))
+  );
+}
+
+export function findTopicBySlug(slug: string): { category: string; topic: Topic } | undefined {
+  return allTopicsWithCategory().find((t) => t.topic.slug === slug);
+}
+
+/** Real content count for a topic across articles, insights and cases. */
+export function topicContentCount(slug: string): number {
+  return (
+    articlesByTopic(slug).length +
+    INSIGHTS.filter((i) => i.topic === slug).length +
+    CASES.filter((c) => c.topic === slug).length
+  );
+}
 
 export const CATEGORIES: { key: CategoryKey; href: string; label: string; short: string; description: string }[] = [
   { key: "growth", href: "/growth", label: "Growth & Inquiry", short: "Growth", description: "Cognition, self-worth, emotional wellbeing, and the steady work of becoming." },

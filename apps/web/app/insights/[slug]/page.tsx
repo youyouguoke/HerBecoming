@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { INSIGHTS, ARTICLES } from "@/lib/content";
 import { DispatchCard, categoryTone, categoryLabel } from "@/components/content/DispatchCard";
 import { TextLink } from "@/components/content/SectionHeader";
+import { RelatedTopics } from "@/components/content/RelatedTopics";
 
 export function generateStaticParams() {
   return INSIGHTS.map((i) => ({ slug: i.slug }));
@@ -91,6 +92,8 @@ export default function InsightPage({ params }: { params: { slug: string } }) {
           </div>
         </section>
       )}
+
+      <RelatedTopics topicSlug={insight.topic} />
     </main>
   );
 }
