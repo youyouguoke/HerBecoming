@@ -38,6 +38,18 @@ export default function GrowthPage() {
         gridNote:
           "Longform inquiries from the growth archive — each preserving the mentor's viewpoint with editorial context.",
         featureCard: { kind: "case", slug: "reframing-a-weakness" },
+        spotlight: {
+          eyebrow: "The Inner Work, Named",
+          title: "Questions Most Self-Improvement Skips",
+          note:
+            "Demystification, the explanation habit, energy as the real budget, and wanting what is actually yours — the interior questions particular to women's lives, asked without theater.",
+          articleSlugs: [
+            "a-grand-demystification",
+            "the-over-explanation-habit",
+            "energy-is-the-real-budget",
+            "want-what-you-actually-want",
+          ],
+        },
         reflection: {
           articleSlug: "emotional-stability",
           badge: "Guided Inquiry",

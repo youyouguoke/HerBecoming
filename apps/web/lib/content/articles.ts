@@ -670,4 +670,201 @@ Then the archive's decision method closes the loop: 行动推动决策 — let a
     relatedInsights: ["anxiety-dissolves-into-specifics"],
     relatedArticles: ["financial-autonomy-first-freedom", "career-leverage", "returning-after-a-pause"],
   },
+  // ---------------------------------------------------------------------------
+  // source: 知识蒸馏认知篇祛魅纲领(§认知核心纲领「全面祛魅与独立」) + 编辑部原创展开。
+  // 金句引用已核对原文(00 文档 L437/L489)。
+  {
+    kind: "article",
+    slug: "a-grand-demystification",
+    title: "A Grand Demystification: Taking the Aura Off People, Titles, and Marriage",
+    subtitle:
+      "The archive calls it 祛魅 — demystification. Not cynicism: clear eyes. What changes when you stop kneeling to what merely shines.",
+    summary:
+      "Aura is borrowed light. Demystification — seeing love, prestige, titles, and marriage as they actually are — is the first quiet move of an independent self.",
+    topic: "self-worth",
+    category: "growth",
+    cover: "art-demystify",
+    tags: ["demystification", "self-worth", "independence", "clear-eyes"],
+    author: AUTHOR,
+    publishedAt: "2026-11-23",
+    readingTime: 7,
+    sections: [
+      {
+        heading: "What Aura Actually Is",
+        body: "Some people, institutions, and ideas carry an aura — a glow that makes us smaller in their presence. A prestigious employer. A partner who seems effortlessly certain. The idea of marriage itself, lit up by decades of film and family expectation. The archive's observation is that this glow is mostly **borrowed light**: it is made of our own attention, our own wish, and other people's confidence projected back at us. The person still goes to the bathroom in the morning. The title still describes a job someone has to actually do. Demystification is not contempt. It is simply refusing to kneel to what merely shines. The editorial board's version of this is blunter: you cannot make a clear-eyed decision about anything you have placed on a pedestal. Pedestals are bad vantage points.",
+      },
+      {
+        heading: "祛魅: See the Mechanism, Keep the Warmth",
+        body: "The archive names the practice 祛魅 — demystification — and assigns it a specific scope: love, halo, men, marriage, seen plainly, followed by the sentence it always pairs with: economic independence as the first step of personal independence. The order matters. Demystification without independence is just disillusionment, and disillusionment curdles into either bitterness or a new pedestal. Independence without demystification is fragile, because an aura you still believe in can purchase your compliance at any moment. The practice itself is mundane. When you feel the glow, name the mechanism: what does this person, title, or institution actually *do*? Who benefits from my awe? What would I decide if I were unimpressed? You do not have to stop loving what you see clearly.",
+        insight: "\"人生是一场盛大的祛魅。\" — Life is one long demystification. (Source: 认知核心纲领; the editorial reading treats it as a practice, not a single disillusionment)",
+      },
+      {
+        heading: "The Pedestal Tax",
+        body: "Every pedestal you maintain costs something specific: a decision you would not otherwise make, a standard you stop applying, a question you do not ask. Women are often trained to pay this tax early — to treat certain people and certain life stages as automatically above examination. The alternative is not a cold, auditing temperament. It is the difference between admiration and submission. Admire skill, keep warmth, and still check the bill. The archive's sharpest formulation of the payoff is that you should hold the power to say no in every domain of your life — and awe is precisely what makes saying no feel impossible. A clear eye is not a weapon. It is the price of an unbought yes.",
+      },
+    ],
+    takeaways: [
+      "Aura is mostly borrowed light — attention and expectation, not substance.",
+      "Demystification and independence are a pair; one without the other becomes disillusionment or fragility.",
+      "Awe is what makes saying no feel impossible; a clear eye is the price of an unbought yes.",
+    ],
+    practicalApplication:
+      "Pick one thing that currently glows for you — a person, a title, a life stage. Write down what it concretely does, who maintains its image, and what you have decided *because* it glows. Decide one thing again, unimpressed.",
+    reflectionQuestions: [
+      "What in my life currently sits on a pedestal — and what is the pedestal costing me?",
+      "When I remove the glow, what is left that I genuinely admire?",
+      "Which of my yeses were bought by awe rather than chosen?",
+    ],
+    relatedScripts: ["defining-your-own-role"],
+    relatedCases: [],
+    relatedArticles: ["strong-vs-fragile-mindset", "financial-autonomy-first-freedom"],
+    relatedInsights: ["anxiety-dissolves-into-specifics"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 知识蒸馏职场沟通章(L189「别解释」) + 编辑部原创展开。
+  {
+    kind: "article",
+    slug: "the-over-explanation-habit",
+    title: "The Over-Explanation Habit: Why You Keep Justifying Yourself",
+    subtitle:
+      "Some of us narrate our every move, as if a tribunal were perpetually in session. It is not. Put the defense brief down.",
+    summary:
+      "Constant explaining is not thoroughness — it is a bid for preemptive approval. The archive's rule (越解释气场越弱) is blunt; the editorial version keeps the useful part and drops the theater.",
+    topic: "emotional-wellbeing",
+    category: "growth",
+    cover: "art-over-explanation",
+    tags: ["over-explaining", "communication", "self-trust", "anxiety"],
+    author: AUTHOR,
+    publishedAt: "2026-11-23",
+    readingTime: 7,
+    sections: [
+      {
+        heading: "The Tribunal That Isn't There",
+        body: "Some of us announce our reasoning in advance, justify every choice out loud, and add a closing argument to every email. Watch the habit closely and it confesses: it is not a communication style, it is a **bid for preemptive approval** — an attempt to be exonerated before any accusation has been made. The tribunal is usually empty. The people who genuinely hold power over your life are few, and most of them are not taking testimony. The habit is also expensive: it spends your attention on imaginary cross-examinations, and it trains listeners to expect that your positions are negotiable. If you must explain everything, you have implicitly told everyone that anything might be unjustifiable.",
+      },
+      {
+        heading: "The Archive's Rule, and the Half We Keep",
+        body: "The mentor archive states the rule in one line: the more you explain, the weaker your presence — every explanation is an invitation to find fault. As a universal law this is overclaimed presence-theater; some explanations are obligations of respect, and refusing all of them is not strength but rudeness dressed as confidence. The editorial board keeps the half that survives scrutiny: explanations are for people who genuinely need them, in proportion, after the decision — not as a nervous preface to every move. The test is simple. Are you explaining so the other person can *act*, or so that you can *feel acquitted*? The first is communication. The second is the habit, and the habit can be retired without becoming cold.",
+        insight: "\"别解释：越解释气场越弱，越给别人挑你毛病的机会。\" — Do not over-explain: the more you explain, the weaker your presence, and the more openings you hand others to find fault. (Source: 职场沟通; an experience-based claim — HerBecoming keeps the useful half: explain for action, not for acquittal)",
+      },
+      {
+        heading: "Replacing the Reflex",
+        body: "The habit retreats when the underlying bid is answered elsewhere. Three replacements, in order of depth. First, shorten mechanically: cut every justification to one sentence, then to zero where no one needs it. Second, redirect: notice in the moment whom you are actually addressing — usually an internalized critic, not the person in front of you. Third, and the real work: make a few decisions whose only justification is *I chose this*, and let them stand unaccompanied. Some will draw questions. Answer the real ones plainly. The rest are weather. Presence is not the absence of explanation; it is the absence of the apology underneath it.",
+      },
+    ],
+    takeaways: [
+      "Over-explaining is a bid for preemptive approval, not thoroughness.",
+      "Explain so others can act — not so you can feel acquitted.",
+      "Presence is not the absence of explanation, but of the apology beneath it.",
+    ],
+    practicalApplication:
+      "For one week, audit your written messages: delete every justification that answers a question nobody asked. Count how many disappear. Then try the same aloud, once a day.",
+    reflectionQuestions: [
+      "Whom am I addressing when I over-explain — this person, or an internalized critic?",
+      "Which of my recent decisions would stand on 'I chose this' alone?",
+      "What do I fear will happen if I simply stop after the sentence that states the fact?",
+    ],
+    relatedScripts: [],
+    relatedCases: [],
+    relatedArticles: ["emotional-stability", "healthy-boundaries-in-love"],
+    relatedInsights: ["anxiety-dissolves-into-specifics", "value-is-signaled-not-self-declared"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 知识蒸馏精力管理章(L253/L259) + 反内耗章(L426) + 编辑部原创展开。
+  // 引句已核对原文。
+  {
+    kind: "article",
+    slug: "energy-is-the-real-budget",
+    title: "Energy Is the Real Budget: Spending What You Actually Have",
+    subtitle:
+      "Time management assumes you arrive at every hour equally alive. You do not. The scarcer currency is energy, and most of us have never audited it.",
+    summary:
+      "The archive ranks energy above time as the resource that decides outcomes. A practical audit: where your hours go is visible; where your aliveness goes usually is not.",
+    topic: "emotional-wellbeing",
+    category: "growth",
+    cover: "art-energy-budget",
+    tags: ["energy", "rest", "priorities", "sustainable-ambition"],
+    author: AUTHOR,
+    publishedAt: "2026-11-23",
+    readingTime: 7,
+    sections: [
+      {
+        heading: "The Currency Nobody Audits",
+        body: "Most planning tools assume time is the constraint, and that you arrive at every hour with the same amount of yourself available. Neither is true. An hour at the start of your day and an hour after three draining interactions are not the same asset, yet we schedule them identically and then blame our discipline when the second hour yields a tenth of the first. The archive ranks the resources accordingly: energy management matters more than time management, because time is uniform and energy is not. The practical implication is uncomfortable: you can look busy for years while quietly bankrupting the currency that actually decides outcomes.",
+      },
+      {
+        heading: "The Leak Is Usually Not Work",
+        body: "Most energy loss is not expenditure — it is **leakage**. The archive's diagnosis of inner friction is precise: you are not drained by the tasks themselves but by the running commentary about them, the imagined audiences, the replays, the arguments you are conducting in your head with people who are not in the room. The mentor's line on this is almost aphoristic, and it is the most useful energy audit available: friction means you are processing love and approval, not goals. You cannot schedule your way out of that leak. You can only notice it and redirect the processing toward the actual target.",
+        insight: "\"内耗的本质是你没有在思考目标，你在思考爱。\" — The essence of inner friction is that you are not thinking about your goals; you are thinking about love. (Source: 反内耗; an interpretive claim — a diagnostic lens, not a measurement)",
+      },
+      {
+        heading: "Spending Deliberately",
+        body: "Once you see energy as the real budget, management becomes almost financial. Identify your high-yield hours — most people have two to four a day — and defend them the way you would defend money. Assign your most consequential work there, and let low-yield hours absorb the administrative residue. Audit the three largest leaks weekly: which obligations, conversations, or mental loops consumed aliveness without returning anything? Some obligations cannot be dropped; they can be *time-boxed*, which at least converts an open leak into a closed expense. The archive's closing principle is blunt: put energy into the most valuable things, because whatever you do not deliberately fund will be quietly funded by your reserve — and the reserve is what your health, your patience, and your judgment are made of.",
+      },
+    ],
+    takeaways: [
+      "Time is uniform; energy is not. Schedule the second with the first in mind.",
+      "Most energy loss is leakage — processing approval instead of goals — not expenditure.",
+      "Defend high-yield hours, time-box the obligatory leaks, and audit the budget weekly.",
+    ],
+    practicalApplication:
+      "For five workdays, note your two best hours and your three biggest energy leaks. Next week, move one consequential task into a best hour and time-box one leak. Compare the weeks.",
+    reflectionQuestions: [
+      "Where does my aliveness actually go — as opposed to where my calendar says it goes?",
+      "Which recurring drain am I treating as a fixed cost that is actually a choice?",
+      "What am I funding out of my reserve that should be funded by a decision instead?",
+    ],
+    relatedScripts: [],
+    relatedCases: [],
+    relatedArticles: ["emotional-stability", "strong-vs-fragile-mindset"],
+    relatedInsights: ["anxiety-dissolves-into-specifics"],
+  },
+  // ---------------------------------------------------------------------------
+  // source: 知识蒸馏自我认知章(L85) + 财商入门(L222) + 恋爱脑纲领(L21/L501) + 编辑部原创展开。
+  {
+    kind: "article",
+    slug: "want-what-you-actually-want",
+    title: "Do You Want It — or Were You Told to Want It?",
+    subtitle:
+      "An overheated wanting, aimed at whatever glitters, is the archive's definition of 恋爱脑 in civilian clothes. The remedy is not wanting less. It is wanting your own things.",
+    summary:
+      "The archive distinguishes wanting results from wanting processes, and other people's scripts from your own desires. Desire audited is not desire diminished.",
+    topic: "strong-weak-mindset",
+    category: "growth",
+    cover: "art-own-desire",
+    tags: ["desire", "agency", "self-knowledge", "focus"],
+    author: AUTHOR,
+    publishedAt: "2026-11-23",
+    readingTime: 7,
+    sections: [
+      {
+        heading: "The Difference Between a Hunger and a Script",
+        body: "Some wanting is native: you have done the thing in question, or its nearest neighbor, and you want more of it. Some wanting is **scripted**: you have been shown the object so often — the role, the milestone, the kind of partner, the kind of life — that desire formed around the image rather than the experience. Telling them apart is harder than it sounds, because scripts borrow the intensity of real hunger. The archive's category for the overheated version is 恋爱脑 — the brain-on-romance state — defined not as loving too much but as wanting **results without processes**: the relationship without the dailiness, the wealth without the work, the admiration without the skill. The civilian version of the same state is a life built entirely of trophies you were told to polish.",
+      },
+      {
+        heading: "Results vs. Processes",
+        body: "The archive's sharpest diagnostic tool for desire is embarrassingly simple: separate what you want from what you want to *do*. Wanting money, the archive observes, is not the same as wanting to earn — many people want the result and, confronted with the process, quietly retreat. The same structure hides everywhere. Wanting a career is not wanting the Tuesday of it. Wanting a partnership is not wanting the negotiation of it. When you audit a want, ask what its ordinary Wednesday looks like, and whether you want that too. If the honest answer is no, you have found a result-want. Result-wants are not shameful — they are simply poor foundations. Processes you love are load-bearing; results you merely covet are decoration.",
+      },
+      {
+        heading: "What You Actually Want Is Allowed",
+        body: "The end of the audit is not diminished wanting. It is **permission**. The archive's advice for the overheated state is, beneath the phrasing, an instruction to redirect rather than suppress: be clear-eyed, weigh your interests, and pour the wanting into what you genuinely love to do — because focus on a loved process is the only version of wanting that does not need an audience. Much of the exhaustion women report is not desire but *counterfeit* desire: chasing approved objects with unapproved fatigue. The editorial board adds the sentence this topic most needs: what you actually want is allowed, including when it is small, unfashionable, or legible to no one but you. A modest want that is yours will carry you further than a magnificent one that was issued to you.",
+      },
+    ],
+    takeaways: [
+      "Scripts borrow the intensity of real hunger; audit by asking what the ordinary Wednesday of a want looks like.",
+      "Result-wants (wanting wealth, titles, relationships) are not foundations; processes you love are.",
+      "What you actually want is allowed — even when it is small or legible to no one but you.",
+    ],
+    practicalApplication:
+      "List your three loudest current wants. For each, write the ordinary Wednesday of having it. Mark which ones survive the Wednesday test, and redirect one unit of weekly time toward a process you love.",
+    reflectionQuestions: [
+      "Which of my loudest wants is a result I covet rather than a process I love?",
+      "Whose approval is this want answering to?",
+      "What do I want that I have never admitted, because it seemed too small?",
+    ],
+    relatedScripts: ["defining-your-own-role"],
+    relatedCases: [],
+    relatedArticles: ["a-grand-demystification", "wealth-mindset"],
+    relatedInsights: ["earn-by-solving-sell-time-once"],
+  },
 ];
