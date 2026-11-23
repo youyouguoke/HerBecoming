@@ -19,7 +19,15 @@ export async function onRequest(context) {
     redirect: "manual",
   });
 
-  const respHeaders = new Headers(resp.headers);
+  const respHeaders = new Headers();
+  for (const [key, value] of resp.headers) {
+    if (key.toLowerCase() !== "set-cookie") {
+      respHeaders.append(key, value);
+    }
+  }
+  for (const cookie of resp.headers.getSetCookie()) {
+    respHeaders.append("Set-Cookie", cookie);
+  }
   respHeaders.delete("content-security-policy");
   respHeaders.delete("x-frame-options");
   respHeaders.set("Access-Control-Allow-Origin", url.origin);

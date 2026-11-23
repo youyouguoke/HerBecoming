@@ -21,8 +21,21 @@ export async function onRequest(context) {
     redirect: "manual",
   });
 
-  // Build response with adjusted headers
-  const respHeaders = new Headers(resp.headers);
+  // Build response with adjusted headers.
+  // Cloudflare Workers/ Pages Functions must preserve multiple Set-Cookie headers.
+  // `new Headers(resp.headers)` collapses Set-Cookie into a single comma-separated
+  // value, which breaks cookie parsing in browsers. We copy all non-Set-Cookie
+  // headers, then append each Set-Cookie header individually.
+  const respHeaders = new Headers();
+  for (const [key, value] of resp.headers) {
+    if (key.toLowerCase() !== "set-cookie") {
+      respHeaders.append(key, value);
+    }
+  }
+  for (const cookie of resp.headers.getSetCookie()) {
+    respHeaders.append("Set-Cookie", cookie);
+  }
+
   // Remove problematic headers
   respHeaders.delete("content-security-policy");
   respHeaders.delete("x-frame-options");

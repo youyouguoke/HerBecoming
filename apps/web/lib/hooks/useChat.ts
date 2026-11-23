@@ -17,6 +17,7 @@ interface GuestContext {
   sessionId: string;
   conversationId?: string;
   usedCount: number;
+  lastUsedDate?: string; // ISO date YYYY-MM-DD, for daily reset
 }
 
 interface ConversationSummary {
@@ -25,12 +26,26 @@ interface ConversationSummary {
   updatedAt: string;
 }
 
+function getTodayKey(): string {
+  const now = new Date();
+  const y = now.getFullYear();
+  const m = String(now.getMonth() + 1).padStart(2, "0");
+  const d = String(now.getDate()).padStart(2, "0");
+  return `${y}-${m}-${d}`;
+}
+
 function loadGuestContext(): GuestContext | null {
   if (typeof window === "undefined") return null;
   try {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return null;
-    return JSON.parse(raw) as GuestContext;
+    const ctx = JSON.parse(raw) as GuestContext;
+    // Reset daily free quota if the stored date is not today
+    if (ctx.lastUsedDate && ctx.lastUsedDate !== getTodayKey()) {
+      ctx.usedCount = 0;
+      ctx.lastUsedDate = getTodayKey();
+    }
+    return ctx;
   } catch {
     return null;
   }
@@ -58,17 +73,14 @@ function saveLocalMessages(messages: ChatMessage[]) {
 }
 
 function apiUrl(): string {
-  // API backend is at api.herbecoming.app (baked in at build time via NEXT_PUBLIC_API_URL)
-  return process.env.NEXT_PUBLIC_API_URL || "";
+  // Use same-origin proxy so session cookies are sent automatically.
+  return "";
 }
 
 async function fetchHistory(sessionId: string, conversationId: string): Promise<ChatMessage[]> {
   try {
-    const base = apiUrl();
-    const endpoint = base
-      ? `${base}/api/chat/history?type=messages&sessionId=${encodeURIComponent(sessionId)}&conversationId=${encodeURIComponent(conversationId)}`
-      : `/api/chat/history?type=messages&sessionId=${encodeURIComponent(sessionId)}&conversationId=${encodeURIComponent(conversationId)}`;
-    const res = await fetch(endpoint);
+    const endpoint = `/api/chat/history?type=messages&sessionId=${encodeURIComponent(sessionId)}&conversationId=${encodeURIComponent(conversationId)}`;
+    const res = await fetch(endpoint, { credentials: "include" });
     if (!res.ok) return [];
     const data = await res.json();
     return data.messages || [];
@@ -79,9 +91,8 @@ async function fetchHistory(sessionId: string, conversationId: string): Promise<
 
 async function fetchConversations(): Promise<ConversationSummary[]> {
   try {
-    const base = apiUrl();
-    const endpoint = base ? `${base}/api/chat/history?type=conversations` : "/api/chat/history?type=conversations";
-    const res = await fetch(endpoint);
+    const endpoint = "/api/chat/history?type=conversations";
+    const res = await fetch(endpoint, { credentials: "include" });
     if (!res.ok) return [];
     const data = await res.json();
     return data.conversations || [];
@@ -106,18 +117,36 @@ export function useChat() {
   const openLoginWall = useCallback(() => setShowLoginWall(true), []);
   const closeLoginWall = useCallback(() => setShowLoginWall(false), []);
 
+  const clearUrlParams = useCallback(() => {
+    if (typeof window === "undefined") return;
+    const url = new URL(window.location.href);
+    let changed = false;
+    if (url.searchParams.has("new")) {
+      url.searchParams.delete("new");
+      changed = true;
+    }
+    if (url.searchParams.has("history")) {
+      url.searchParams.delete("history");
+      changed = true;
+    }
+    if (changed) {
+      window.history.replaceState({}, "", url.toString());
+    }
+  }, []);
+
   const startNewConversation = useCallback(() => {
     setMessages([]);
     setConversationId("");
     setStatus("idle");
     setError(null);
-    const newSessionId = sessionId || nanoid();
+    const newSessionId = nanoid();
     setSessionId(newSessionId);
-    saveGuestContext({ sessionId: newSessionId, usedCount });
+    saveGuestContext({ sessionId: newSessionId, usedCount: 0, lastUsedDate: getTodayKey() });
     if (typeof window !== "undefined") {
       localStorage.removeItem(MESSAGES_STORAGE_KEY);
     }
-  }, [usedCount, sessionId]);
+    clearUrlParams();
+  }, [clearUrlParams]);
 
   const loadConversation = useCallback(async (id: string) => {
     if (!id) return;
@@ -136,11 +165,8 @@ export function useChat() {
 
     // Authenticated: fetch from server
     try {
-      const base = apiUrl();
-      const endpoint = base
-        ? `${base}/api/chat/history?type=messages&conversationId=${encodeURIComponent(id)}`
-        : `/api/chat/history?type=messages&conversationId=${encodeURIComponent(id)}`;
-      const res = await fetch(endpoint);
+      const endpoint = `/api/chat/history?type=messages&conversationId=${encodeURIComponent(id)}`;
+      const res = await fetch(endpoint, { credentials: "include" });
       if (!res.ok) return;
       const data = await res.json();
       const loaded: ChatMessage[] = (data.messages || []).map((m: any) => ({
@@ -179,12 +205,31 @@ export function useChat() {
   }, [isAuthenticated]);
 
   useEffect(() => {
+    if (typeof window === "undefined") return;
+    const params = new URLSearchParams(window.location.search);
+    const wantNew = params.get("new") === "1";
+    if (wantNew) {
+      setMessages([]);
+      setConversationId("");
+      const newSessionId = nanoid();
+      setSessionId(newSessionId);
+      saveGuestContext({ sessionId: newSessionId, usedCount: 0, lastUsedDate: getTodayKey() });
+      localStorage.removeItem(MESSAGES_STORAGE_KEY);
+      clearUrlParams();
+      return;
+    }
+
     const ctx = loadGuestContext();
     if (ctx) {
       setSessionId(ctx.sessionId);
       if (ctx.conversationId) setConversationId(ctx.conversationId);
       setUsedCount(ctx.usedCount || 0);
-      if (ctx.conversationId && ctx.sessionId) {
+      // Only fetch anonymous conversation history when not logged in.
+      // After login, the conversation is migrated to the user account and
+      // anonymousSessionId is cleared, so the anonymous history endpoint
+      // would return 403. Logged-in users load their history via
+      // loadConversations/loadConversation instead.
+      if (ctx.conversationId && ctx.sessionId && !isAuthenticated) {
         fetchHistory(ctx.sessionId, ctx.conversationId).then((serverMessages) => {
           if (serverMessages && serverMessages.length > 0) {
             setMessages(serverMessages);
@@ -200,9 +245,9 @@ export function useChat() {
     } else {
       const newSessionId = nanoid();
       setSessionId(newSessionId);
-      saveGuestContext({ sessionId: newSessionId, usedCount: 0 });
+      saveGuestContext({ sessionId: newSessionId, usedCount: 0, lastUsedDate: getTodayKey() });
     }
-  }, []);
+  }, [isAuthenticated, clearUrlParams]);
 
   // Load conversation list when auth state becomes known
   useEffect(() => {
@@ -241,10 +286,10 @@ export function useChat() {
       setError(null);
 
       try {
-        const base = apiUrl();
-        const endpoint = base ? `${base}/api/chat` : "/api/chat";
+        const endpoint = "/api/chat";
         const res = await fetch(endpoint, {
           method: "POST",
+          credentials: "include",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({
             sessionId,
@@ -261,6 +306,7 @@ export function useChat() {
             sessionId,
             conversationId,
             usedCount: DAILY_FREE_LIMIT_ANON,
+            lastUsedDate: getTodayKey(),
           });
           return;
         }
@@ -297,6 +343,7 @@ export function useChat() {
             sessionId: data.sessionId,
             conversationId: data.conversationId,
             usedCount: next,
+            lastUsedDate: getTodayKey(),
           });
           return next;
         });
@@ -324,10 +371,10 @@ export function useChat() {
     async (messageId: string, helpful: boolean) => {
       if (!isAuthenticated || !messageId) return false;
       try {
-        const base = apiUrl();
-        const endpoint = base ? `${base}/api/chat/feedback` : "/api/chat/feedback";
+        const endpoint = "/api/chat/feedback";
         const res = await fetch(endpoint, {
           method: "POST",
+          credentials: "include",
           headers: { "Content-Type": "application/json" },
           body: JSON.stringify({ messageId, helpful }),
         });
@@ -378,3 +425,5 @@ export function useChat() {
     closeLoginWall,
   };
 }
+
+export type ChatHook = ReturnType<typeof useChat>;

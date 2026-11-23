@@ -1,7 +1,5 @@
-"use client";
-
-import { ChatShell } from "@/components/chat/ChatShell";
+import { ChatPageContent } from "@/components/chat/ChatPageContent";
 
 export default function ChatPage() {
-  return <ChatShell />;
+  return <ChatPageContent />;
 }

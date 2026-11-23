@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import { useChat } from "@/lib/hooks/useChat";
 import { ChatHeaderProvider } from "./ChatHeaderContext";
 import { WelcomeState } from "./WelcomeState";
@@ -25,12 +25,25 @@ export function ChatShell() {
     submitFeedback,
     conversations,
     sessionId,
+    isAuthenticated,
     showLoginWall,
     closeLoginWall,
   } = useChat();
 
   const [listOpen, setListOpen] = useState(false);
   const isEmpty = messages.length === 0;
+
+  // Desktop: auto-open history panel for logged-in users when they have conversations
+  useEffect(() => {
+    if (
+      isAuthenticated &&
+      conversations.length > 0 &&
+      typeof window !== "undefined" &&
+      window.innerWidth >= 768
+    ) {
+      setListOpen(true);
+    }
+  }, [isAuthenticated, conversations.length]);
 
   if (status === "crisis") {
     return <CrisisPanel />;
@@ -40,6 +53,7 @@ export function ChatShell() {
     <ChatHeaderProvider
       onNewConversation={startNewConversation}
       onToggleHistory={() => setListOpen((v) => !v)}
+      isHistoryOpen={listOpen}
     >
       <div className="relative flex flex-col flex-1 min-h-0 bg-background text-on-background">
         {showLoginWall && <LoginWall anonymousSessionId={sessionId} onClose={closeLoginWall} />}

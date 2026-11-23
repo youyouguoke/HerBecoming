@@ -5,8 +5,8 @@ import { usePathname } from "next/navigation";
 import { useState, useRef, useEffect } from "react";
 import { useSession, signIn, signOut } from "next-auth/react";
 import { useI18n } from "@/components/providers/I18nProvider";
-import { useChatHeader } from "@/components/chat/ChatHeaderContext";
 import { Logo } from "@/components/ui/Logo";
+import { useChatHeaderActions } from "@/components/chat/ChatHeaderActionsProvider";
 
 // Google "G" logo SVG
 function GoogleIcon({ className = "w-4 h-4" }: { className?: string }) {
@@ -40,8 +40,8 @@ export function GlobalHeader() {
   const menuRef = useRef<HTMLDivElement>(null);
 
   const isAuthenticated = status === "authenticated";
+  const { actions: chatHeader } = useChatHeaderActions();
   const isChatPage = pathname === "/chat";
-  const chatHeader = useChatHeader();
 
   // Close dropdown on outside click
   useEffect(() => {
@@ -64,32 +64,39 @@ export function GlobalHeader() {
           <Logo variant="header" />
         </Link>
 
-        {/* Center: chat controls on /chat */}
-        {isChatPage && chatHeader && (
-          <div className="flex items-center gap-2">
-            <button
-              onClick={chatHeader.onToggleHistory}
-              className="text-primary hover:opacity-80 transition-opacity flex items-center gap-2 p-2"
-              aria-label="History"
-            >
-              <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              <span className="hidden sm:inline font-label-md text-label-md">{t("history.title")}</span>
-            </button>
-
-            <button
-              onClick={chatHeader.onNewConversation}
-              className="text-primary hover:opacity-80 transition-opacity flex items-center gap-2 p-2"
-            >
-              <span className="text-lg">+</span>
-              <span className="hidden sm:inline font-label-md text-label-md">{t("history.new_conversation")}</span>
-            </button>
-          </div>
-        )}
-
-        {/* Right: actions */}
         <div className="flex items-center gap-3">
+          {/* Chat page quick actions: History and New */}
+          {isChatPage && chatHeader && (
+            <>
+              {chatHeader.isAuthenticated && (
+                <button
+                  onClick={chatHeader.onToggleHistory}
+                  className={`group inline-flex items-center gap-2 rounded-full px-4 py-2 transition-colors ${
+                    chatHeader.isHistoryOpen
+                      ? "bg-primary text-on-primary"
+                      : "text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface"
+                  }`}
+                  aria-label={t("history.title")}
+                >
+                  <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                  </svg>
+                  <span className="font-label-md text-label-md hidden sm:inline">{t("history.title")}</span>
+                </button>
+              )}
+              <button
+                onClick={chatHeader.onNewConversation}
+                className="group inline-flex items-center gap-2 rounded-full px-4 py-2 transition-colors text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface"
+                aria-label={t("history.new_conversation")}
+              >
+                <svg className="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M12 4v16m8-8H4" />
+                </svg>
+                <span className="font-label-md text-label-md hidden sm:inline">{t("history.new_conversation")}</span>
+              </button>
+            </>
+          )}
+
           {/* Sign-in button or User menu */}
           {isAuthenticated ? (
             /* Logged in: user pill with dropdown */
