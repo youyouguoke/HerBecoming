@@ -30,7 +30,7 @@ const SUGGESTED = [
 const PRINCIPLES = [
   {
     title: "Grounded in the archive",
-    desc: "A Mentor draws on HerBecoming's published essays, cases and frameworks — and distinguishes platform knowledge from its own reasoning.",
+    desc: "A Mentor draws on HerBecoming's published essays, cases and frameworks — material edited under the four-question standard (original view, when it applies, limits and risks, a healthier practice) — and distinguishes platform knowledge from its own reasoning.",
   },
   {
     title: "You decide",

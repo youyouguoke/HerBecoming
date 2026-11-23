@@ -70,10 +70,18 @@ export default function ToolkitPage() {
                 </p>
               </div>
               <div className="lg:col-span-4 lg:text-right">
-                <p className="font-body-sm text-body-sm text-outline max-w-xs lg:ml-auto leading-relaxed">
-                  A quiet ledger of conversation blueprints, analyzed case studies, structured
-                  mental models, and tactile growth exercises formulated for the deliberate life.
-                </p>
+                <div className="border border-outline-variant/60 bg-surface-container-lowest p-5 text-left">
+                  <div className="font-label-caps text-label-caps uppercase tracking-[0.2em] text-primary pb-2">
+                    The Four-Question Standard
+                  </div>
+                  <p className="text-[13px] leading-relaxed text-on-surface-variant">
+                    Every script, case, and framework here is published with four
+                    labeled parts: the archive's original view, when it applies,
+                    its limits and risks, and a healthier practice. Source
+                    material that cannot carry all four is declined — read the
+                    Editorial Reading block on any entry before using it.
+                  </p>
+                </div>
               </div>
             </div>
 

@@ -13,6 +13,10 @@ const SECTIONS = [
     p: "HerBecoming's first content batch is distilled from a private mentor archive — a body of teaching on cognition, relationships, career and communication. We preserve the original observations and mark their origin. The archive is a starting point, not the final editorial word.",
   },
   {
+    h: "The four-question standard",
+    p: "Every practical entry in the Toolkit — conversation scripts, case analyses, and thinking frameworks — is published under one editorial standard with four labeled parts: the archive's original view, faithfully presented and attributed; the situations where it genuinely applies; its limits and the ways it is commonly misused; and a healthier practice that respects both parties' agency. Entries that cannot carry all four parts are not published in the Toolkit. Quotes are preserved verbatim with attribution and read under the same four questions.",
+  },
+  {
     h: "Context over absolutes",
     p: "Source material sometimes states strong claims (for example, that relationships run on exchange). We present such views honestly, then add the editorial perspective: real relationships vary in their mix of emotion, duty and resources, and no single logic explains all of them. Absolute claims are contextualized, not amplified.",
   },
