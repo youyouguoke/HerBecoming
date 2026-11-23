@@ -8,6 +8,20 @@ import type { CoverKey } from "./images";
 
 export type CategoryKey = "growth" | "relationships" | "career" | "toolkit";
 
+/** Unified editorial standard for all Toolkit content (user-specified, 2026-11):
+ *  original view / when it applies / limits & risks / a healthier practice. */
+export interface EditorialFrame {
+  /** 原始观点 — the archive's viewpoint, faithfully presented and attributed. */
+  original: string;
+  /** 适用场景 — the situations where this has genuine reference value. */
+  appliesWhen: string;
+  /** 局限与风险 — where the framing breaks or is commonly misused. */
+  limits: string;
+  /** 更健康的实践 — an alternative that respects both parties' agency. */
+  healthierPractice: string;
+}
+
+
 export interface ContentMeta {
   slug: string;
   title: string;
@@ -70,6 +84,8 @@ export interface Script extends ContentMeta {
   expressions: ScriptExpression[];
   explanation: string; // why this works
   cautions: string[];
+  /** Unified editorial standard (原始观点/适用场景/局限与风险/更健康的实践). */
+  editorialFrame: EditorialFrame;
 }
 
 export interface CaseStudy extends ContentMeta {
@@ -83,6 +99,8 @@ export interface CaseStudy extends ContentMeta {
   lessons: string[];
   limitations: string; // applicability boundary, de-identified disclaimer
   readingTime: number;
+  /** Unified editorial standard (原始观点/适用场景/局限与风险/更健康的实践). */
+  editorialFrame: EditorialFrame;
 }
 
 export interface Quote extends ContentMeta {
@@ -105,4 +123,6 @@ export interface Method extends ContentMeta {
   steps: MethodStep[];
   example: string;
   practice: string; // self-exercise
+  /** Unified editorial standard (原始观点/适用场景/局限与风险/更健康的实践). */
+  editorialFrame: EditorialFrame;
 }

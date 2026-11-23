@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { METHODS } from "@/lib/content";
+import { EditorialFrameBlock } from "@/components/toolkit/editorial-frame";
 
 interface Props {
   params: { slug: string };
@@ -114,6 +115,9 @@ export default function MethodDetailPage({ params }: Props) {
             </p>
           </div>
         </section>
+
+        {/* Unified editorial standard */}
+        <EditorialFrameBlock frame={m.editorialFrame} />
 
         {/* Related methods */}
         <section className="border-t border-outline-variant/40 pt-12">

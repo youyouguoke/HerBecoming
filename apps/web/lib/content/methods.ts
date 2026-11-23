@@ -12,6 +12,13 @@ export const METHODS: Method[] = [
   {
     kind: "method",
     slug: "action-driven-decision",
+    editorialFrame: {
+      original: "行动推动决策 — action drives decision: stop searching for the already-correct option; set a concrete action standard, act, and let results decide. Not finding the right choice but making your choice right (不是找到正确的选项,而是让选择变正确).",
+      appliesWhen: "Reversible, testable decisions stalled for weeks by deliberation — pricing, launching, job changes, commitment questions where a trial is possible.",
+      limits: "Applied to irreversible, high-stakes moves with no trial path (major surgery, emigration with children, large illiquid investments), the method mistakes motion for information.",
+      healthierPractice: "For irreversible decisions, invert the ratio: slow analysis first, small probes second, commitment last — and use the action standard only where reality can actually answer it.",
+    },
+
     title: "Decide by Moving",
     summary:
       "Replace the search for the correct option with an action standard — advance when results meet the bar, withdraw when they do not.",
@@ -62,6 +69,13 @@ export const METHODS: Method[] = [
   {
     kind: "method",
     slug: "rules-first-boundary-setting",
+    editorialFrame: {
+      original: "先小人后君子 — be the “petty person” first, the gentleman second: rules while cool-headed and slightly distant, warmth only on standing structure; benefits scale with verified stage, not hope (会员制逻辑). Rules protect both parties (立规则是保护双方利益).",
+      appliesWhen: "Entering or renegotiating recurring relationships with real stakes — work engagements, partnerships, family expectations, financial entanglements; or repairing one where rules were assumed but never stated.",
+      limits: "Rules written in anger read as punishment; rules written in longing read as negotiable; and over-structuring an intimate relationship in its tender first weeks mistakes the dating phase for the contract phase.",
+      healthierPractice: "Time the conversation for a calm week; write three concrete lines (offered, not offered, deal-breakers); state them once, plainly; add warmth after structure stands — and if the other person experiences your boundaries as aggression, that reaction is the information the rule was built to buy.",
+    },
+
     title: "Rules First, Warmth Second",
     summary:
       "先小人后君子 — establish cool, explicit rules before offering warmth, so generosity lands as a gift rather than a baseline to be exploited.",
@@ -111,6 +125,13 @@ export const METHODS: Method[] = [
   {
     kind: "method",
     slug: "five-standard-opportunity-scan",
+    editorialFrame: {
+      original: "选项目5大标准 — the five standards: a real competitive edge, a narrowly named core audience, controllability (no single external variable can silently kill it), genuine demonstrated demand, and long-term positive value.",
+      appliesWhen: "Commitment points — before signing, launching, investing significant time or money — and periodically as a keep-kill-renew audit on ventures underway.",
+      limits: "A filter is not a forecast: passing all five clears the bars that make success possible; it does not promise it. Running the full scan on trivial, reversible choices wastes its cost and stalls small bets that deserve speed.",
+      healthierPractice: "Reserve the full scan for expensive exits; for small reversible bets, test demand with one real offer instead — the scan's own doctrine (先卖出去再说) outranks the scan at small scale.",
+    },
+
     title: "The Five-Standard Opportunity Scan",
     summary:
       "The mentor's due-diligence filter for projects and opportunities: competitiveness, focus, control, real demand, and long-term positive value.",
@@ -161,6 +182,13 @@ export const METHODS: Method[] = [
   {
     kind: "method",
     slug: "relationship-health-check",
+    editorialFrame: {
+      original: "The source's triage instrument: six stop-loss signals (irritability and anxiety rising, overall condition worsening, self-worth falling, trust gone, security gone, mutual suspicion), a value-match read (价值匹配度), and an expectation audit (预期管理). A good relationship builds both people (好的感情一定彼此成就).",
+      appliesWhen: "Slow-decay situations where a relationship feels wrong but no single offense justifies a decision; re-run monthly in rough stretches.",
+      limits: "The tool is for your own clarity, not ammunition in an argument; the value map can slide into ledger mentality if applied to every gesture; and a high score is a direction, not a court verdict — scores name the decision you are actually facing.",
+      healthierPractice: "Use the check privately to classify weather, climate, or ending; if climate, renegotiate one concrete term in daylight; if ending, exit briefly and with dignity — and treat any fear-rather-than-things dependence list as a prompt to rebuild your own foundations, with support if needed.",
+    },
+
     title: "The Relationship Health Check",
     summary:
       "Six stop-loss signals, a value-match read, and an expectation audit — the source's triage tool for deciding whether a relationship is weather, climate, or over.",
@@ -210,6 +238,13 @@ export const METHODS: Method[] = [
   {
     kind: "method",
     slug: "twelve-shift-growth-plan",
+    editorialFrame: {
+      original: "The cognition chapter's twelve mindset transitions run as a quarterly curriculum (索取→交换, 消费→投资, 追→吸引, 求认可→建自信…), delivered through its own mechanism: change the environment externally, change habits internally (改变命运内外结合), anchor each shift in one deepening skill (专注深耕).",
+      appliesWhen: "Life inflection points — new year, new city, new job, post-breakup — and moments when old patterns reassert themselves; a three-to-twelve-month planning horizon.",
+      limits: "Not a crisis tool: triage comes before growth planning. Twelve shifts attempted at once is a mood, not a plan; and the behavioral metric is the shift — affirmations without scheduled behavior are slogans.",
+      healthierPractice: "One stinging shift per season, one environmental edit, one skill milestone, one schedulable weekly behavior — and the quarter's closing audit in the archive's own deepest metric: am I living in a way I like myself more than last quarter?",
+    },
+
     title: "The Twelve-Shift Growth Plan",
     summary:
       "Turn the cognition chapter's twelve mindset transitions into a seasonal practice: one shift per quarter, paired with environmental edits and a focused skill.",

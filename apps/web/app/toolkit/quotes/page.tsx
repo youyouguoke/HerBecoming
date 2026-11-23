@@ -58,10 +58,21 @@ export default function QuotesPage() {
                 </p>
               </div>
               <div className="lg:col-span-4 lg:text-right">
-                <p className="font-body-sm text-body-sm text-outline max-w-xs lg:ml-auto leading-relaxed">
-                  Every line below is distilled from the mentor archive and contextualized per
-                  our editorial policy — a lens to read your own life through, not a law to obey.
-                </p>
+                <div className="border border-outline-variant/60 bg-surface-container-lowest p-5 text-left">
+                  <div className="font-label-caps text-label-caps uppercase tracking-[0.2em] text-primary pb-2">
+                    How To Read These
+                  </div>
+                  <p className="text-[13px] leading-relaxed text-on-surface-variant">
+                    Every line below is the mentor archive's viewpoint, preserved
+                    verbatim and attributed — not HerBecoming's endorsement. Stark
+                    claims (for example, that relationships are at bottom an
+                    exchange) are presented as one lens, never a universal law;
+                    where a claim is contested or risky, the entry's editorial
+                    note says so. Four questions apply to every line: What is the
+                    original view? When does it apply? Where does it break? What
+                    is the healthier practice?
+                  </p>
+                </div>
               </div>
             </div>
 

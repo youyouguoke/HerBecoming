@@ -14,6 +14,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "did-you-miss-me",
+    editorialFrame: {
+      original: "The archive's principle is “flirt, don't chase” (只撩不追): answer warmth with playful, light language that signals interest while staying unhurried — warmth as seasoning, never as confession under pressure.",
+      appliesWhen: "Early-stage flirtation where both people are clearly enjoying ambiguity and no commitment has been asked or promised.",
+      limits: "If every sincere question gets a joke, playfulness reads as a wall; and banter used to mask real interest creates the push-pull dynamic neither person enjoys being on the other side of.",
+      healthierPractice: "Match the register to the moment: tease when the energy is playful, and when the other person is genuinely vulnerable, answer with the honest line — “Honestly? I did. Your name popping up always makes me smile.”",
+    },
+
     title: "He Asks, \u201cDid You Miss Me?\u201d \u2014 Playful Replies",
     summary:
       "A set of light, flirtatious answers to \u201cdid you miss me?\u201d in the early stage of dating, from the mentor archive's ambiguity-phase playbook.",
@@ -55,6 +62,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "spending-shows-love",
+    editorialFrame: {
+      original: "The archive holds that language shows intent while action shows truth (语言是目的，行动是态度): spoken affection is cheap to produce, so costly, concrete investment is read as the more reliable signal of serious intent.",
+      appliesWhen: "Early dating, when you need to state an expectation about effort and investment so the yardstick is on the table before attachment deepens.",
+      limits: "One signal is not a verdict: partners express intent through different currencies (time, care, planning), and grading anyone on a single metric turns a relationship into a transaction ledger.",
+      healthierPractice: "State the expectation as a preference, not a test — “effort matters to me, and I show mine this way; how do you show yours?” — then read the whole pattern of actions over months, not one receipt.",
+    },
+
     title: "When He Asks Why Dating Should Cost Anything",
     summary:
       "How to explain \u2014 without apologizing \u2014 why you read a partner's willingness to spend as one signal of genuine intent, from the mentor archive.",
@@ -92,6 +106,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "giving-vs-asking",
+    editorialFrame: {
+      original: "The archive's original reply frames this exchange as a contest over 话语权 — who holds the say — and teaches winning the frame. That framing is presented here as the source's viewpoint, not as this platform's stance.",
+      appliesWhen: "When a partner sets a one-sided rule — he gives only on his own initiative, and your naming a need is treated as a violation — the underlying situation is real and worth answering.",
+      limits: "Adopting the power-contest frame corrodes the very thing it tries to protect: a relationship run as a say-so competition has already been reduced to position, whoever is winning it.",
+      healthierPractice: "Decline the rule, not the person, in boundary language: “Generosity matters to me. The moment I have to ask for it, it stops being a gift — so no, I won't accept that rule.” A partner who cannot tolerate discussable needs is supplying compatibility data.",
+    },
+
     title: "\u201cI Can Give, but You Can't Ask\u201d \u2014 Answering That Claim",
     summary:
       "Responses to the claim \u201cI can offer on my own, but you may not ask\u201d, reframed from the archive's power-contest version into boundary language.",
@@ -129,9 +150,16 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "unkept-promises",
+    editorialFrame: {
+      original: "The archive offers two counter-moves for a partner whose grand plans never land: answer fantasy with fantasy so you are not the only one investing, and enthusiastically crown him as devoted in front of his friends so public image locks him in. Both are presented here as the source's tactics — face-management, not communication.",
+      appliesWhen: "The observation underneath the tactics is sound and useful: a persistent gap between big words and absent follow-through is information about seriousness, whatever you decide to do with it.",
+      limits: "Social-pressure tactics (public crowning, matched fantasy) bind through image and obligation rather than choice; they tend to backfire into resentment and are not communication — they foreclose it. For that reason the source tactics are deliberately not offered as usable blueprints on this page.",
+      healthierPractice: "Name the gap once, directly: “I get excited when you tell me these plans, and I've noticed they rarely happen. I'd rather you promise small and deliver.” Then watch what he does next — the pattern after a direct conversation is the real answer.",
+    },
+
     title: "When His Big Promises Never Land",
     summary:
-      "How to respond when a partner repeatedly makes grand promises he doesn't deliver \u2014 including the archive's counter-moves and a direct alternative.",
+      "How to respond when a partner repeatedly makes grand promises he doesn't deliver \u2014 with the archive's counter-moves discussed under Editorial Reading, not offered as blueprints.",
     category: "toolkit",
     topic: "difficult-conversations",
     tags: ["Conversation Script", "Practical Guide"],
@@ -150,13 +178,9 @@ export const SCRIPTS: Script[] = [
         label: "Brief",
         text: "I love your plans. I love your follow-through more.",
       },
-      {
-        label: "Matching the fantasy (source tactic)",
-        text: "Fair \u2014 marry me and I'll wait on you hand and foot and give you two kids in three years.",
-      },
     ],
     explanation:
-      "The archive offers two tactics: answer fantasy with fantasy (so you're not the only one investing), or enthusiastically crown him as a devoted partner in front of his friends so his public image locks him in. Both aim to close the gap between talk and action.",
+      "The archive diagnoses the underlying problem precisely: a repeated gap between grand words and absent follow-through is information about seriousness, not a communication difficulty to be managed. Its own counter-moves are face-management tactics, discussed — and declined — under Editorial Reading below.",
     cautions: [
       "The public-image tactic (\u201ccrowning\u201d him so social pressure holds him accountable) is face-management, not communication. Not recommended as a default; honest, direct communication serves most relationships better.",
       "If promises keep evaporating after a direct conversation, that pattern itself is the information \u2014 respond to the pattern, not the next promise.",
@@ -166,6 +190,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "breakup-note-four-parts",
+    editorialFrame: {
+      original: "The archive's written-breakup structure: gratitude for the good, calm facts, your own contribution, and honest reluctance — with an optional strategic line designed to hand him “an excuse to win you back.”",
+      appliesWhen: "Ending a relationship in writing when you want clarity, dignity, and no room for argument about whether it is over.",
+      limits: "The strategic reconciliation hook is manipulation, even at a distance; and a numbered list of grievances reads as an indictment regardless of intention. Use the structure, not the hook.",
+      healthierPractice: "If you want the door open, say so plainly — “If part of you wants to fight for this, say so directly.” Directness at the end of a relationship is the last respect you owe it.",
+    },
+
     title: "A Four-Part Breakup Message",
     summary:
       "A structured written breakup the archive recommends: gratitude, calm facts, your own contribution, and reluctance \u2014 with the optional reconciliation line handled honestly.",
@@ -203,6 +234,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "if-you-leave-i-wont-cling",
+    editorialFrame: {
+      original: "The archive separates loyalty (fully committed while together) from attachment (no clinging if it ends), and its full template adds a financial “parting gift” as an exit price — that part is transactional framing, excluded from the healthy core.",
+      appliesWhen: "Responding to a stated expiration date or a threat of loss, when you want to keep self-respect without pleading or retaliating.",
+      limits: "If “I won't cling” is a bluff to win him back, it surfaces later at cost; and accepting a downgrade to “temporary” silently is a debt you will collect as resentment. Also note: a partner who announces an expiration date is himself supplying data.",
+      healthierPractice: "Answer with calm self-possession — “I'm fully here while you want me here, and gone the day you don't. No scenes, no begging.” — and take the expiration statement seriously as information, not as a negotiating position.",
+    },
+
     title: "When He Says He Won't Stay Forever",
     summary:
       "A steady, no-cling response to \u201cI won't be with you forever\u201d, keeping self-respect without begging or threatening.",
@@ -236,6 +274,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "stepping-back-with-love",
+    editorialFrame: {
+      original: "“Returning to position” (归位法) means matching your emotional investment to the other person's actual behavior instead of their potential — naming the good, accepting the withdrawal as information, and releasing without a war.",
+      appliesWhen: "When effort has genuinely stopped and you are choosing to withdraw your own feelings rather than chase — and you intend it as real, not as a demonstration.",
+      limits: "Used as a bluff to trigger a chase, this becomes exactly the push-pull game the archive also teaches; and saying “you're free” while staying entangled undoes it and reads as punishment.",
+      healthierPractice: "Give yourself the actual space the words promise; let the grief be real; and treat his response after you step back — pursuit or silence — as clarifying information, not as a scoreboard.",
+    },
+
     title: "Stepping Back Without Bitterness",
     summary:
       "The archive's \u201creturning to position\u201d line for when a partner withdraws his effort: acknowledge the good, accept the signal, and release without resentment.",
@@ -269,6 +314,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "defining-your-own-role",
+    editorialFrame: {
+      original: "The archive calls this “frame awareness”: instead of arguing with his stated preference (“a good wife and loving mother type”), quietly replace the frame with your own standard — it names this as winning a frame game (框架博弈).",
+      appliesWhen: "When someone invites you to audition for a role — traditional, decorative, convenient — that you did not write for yourself.",
+      limits: "Running every exchange as a frame contest turns intimacy into litigation; and the counter-frame, however graceful, is still an answer inside his casting session if you keep attending it.",
+      healthierPractice: "Decline the casting, warmly and finally: “That's a lovely picture — for someone who wants it. I like who I'm building myself into, and I'm not auditioning for anyone's ideal.” If the re-casting persists after a clear answer, that persistence is the compatibility finding.",
+    },
+
     title: "When He Tells You His \u201cType\u201d",
     summary:
       "A calm counter-frame for when a man defines his ideal woman (\u201ca good wife and loving mother type\u201d) and implies you should fit it.",
@@ -302,6 +354,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "declining-an-expensive-gift",
+    editorialFrame: {
+      original: "The archive's ritual is to decline a large gift first and accept only on insistence — treating the dance as “giving him a chance to give” and reading how he handles your no as information.",
+      appliesWhen: "When a gift arrives early in a relationship at a scale that creates obligation or discomfort — in either direction.",
+      limits: "The insistence ritual is a push-pull technique; performing refusal to be talked out of it teaches the other person that your no is a negotiating position, which damages every future no.",
+      healthierPractice: "One clean sentence, meant literally: if you want it, accept with gratitude; if you don't, “I can't take this, but thank you — truly” is complete. Never accept a gift whose cost buys obligation you do not want to owe.",
+    },
+
     title: "Declining a Gift That's Too Much",
     summary:
       "How to handle an oversized gift, from the archive's \u201cdecline first, accept when he insists\u201d ritual to a clean, honest no.",
@@ -339,6 +398,13 @@ export const SCRIPTS: Script[] = [
   {
     kind: "script",
     slug: "working-with-benefactors",
+    editorialFrame: {
+      original: "The archive's rules for senior relationships: don't take first, take nothing for granted, never poach, voice concrete gratitude — and its broader claim that upward relationships compound like interest.",
+      appliesWhen: "Building long-term working relationships with mentors, benefactors, or key clients where genuine contribution is possible.",
+      limits: "“Give first” performed without reciprocity over time is extraction with better manners; and instrumentalizing every senior contact corrodes the trust the strategy depends on.",
+      healthierPractice: "Make the contribution real and specific, aim gratitude at people actually investing in you, and let the relationship be a relationship: if the giving stays one-way past a reasonable horizon, name it or redirect your energy.",
+    },
+
     title: "Working With Mentors and Benefactors",
     summary:
       "Workplace scripts for relationships with senior people and mentors: give before you ask, voice gratitude concretely, and lead with sincerity.",

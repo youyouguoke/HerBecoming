@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { CASES, ARTICLES } from "@/lib/content";
+import { EditorialFrameBlock } from "@/components/toolkit/editorial-frame";
 
 interface Props {
   params: { slug: string };
@@ -94,6 +95,9 @@ export default function CaseDetailPage({ params }: Props) {
             {c.analysis}
           </p>
         </section>
+
+        {/* Unified editorial standard */}
+        <EditorialFrameBlock frame={c.editorialFrame} />
 
         {/* Lessons */}
         <section className="max-w-3xl pb-12">

@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { SCRIPTS, scriptsByCategory } from "@/lib/content";
 import { CopyProvider, CopyButton } from "@/components/toolkit/copy-provider";
 import { SCRIPT_CATEGORY_COLORS } from "@/components/toolkit/section-opener";
+import { EditorialFrameBlock } from "@/components/toolkit/editorial-frame";
 
 interface Props {
   params: { slug: string };
@@ -124,6 +125,9 @@ export default function ScriptDetailPage({ params }: Props) {
               ))}
             </ul>
           </section>
+
+          {/* Unified editorial standard */}
+          <EditorialFrameBlock frame={script.editorialFrame} />
 
           {/* Related scripts */}
           <section className="pb-16">

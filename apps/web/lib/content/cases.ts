@@ -12,6 +12,13 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "not-locking-onto-one-option",
+    editorialFrame: {
+      original: "The archive's 围标心态 pattern: do not lock all emotional investment onto one uncommitted prospect — distributed attention steadies you, and proportionate investment protects you.",
+      appliesWhen: "Early-stage dating before any exclusivity has been discussed or agreed.",
+      limits: "Managing your own attachment is legitimate; concealing non-exclusivity from someone who reasonably assumes it is not. And multi-dating is itself stressful for many people — the pattern is a tool for steadiness, not a mandatory lifestyle.",
+      healthierPractice: "Match investment to demonstrated commitment, keep your social and emotional life distributed for your own steadiness, and be honest about expectations whenever they become reasonably assumable.",
+    },
+
     title: "When One Prospect Becomes the Whole Plan",
     summary:
       "A reader who invested all her emotional energy in a single dating prospect learned the documented \"tender-bid\" mindset: do not lock onto one option while nothing is committed.",
@@ -44,6 +51,13 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "asking-for-investment-early",
+    editorialFrame: {
+      original: "The archive's four-step sequence — shared interests, shared vision, emotional alignment, then the request at a willing moment — plus its stance: “I can choose not to ask, but you cannot choose not to offer.”",
+      appliesWhen: "A committed-sounding partner whose concrete investment (time, effort, planning) stays near zero while yours accumulates.",
+      limits: "The ledger mindset, applied to everything, corrodes trust; some partners are oblivious rather than calculating and respond better to plain speech; and financial dynamics carry high personal impact — adapt to your own values.",
+      healthierPractice: "Directness is a legitimate alternative: name the imbalance once, plainly — “words are wonderful; I notice the follow-through hasn't matched them, and that matters to me” — then watch the response pattern, not the apology.",
+    },
+
     title: "Words Were Plenty, Investment Wasn't",
     summary:
       "A reader dating a higher-earning partner used the archive's documented four-step approach to invite material investment instead of accepting endless verbal promises.",
@@ -76,6 +90,13 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "recognizing-pig-butchering-scam",
+    editorialFrame: {
+      original: "The documented mechanics of pig-butchering (猪猪盘): scripted emotional grooming, a fabricated persona, accelerated intimacy, and a steady drift toward an investment platform. These mechanics are established fact, documented by law enforcement worldwide.",
+      appliesWhen: "Any online romantic contact that introduces money, crypto, or “opportunities” — especially combined with refusal to meet in person.",
+      limits: "Awareness should not slide into blanket distrust of all online connection; the distinguishing features are specific (money introduction, unavailability, urgency and secrecy).",
+      healthierPractice: "Verify identity, never move funds to a platform someone introduced, treat romance-plus-investment as a red flag by default — and if money has already moved, report to police and bank promptly, without shame: you are a victim of organized crime, not a fool.",
+    },
+
     title: "The Online Romance That Kept Mentioning Money",
     summary:
       "A reader who met a warm, attentive man online recognized the documented mechanics of a 'pig-butchering' romance scam before any money moved.",
@@ -108,6 +129,13 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "exiting-low-cost-holding",
+    editorialFrame: {
+      original: "In the archive's exchange-based framing this configuration is called “low-cost holding”: minimum warmth and intermittent contact sufficient to keep someone available while nothing structural is invested. The lens surfaces a real dynamic — but it is the archive's lens.",
+      appliesWhen: "Long, undefined relationships where you manage the logistics, moods, and availability — and your own anxiety, sleep, and social life are deteriorating.",
+      limits: "No one can verify another person's motives: the behavior may be ambivalence or conflict-avoidance rather than strategy, and the label matters less than your observable reality. Deterioration signals can also have non-relationship causes; a professional assessment is a valid step.",
+      healthierPractice: "Trust your own deterioration signals over renewed promises; leave, if you leave, as an act of self-respect rather than a move in a contest; and if deterioration co-occurs with fear, monitoring, or coercion, treat it as a safety question — support resources first.",
+    },
+
     title: "Reading a One-Sided Relationship: Effort, Anxiety, and the Exit",
     summary:
       "A reader came to see that intermittent warmth and minimal investment were maintaining the relationship without building it — and chose to trust her own deterioration signals over renewed promises.",
@@ -140,6 +168,13 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "no-contact-and-position",
+    editorialFrame: {
+      original: "The archive's positional analysis (位置决定策略) claims withdrawal “works” only from high position — practical and emotional — and treats distance as a conditional tool. This is the mentor's analytical lens, an opinionated frame rather than a measured fact.",
+      appliesWhen: "Post-breakup or fading-relationship decisions about whether and how much distance to keep.",
+      limits: "Tactics whose effect depends on the other person's attachment put the outcome outside your control; and where children, finances, or safety are involved, no-contact may be impossible or inappropriate altogether.",
+      healthierPractice: "The only version this platform endorses: distance as recovery, not leverage — accept the direction of the relationship, stop pursuing, and spend the silence on sleep, work, and friends. Distance for healing is under your control; distance as pressure is not.",
+    },
+
     title: "Silence After a Breakup: Recovery, Not Leverage",
     summary:
       "A reader weighed her friends' advice to use silence to win back a fading relationship. The archive's rule of thumb claims withdrawal 'works' only from a position of strength — a contested framing. The more reliable distinction is simpler: distance used for recovery serves you; distance used as leverage depends on the other person.",
@@ -172,6 +207,13 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "reframing-a-weakness",
+    editorialFrame: {
+      original: "把短板重新造句变优势: most “flaws” are narrated, not factual — the same trait, placed in a different sentence, reads as strength. Unconventional background becomes independent path; careful becomes rigorous; quiet becomes observant.",
+      appliesWhen: "Self-limitation caused by one fixed, unexamined negative narrative about yourself — in professional, dating, or social settings.",
+      limits: "A reframe is a lens on real facts, not a denial of them; a frame that contradicts observable reality collapses under scrutiny; and reframing is not a substitute for building actual skill.",
+      healthierPractice: "Separate the three layers — what happened (fact), what it means (interpretation), how you tell it (presentation) — test each reframe against reality, act on it so it becomes believable, and if a negative self-narrative resists all reframing, treat that as a signal to bring in professional support.",
+    },
+
     title: "Turning the Shortcoming Into the Sentence",
     summary:
       "A reader stuck on one perceived flaw learned the archive's cognitive technique: re-narrate the shortcoming until it reads as an advantage — a reframe, not a denial.",
@@ -204,6 +246,13 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "selling-what-you-know",
+    editorialFrame: {
+      original: "The archive's principles: do the work closest to money first (做离钱最近的事), sell before you feel ready (先卖出去再说), and treat what you know that others don't as sellable (信息差).",
+      appliesWhen: "Monetizing an existing skill when preparation has quietly become the project and no real customer has ever been asked.",
+      limits: "“Sell before you're ready” applies where delivery risk is manageable; regulated, safety-relevant, or high-stakes work has competence gates that come first. And trivial “information gaps” are overvalued — durable advantage usually comes from skill depth plus distribution.",
+      healthierPractice: "Package one concrete offer from skills you actually have, price it modestly, pitch ten real people, and let the small closed loop teach — with the archive's own credibility rule (承诺必须兑现) as the binding constraint on what you promise.",
+    },
+
     title: "The Skill Was Already There; the Money Wasn't",
     summary:
       "A reader with a marketable skill kept waiting to feel 'ready' — until the archive's principle of doing the work closest to money, and selling before feeling ready, broke the stall.",
@@ -236,6 +285,13 @@ export const CASES: CaseStudy[] = [
   {
     kind: "case",
     slug: "upward-networking-without-begging",
+    editorialFrame: {
+      original: "The archive's upward-social rules: give before you ask (先付出后索取), enter circles through genuine common ground, deepen through one distinctive strength, and let self-presentation lead reality by posture rather than fabrication.",
+      appliesWhen: "Building genuine connections with more accomplished people when the bottleneck is posture — neediness or invisibility — rather than access.",
+      limits: "“Fake it till you make it” bounded poorly becomes lying, with eventual cost; instrumentalizing every relationship as a channel corrodes the trust the strategy runs on; and where power differences are extreme, professional norms outrank any networking tactic.",
+      healthierPractice: "Contribute something real before requesting anything, be remembered for one specific competence, let presentation lead reality by exactly one step — and where a relationship stops being mutual, say so or leave it rather than performing contribution indefinitely.",
+    },
+
     title: "Standing in the Room Without Shrinking",
     summary:
       "A reader who froze around accomplished people applied the archive's upward-social rules: contribute first, enter through common ground, deepen through distinctive value — and let self-presentation catch up with reality.",
