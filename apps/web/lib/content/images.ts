@@ -5,7 +5,7 @@
 export const COVERS = {
   "hero-home": {
     src: "/images/covers/hero-home.webp",
-    alt: "Morning light across an uncluttered reading desk",
+    alt: "Warm-toned editorial photograph in beige and amber",
   },
   "growth-cover": {
     src: "/images/covers/growth-cover.webp",
