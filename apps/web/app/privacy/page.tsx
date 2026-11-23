@@ -36,51 +36,45 @@ const SECTIONS: { h: string; ps: string[] }[] = [
     ],
   },
   {
-    h: "5. Email subscriptions",
-    ps: [
-      "Where an email subscription is offered, we process the address you provide solely to send the requested publication. We do not share subscriber lists, we include an unsubscribe link in every message, and unsubscribing removes your address from the sending list promptly. Transactional email (for example, sign-in confirmations) is sent only as needed to operate your account.",
-    ],
-  },
-  {
-    h: "6. A Mentor (AI conversations)",
+    h: "5. A Mentor (AI conversations)",
     ps: [
       "When you converse with A Mentor, your messages are sent to an AI model provider so a response can be generated. Conversations of signed-in users are stored on our servers so you can review, continue, or delete them; guest sessions are processed transiently and not linked to you. Feedback you submit on a response is stored with the conversation it refers to.",
       "Please do not enter sensitive personal data, health details, financial credentials, or other people's private information into the chat. The service is a reflective companion, not a confidential professional channel, and high-risk situations (safety, violence, coercion, scams, medical or legal matters) should be directed to qualified professionals and safety resources rather than to the AI.",
     ],
   },
   {
-    h: "7. Analytics and logs",
+    h: "6. Analytics and logs",
     ps: [
       "We measure aggregate traffic with Plausible Analytics, a privacy-friendly service that uses no cookies, collects no personal data, tracks no users across sites, and reports only page-level aggregates (pages viewed, rough geography at country level, device type).",
       "Like virtually all hosting providers, Cloudflare (our hosting and security layer) processes technical request data — IP address, browser type, pages requested — to serve the site and defend it against abuse. These server logs are retained for a limited operational window and are not used for profiling.",
     ],
   },
   {
-    h: "8. Cookies",
+    h: "7. Cookies",
     ps: [
       "The site itself sets no advertising or tracking cookies. A signed-in session uses an essential authentication cookie; Plausible uses none at all. If email or sign-in via an external provider is used, that provider may set its own cookies under its own policy.",
     ],
   },
   {
-    h: "9. Data retention",
+    h: "8. Data retention",
     ps: [
       "Conversation history and saved items persist until you delete them. Analytics aggregates are retained by the analytics provider under its short retention window. Server logs are retained for a limited operational period. When you delete your account or request deletion, your conversations and authentication records are removed; residual copies in routine backups age out within the backup cycle.",
     ],
   },
   {
-    h: "10. Your rights",
+    h: "9. Your rights",
     ps: [
       "Depending on where you live (including under GDPR, UK GDPR, and similar laws), you may have the right to access, correct, export, or delete your personal data, and to object to or restrict certain processing. Because most site data is stored in your own browser, you can exercise much of this directly. For anything held on our servers — conversation history, account records — contact us and we will respond within the period required by applicable law.",
     ],
   },
   {
-    h: "11. Children",
+    h: "10. Children",
     ps: [
       "HerBecoming is intended for adults. It is not directed at children under 16, and we do not knowingly collect personal data from children.",
     ],
   },
   {
-    h: "12. Changes and contact",
+    h: "11. Changes and contact",
     ps: [
       "If we materially change this policy, we will note the update on this page with a new revision date. Questions, requests, or complaints about data handling can be sent through the contact page; you also have the right to lodge a complaint with your local supervisory authority.",
     ],
