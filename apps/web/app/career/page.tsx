@@ -85,7 +85,7 @@ export default function CareerPage() {
           body:
             "Looking for a specific theme or archival author from past volumes?",
           ctaLabel: "Search the Full Index",
-          ctaHref: "/topics",
+          ctaHref: "/search",
         },
         mentorCta: {
           eyebrow: "Intelligent Vocational Counsel",

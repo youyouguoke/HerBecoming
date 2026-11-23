@@ -34,9 +34,9 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   openGraph: {
-    title: "HerBecoming — AI Mentor for Career, Relationship & Life Decisions",
+    title: "HerBecoming — Women's Growth & Knowledge Platform",
     description:
-      "Talk through real decisions about work, relationships, and who you're becoming.",
+      "A knowledge magazine for women's growth: longform essays, conversation scripts, real-life cases, thinking frameworks, and A Mentor — an AI companion grounded in the platform's editorial knowledge.",
     url: "/",
     siteName: "HerBecoming",
     type: "website",
@@ -46,15 +46,15 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "HerBecoming — AI mentor for career, relationship and life decisions",
+        alt: "HerBecoming — a knowledge magazine for women's growth, relationships, career and self-worth",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "HerBecoming — AI Mentor for Career, Relationship & Life Decisions",
+    title: "HerBecoming — Women's Growth & Knowledge Platform",
     description:
-      "Talk through real decisions about work, relationships, and who you're becoming.",
+      "Essays, scripts, cases and frameworks for women's growth — plus A Mentor, an AI companion grounded in editorial knowledge.",
     images: ["/og-image.png"],
   },
   icons: {

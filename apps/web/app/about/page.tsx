@@ -2,182 +2,68 @@ import type { Metadata } from "next";
 import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "About Your Mentor | HerBecoming",
+  title: "About HerBecoming",
   description:
-    "Meet your HerBecoming AI mentor - an original AI personality with structured knowledge, independent thinking, and a commitment to helping you grow.",
+    "HerBecoming is a knowledge magazine for women's growth: longform essays, conversation scripts, real-life cases, and thinking frameworks — edited under a published editorial standard, with A Mentor as an auxiliary AI companion.",
+  alternates: { canonical: "https://herbecoming.app/about" },
 };
 
-export default function AboutMentorPage() {
+const SECTIONS = [
+  {
+    h: "What HerBecoming is",
+    p: "HerBecoming is a knowledge magazine and practice platform for women's growth. It publishes longform essays across three columns — Growth & Inquiry, Relationships, and Career & Purpose — alongside a Toolkit of conversation scripts, case analyses, thinking frameworks, and preserved quotations. Everything is written or edited in English, under a published editorial standard, and free to read.",
+  },
+  {
+    h: "What it is not",
+    p: "HerBecoming is not a therapy service, not a coaching program, and not a feed engineered to keep you scrolling. It does not sell courses, does not run advertising against your attention, and does not present any single worldview — its own or its source material's — as a law to live by.",
+  },
+  {
+    h: "Where the content comes from",
+    p: "The first content batch is distilled from a private mentor archive — a body of teaching on cognition, relationships, career, and communication — and is preserved with attribution. Where the archive states strong claims, the editorial layer contextualizes them: every Toolkit entry carries the source's original view, the situations where it applies, its limits and risks, and a healthier practice. Editorial-original essays are marked as such. Nothing on the platform is fabricated data, invented research, or unattributed quotation.",
+  },
+  {
+    h: "The editorial position",
+    p: "Three principles govern all content. First, distinguish verifiable fact, the source's experiential opinion, and the editorial board's interpretation — and label each. Second, do not reduce relationships wholly to exchange logic or power positions. Third, never package manipulation, testing, or cold-withdrawal tactics as standard methods for healthy relationships. The full standard is published on the Editorial Standards page and applies to every entry, including the AI companion's grounding material.",
+  },
+  {
+    h: "A Mentor, in its place",
+    p: "A Mentor is an AI companion — a labeled service, never disguised as an editor-reviewed article. It draws on the platform's published essays, cases, and frameworks and offers perspectives, questions, and approaches. It makes no decisions for you, avoids manipulative or pressuring advice, and is directed away from its own answers in high-risk situations (safety, violence, coercion, scams), which are routed to safety-oriented resources. It is the auxiliary of the magazine, not its substitute: the reading comes first.",
+  },
+  {
+    h: "How the platform is built",
+    p: "The site is a fast, static publication hosted on Cloudflare Pages. Your bookmarks and reading history are stored in your own browser, not on our servers. Signed-in conversation history with A Mentor is stored so you can review and delete it. We run Plausible Analytics, a privacy-friendly, cookie-less measurement tool that collects no personal data and follows no users across sites. The details are in the Privacy Policy.",
+  },
+];
+
+export default function AboutPage() {
   return (
-    <div className="flex flex-col flex-1 bg-background text-on-background">
-      <main className="flex-1 w-full max-w-[760px] mx-auto px-margin-mobile md:px-margin-desktop py-12 md:py-16">
-        <h1 className="font-display text-display text-primary mb-8">
-          About Your Mentor
-        </h1>
-
-        <div className="space-y-8 font-body-md text-body-md text-on-surface">
-          {/* Who is the mentor */}
-          <section>
-            <h2 className="font-headline-md text-headline-md text-on-surface mb-4">
-              Who is HerBecoming?
-            </h2>
-            <p className="mb-4">
-              HerBecoming is an AI mentor designed specifically for women who want to think more
-              clearly, make better decisions, and grow through life&apos;s changes.
-            </p>
-            <p className="mb-4">
-              She is not a chatbot, not a virtual girlfriend, not a substitute for therapy, and
-              not an AI that agrees with everything you say to keep you coming back.
-            </p>
-            <p>
-              She is <strong>a mentor with her own original personality, independent thinking, and
-              a structured knowledge system</strong> built from research in psychology, career
-              development, communication, and personal growth.
-            </p>
-          </section>
-
-          {/* Where knowledge comes from */}
-          <section>
-            <h2 className="font-headline-md text-headline-md text-on-surface mb-4">
-              Where does her knowledge come from?
-            </h2>
-            <p className="mb-4">
-              HerBecoming&apos;s knowledge comes from a curated collection of insights drawn from:
-            </p>
-            <ul className="list-disc list-inside space-y-2 mb-4">
-              <li>Psychology research</li>
-              <li>Career development studies</li>
-              <li>Communication science</li>
-              <li>Behavioral economics</li>
-              <li>Philosophy and ethics</li>
-              <li>Women&apos;s leadership research</li>
-              <li>Relationship science</li>
-            </ul>
-            <p>
-              This knowledge is structured into what we call <strong>Knowledge Units</strong> - each
-              containing a core idea, context, counterpoints, reflection questions, and practical
-              applications.
-            </p>
-          </section>
-
-          {/* Why not a real person */}
-          <section>
-            <h2 className="font-headline-md text-headline-md text-on-surface mb-4">
-              Why not a real person?
-            </h2>
-            <p className="mb-4">
-              HerBecoming is an <strong>original AI personality</strong>, not a simulation of any
-              real person. She doesn&apos;t pretend to be a specific woman, celebrity, or therapist.
-            </p>
-            <p>
-              Her knowledge and personality are built from research and principles, not from copying
-              any individual. This allows her to provide consistent, evidence-based guidance while
-              maintaining clear boundaries about what she can and cannot do.
-            </p>
-          </section>
-
-          {/* How knowledge is used */}
-          <section>
-            <h2 className="font-headline-md text-headline-md text-on-surface mb-4">
-              How does she use knowledge?
-            </h2>
-            <p className="mb-4">
-              When you share a problem or question, HerBecoming:
-            </p>
-            <ol className="list-decimal list-inside space-y-2 mb-4">
-              <li><strong>Understands</strong> what you&apos;re really asking about</li>
-              <li><strong>Identifies</strong> the relevant topics and themes</li>
-              <li><strong>Retrieves</strong> relevant knowledge from her knowledge system</li>
-              <li><strong>Considers</strong> multiple perspectives, including counterpoints</li>
-              <li><strong>Combines</strong> this with your personal context and history</li>
-              <li><strong>Generates</strong> a thoughtful, personalized response</li>
-            </ol>
-            <p>
-              She doesn&apos;t just look up pre-written answers. Each response is generated
-              specifically for your situation, drawing on her knowledge base while adapting to
-              your unique context.
-            </p>
-          </section>
-
-          {/* What she can and cannot do */}
-          <section>
-            <h2 className="font-headline-md text-headline-md text-on-surface mb-4">
-              What she can and cannot do
-            </h2>
-
-            <div className="grid md:grid-cols-2 gap-6">
-              <div className="p-4 bg-surface-container rounded-2xl">
-                <h3 className="font-headline-sm text-headline-sm text-primary mb-3">
-                  She can:
-                </h3>
-                <ul className="space-y-2 text-sm">
-                  <li>Help you think through complex decisions</li>
-                  <li>Offer different perspectives on your situation</li>
-                  <li>Point out blind spots in your thinking</li>
-                  <li>Provide structured reflection questions</li>
-                  <li>Remember important information across conversations</li>
-                  <li>Gently challenge assumptions when needed</li>
-                </ul>
-              </div>
-
-              <div className="p-4 bg-surface-container rounded-2xl">
-                <h3 className="font-headline-sm text-headline-sm text-tertiary mb-3">
-                  She cannot:
-                </h3>
-                <ul className="space-y-2 text-sm">
-                  <li>Make decisions for you</li>
-                  <li>Replace professional therapy or counseling</li>
-                  <li>Provide medical or legal advice</li>
-                  <li>Pretend to be a real person</li>
-                  <li> Guarantee specific outcomes</li>
-                  <li>Access information outside her knowledge base</li>
-                </ul>
-              </div>
-            </div>
-          </section>
-
-          {/* Privacy principles */}
-          <section>
-            <h2 className="font-headline-md text-headline-md text-on-surface mb-4">
-              Privacy principles
-            </h2>
-            <ul className="space-y-3">
-              <li>
-                <strong>Your conversations are private.</strong> We don&apos;t sell your data or
-                share it with third parties for advertising.
-              </li>
-              <li>
-                <strong>You control your memory.</strong> You can view, edit, or delete any
-                information the mentor remembers about you.
-              </li>
-              <li>
-                <strong>You can use it anonymously.</strong> No account required to start
-                talking. Sign in only when you want to preserve your history.
-              </li>
-              <li>
-                <strong>Safety comes first.</strong> If you&apos;re in crisis, we provide
-                immediate resources and encourage real-world support.
-              </li>
-            </ul>
-          </section>
-
-          {/* CTA */}
-          <section className="text-center pt-8">
-            <p className="text-on-surface-variant mb-6">
-              Ready to think through something on your mind?
-            </p>
-            <Link
-              href="/chat"
-              className="inline-flex items-center gap-2 bg-primary text-on-primary px-8 py-4 rounded-full font-label-md text-label-md hover:bg-on-primary-fixed-variant transition-colors"
-            >
-              Start talking
-              <svg className="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M5 10l7-7m0 0l7 7m-7-7v18" />
-              </svg>
-            </Link>
-          </section>
+    <main className="w-full pt-20">
+      <article className="max-w-[780px] mx-auto px-6 md:px-12 pt-16 md:pt-20 pb-24">
+        <div className="text-[11px] uppercase tracking-[0.24em] text-primary font-semibold mb-4">
+          About
         </div>
-      </main>
-    </div>
+        <h1 className="font-display-hero text-display-hero-mobile md:text-display-hero tracking-tight text-on-surface mb-6">
+          About HerBecoming
+        </h1>
+        <p className="font-editorial italic text-xl text-on-surface-variant leading-relaxed mb-14">
+          A knowledge magazine for women who would rather understand their
+          lives than be handed scripts for them.
+        </p>
+        <div className="space-y-10">
+          {SECTIONS.map((s) => (
+            <section key={s.h} className="border-l-2 border-primary/40 pl-6">
+              <h2 className="font-headline-sm text-headline-sm text-on-surface mb-3">{s.h}</h2>
+              <p className="font-body-reading text-[17px] leading-[1.8] text-on-surface">{s.p}</p>
+            </section>
+          ))}
+        </div>
+        <div className="mt-16 pt-8 border-t border-outline-variant flex flex-wrap gap-x-8 gap-y-3 font-label-caps text-label-caps uppercase tracking-wider text-on-surface-variant">
+          <Link href="/editorial-policy" className="hover:text-primary transition-colors">Editorial Standards</Link>
+          <Link href="/privacy" className="hover:text-primary transition-colors">Privacy Policy</Link>
+          <Link href="/terms" className="hover:text-primary transition-colors">Terms of Use</Link>
+          <Link href="/contact" className="hover:text-primary transition-colors">Contact</Link>
+        </div>
+      </article>
+    </main>
   );
 }

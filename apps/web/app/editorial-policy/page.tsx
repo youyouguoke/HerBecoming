@@ -37,8 +37,24 @@ const SECTIONS = [
     p: "A Mentor is an AI service and is never disguised as an editor-reviewed article. AI responses may cite platform knowledge, but they are generated — the label stays visible wherever they appear.",
   },
   {
-    h: "Corrections",
-    p: "Found something wrong or outdated? Write to the editorial desk via the contact page. Substantive corrections are made in the open.",
+    h: "Sourcing and citation",
+    p: "Every piece of content carries a source note naming the section of the source archive it is distilled from. Quotations from the source document are verbatim — checked against the original before publication — and translations are glossed, not paraphrased away. Where the editorial board adds original analysis beyond the source, the piece is marked as editorial original. No data, studies, statistics, or quotations are fabricated; where a claim cannot be confirmed, it is either omitted or explicitly marked as unverified experience.",
+  },
+  {
+    h: "The review process",
+    p: "Each entry passes through a fixed pipeline: distillation from the named source section; a structural edit for accuracy against that source; a compliance pass against the three editorial principles and the four-question standard; and a technical verification (references resolve, claims that cite the source match it). Entries that fail any pass are revised or declined. Toolkit material that cannot carry all four parts of the standard is not published in the Toolkit.",
+  },
+  {
+    h: "AI-assisted writing",
+    p: "AI tools assist the editorial workflow — drafting variants, checking consistency, and validating that every cross-reference resolves — but they do not set editorial positions and are never the attributed author of an article. A Mentor, the AI companion, is a separate labeled service: its responses are generated in real time, are not editor-reviewed, and are never mixed into the editorial layer without disclosure.",
+  },
+  {
+    h: "Cases: what they are, and what they are not",
+    p: "Every case in the library is an editorial analysis distilled from the case patterns documented in the mentor archive — not a first-person interview, not an independently verified research study, and not a report of a documented, verifiable individual. Names and identifying details are removed or altered beyond recognition. Outcomes are directional observations the archive reports across its case patterns, and each case states this on the page. Cases are published as individual case analysis — never as universal patterns — and are written so the reader can apply the reasoning to her own situation rather than copy a reported outcome.",
+  },
+  {
+    h: "Corrections and updates",
+    p: "Errors are corrected in the open: a substantive correction updates the page and is noted; the correction channel is the contact page, and intellectual-property claims follow the same route as content corrections. Content is re-reviewed when the source material is revised or when a reader's correction is sustained. Individual lines that no longer meet the standard are revised or removed rather than left standing on traffic.",
   },
 ];
 
