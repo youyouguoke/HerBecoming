@@ -39,8 +39,8 @@ export interface ColumnLandingConfig {
     primaryCta: HeroCta;
     secondaryCta: HeroCta;
     coverKey: CoverKey;
-    plateCaption: string;
-    plateRef: string;
+    plateCaption?: string;
+    plateRef?: string;
     /** Quote plate overlay (relationships hero). Omit for gradient caption plate. */
     quote?: { text: string; source: string };
     /** "portrait" = 4/5 plate; "landscape" = 520px crop + caption plate below. */
@@ -237,29 +237,35 @@ export function ColumnLanding({
                     sizes="(max-width: 1024px) 100vw, 50vw"
                     className="object-cover grayscale-[10%]"
                   />
-                  <div
-                    className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-inverse-surface/70 to-transparent"
-                    aria-hidden="true"
-                  />
-                  <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
-                    <div>
-                      <div className="text-label-caps font-label-caps uppercase text-primary-fixed tracking-widest mb-1">
-                        {config.hero.plateCaption}
+                  {config.hero.plateCaption && (
+                    <>
+                      <div
+                        className="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-inverse-surface/70 to-transparent"
+                        aria-hidden="true"
+                      />
+                      <div className="absolute bottom-5 left-5 right-5 flex items-end justify-between gap-4">
+                        <div>
+                          <div className="text-label-caps font-label-caps uppercase text-primary-fixed tracking-widest mb-1">
+                            {config.hero.plateCaption}
+                          </div>
+                          <p className="font-editorial italic text-inverse-on-surface text-lg leading-snug">
+                            {config.hero.quote?.text ?? config.hero.plateRef}
+                          </p>
+                        </div>
                       </div>
-                      <p className="font-editorial italic text-inverse-on-surface text-lg leading-snug">
-                        {config.hero.quote?.text ?? config.hero.plateRef}
-                      </p>
-                    </div>
+                    </>
+                  )}
+                </div>
+                {config.hero.plateCaption && (
+                  <div className="p-4 border-b border-outline-variant flex items-baseline justify-between">
+                    <span className="text-label-caps font-label-caps uppercase text-primary tracking-widest">
+                      {config.hero.plateCaption}
+                    </span>
+                    <span className="font-editorial italic text-on-surface-variant text-[15px]">
+                      {config.hero.plateRef}
+                    </span>
                   </div>
-                </div>
-                <div className="p-4 border-b border-outline-variant flex items-baseline justify-between">
-                  <span className="text-label-caps font-label-caps uppercase text-primary tracking-widest">
-                    {config.hero.plateCaption}
-                  </span>
-                  <span className="font-editorial italic text-on-surface-variant text-[15px]">
-                    {config.hero.plateRef}
-                  </span>
-                </div>
+                )}
                 {config.axiom && (
                   <div className="hidden md:block pt-4 border-l-2 border-secondary pl-4 mt-6 max-w-md">
                     <div className="text-label-caps font-label-caps uppercase text-secondary font-semibold tracking-widest mb-2">
@@ -295,14 +301,16 @@ export function ColumnLanding({
                     </span>
                   </div>
                 ) : (
-                  <div className="absolute bottom-4 left-4 right-4 flex items-baseline justify-between">
-                    <span className="text-label-caps font-label-caps uppercase text-surface tracking-widest drop-shadow">
-                      {config.hero.plateCaption}
-                    </span>
-                    <span className="font-editorial italic text-surface text-[13px] drop-shadow">
-                      {config.hero.plateRef}
-                    </span>
-                  </div>
+                  config.hero.plateCaption && (
+                    <div className="absolute bottom-4 left-4 right-4 flex items-baseline justify-between">
+                      <span className="text-label-caps font-label-caps uppercase text-surface tracking-widest drop-shadow">
+                        {config.hero.plateCaption}
+                      </span>
+                      <span className="font-editorial italic text-surface text-[13px] drop-shadow">
+                        {config.hero.plateRef}
+                      </span>
+                    </div>
+                  )
                 )}
               </div>
             )}

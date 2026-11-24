@@ -23,8 +23,6 @@ export default function GrowthPage() {
           primaryCta: { label: "Read Featured Lead", href: "#featured-lead" },
           secondaryCta: { label: "Daily Reflection Prompt", href: "#reflection-inquiry" },
           coverKey: "growth-cover",
-          plateCaption: "Plate 01 — Stillness as Catalyst",
-          plateRef: "Archival Series 24",
         },
         pillarEyebrow: "Pillars of Inquiry",
         pillarTitle: "Thematic Cartography",
