@@ -5,6 +5,7 @@ import { AuthProvider } from "@/components/providers/AuthProvider";
 import { AppChrome } from "@/components/layout/AppChrome";
 import { I18nProvider } from "@/components/providers/I18nProvider";
 import { ChatHeaderActionsProvider } from "@/components/chat/ChatHeaderActionsProvider";
+import { CtaTracker } from "@/components/analytics/cta-tracker";
 import { PageWrapper } from "./PageWrapper";
 import "./globals.css";
 
@@ -114,6 +115,7 @@ export default function RootLayout({
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(siteSchema) }}
         />
+        <CtaTracker />
         <AuthProvider>
           <I18nProvider>
             <ChatHeaderActionsProvider>
