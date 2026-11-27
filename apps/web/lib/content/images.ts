@@ -13,7 +13,7 @@ export const COVERS = {
   },
   "relationships-cover": {
     src: "/images/covers/relationships-cover.webp",
-    alt: "Two people in honest conversation over coffee",
+    alt: "Warm-toned editorial photograph in caramel and cream",
   },
   "career-cover": {
     src: "/images/covers/career-cover.webp",
