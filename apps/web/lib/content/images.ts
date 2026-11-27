@@ -17,7 +17,7 @@ export const COVERS = {
   },
   "career-cover": {
     src: "/images/covers/career-cover.webp",
-    alt: "A focused workspace with notes and a laptop at dawn",
+    alt: "Warm-toned editorial photograph in cream and caramel",
   },
   "toolkit-cover": {
     src: "/images/covers/toolkit-cover.webp",
