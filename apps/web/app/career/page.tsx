@@ -41,7 +41,6 @@ export default function CareerPage() {
           primaryCta: { label: "Read Featured Lead", href: "#featured-lead" },
           secondaryCta: { label: "Vocation Matrix", href: "/toolkit#frameworks" },
           coverKey: "career-cover",
-          variant: "landscape",
         },
         stats: [
           { value: String(essayCount).padStart(2, "0"), label: "Longform Essays" },
