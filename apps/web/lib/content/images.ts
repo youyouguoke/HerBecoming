@@ -106,3 +106,9 @@ export type CoverKey = keyof typeof COVERS;
 export function cover(key: CoverKey) {
   return COVERS[key];
 }
+
+/** Per-cover object-position overrides for wide cinematic crops (article hero
+ * is 21/9; portrait sources lose the subject's head with default center crop). */
+export const COVER_POSITIONS: Partial<Record<CoverKey, string>> = {
+  "art-financial-autonomy": "object-top",
+};

@@ -10,7 +10,7 @@ import {
   topicBySlug,
 } from "@/lib/content";
 import type { Article, CaseStudy, Script } from "@/lib/content";
-import { cover } from "@/lib/content/images";
+import { cover, COVER_POSITIONS } from "@/lib/content/images";
 import { categoryLabel, topicLabel } from "@/components/content/DispatchCard";
 import { DispatchCard } from "@/components/content/DispatchCard";
 import { ReadingProgressBar } from "@/components/content/ReadingProgressBar";
@@ -302,7 +302,7 @@ export default function ArticlePage({ params }: { params: { slug: string } }) {
             fill
             priority
             sizes="(max-width: 1240px) 100vw, 1240px"
-            className="object-cover grayscale-[10%]"
+            className={`object-cover grayscale-[10%] ${COVER_POSITIONS[article.cover] ?? ""}`}
           />
           <span className="absolute bottom-4 right-4 bg-surface/90 backdrop-blur-md px-3 py-1 border border-outline-variant text-on-surface-variant text-[10px] tracking-widest uppercase">
             Studio Archive &mdash; Plate 08
