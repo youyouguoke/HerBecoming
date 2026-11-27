@@ -41,8 +41,6 @@ export default function CareerPage() {
           primaryCta: { label: "Read Featured Lead", href: "#featured-lead" },
           secondaryCta: { label: "Vocation Matrix", href: "/toolkit#frameworks" },
           coverKey: "career-cover",
-          plateCaption: "Studio Focus Note",
-          plateRef: "“Quiet mastery over frantic momentum.”",
           variant: "landscape",
         },
         stats: [
