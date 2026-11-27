@@ -35,12 +35,6 @@ export default function RelationshipsPage() {
           primaryCta: { label: "Explore Essays", href: "#articles-grid" },
           secondaryCta: { label: "Communication Scripts", href: "/toolkit#scripts" },
           coverKey: "relationships-cover",
-          plateCaption: "Archival Margin Notes",
-          plateRef: "№ 14",
-          quote: {
-            text: "Clarity is never an act of aggression; it is the quietest form of devotion.",
-            source: "Archival Margin Notes · № 14",
-          },
         },
         stats: [
           { value: String(essayCount).padStart(2, "0"), label: "In-Depth Treatises" },
