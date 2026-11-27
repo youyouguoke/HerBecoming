@@ -24,8 +24,11 @@ export function CtaTracker() {
         'a[href^="/mentor"], a[href^="/chat"]'
       ) as HTMLAnchorElement | null;
       if (!anchor) return;
-      const cta = (anchor.textContent || "").trim().replace(/\s+/g, " ").slice(0, 60) || "(no text)";
       const href = anchor.getAttribute("href") || "";
+      const isSuggestedQuestion = href.startsWith("/chat?q=");
+      const cta = isSuggestedQuestion
+        ? "Suggested Question"
+        : (anchor.textContent || "").trim().replace(/\s+/g, " ").slice(0, 60) || "(no text)";
       w.plausible!("Start a Conversation Click", { props: { cta, href } });
     }
 
