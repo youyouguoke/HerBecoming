@@ -15,7 +15,7 @@ const SECTIONS = [
   },
   {
     h: "What it is not",
-    p: "HerBecoming is not a therapy service, not a coaching program, and not a feed engineered to keep you scrolling. It does not sell courses, does not run advertising against your attention, and does not present any single worldview — its own or its source material's — as a law to live by.",
+    p: "HerBecoming is not a therapy service, not a coaching program, and not a feed engineered to keep you scrolling. It does not sell courses, and does not present any single worldview — its own or its source material's — as a law to live by. The site is supported by third-party advertising, kept clearly separate from the editorial layer.",
   },
   {
     h: "Where the content comes from",
