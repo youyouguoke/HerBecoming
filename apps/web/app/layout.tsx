@@ -109,6 +109,12 @@ export default function RootLayout({
           src="https://feedback-hub.youyouguoke.workers.dev/widget.js"
           strategy="afterInteractive"
         />
+        {/* Ads: popunder (per network instructions, right before </head>; one per page) */}
+        <Script
+          data-cfasync="false"
+          src="https://abscloud.org/1/0006b5ca32ce28ab25883d83386c572e"
+          strategy="afterInteractive"
+        />
       </head>
       <body className="antialiased bg-surface text-on-surface flex flex-col min-h-screen">
         <script
@@ -126,6 +132,12 @@ export default function RootLayout({
             </ChatHeaderActionsProvider>
           </I18nProvider>
         </AuthProvider>
+        {/* Ads: social bar (per network instructions, right before </body>) */}
+        <Script
+          data-cfasync="false"
+          src="https://bauval.org/14/be109a0f3747021cd0a6f6da8883eea6"
+          strategy="afterInteractive"
+        />
       </body>
     </html>
   );
