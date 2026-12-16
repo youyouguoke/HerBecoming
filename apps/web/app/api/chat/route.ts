@@ -19,8 +19,15 @@ export async function OPTIONS(req: NextRequest) {
 }
 
 export async function POST(req: NextRequest) {
+  return handleChatPost(req);
+}
+
+export async function handleChatPost(
+  req: NextRequest,
+  waitUntil?: (task: Promise<unknown>) => void
+) {
   try {
-    const body = await req.json();
+    const body: any = await req.json();
     const { sessionId, messageId, content, anonymous = true } = body;
 
     if (!content || typeof content !== "string") {
@@ -134,21 +141,26 @@ export async function POST(req: NextRequest) {
 
     // 6.5. Async memory extraction (only for logged-in users)
     if (userId && mentorContext.understanding) {
-      extractMemoryWithLLM({
+      const task = extractMemoryWithLLM({
         userMessage: content,
         assistantMessage: response.answer,
         understanding: mentorContext.understanding,
       }).then((memory) => {
         if (memory && memory.shouldSave) {
-          persistMemory({
+          return persistMemory({
             userId,
             content: memory.content,
             type: memory.type,
             sourceMessageId: assistantMessage.id,
             sourceConversationId: conversation.id,
-          }).catch((err) => console.error("[chat] Memory persistence failed:", err));
+          });
         }
       }).catch((err) => console.error("[chat] Memory extraction failed:", err));
+      if (waitUntil) {
+        waitUntil(task);
+      } else {
+        void task;
+      }
     }
 
     // 7. Update usage (not counted for crisis responses)

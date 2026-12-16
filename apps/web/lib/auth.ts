@@ -1,8 +1,13 @@
 import NextAuth, { getServerSession } from "next-auth";
+import { getToken } from "next-auth/jwt";
+import { AsyncLocalStorage } from "async_hooks";
 import GoogleProvider from "next-auth/providers/google";
 import { PrismaAdapter } from "@auth/prisma-adapter";
 import { prisma } from "@/lib/db/prisma";
 import { migrateAnonymousSessionToUser } from "@/lib/auth/migrate";
+
+/** Request scope for non-Next runtimes (Cloudflare Workers / Hono). */
+export const authRequestStore = new AsyncLocalStorage<Request>();
 
 console.log("[auth] Loading auth module...");
 console.log("[auth] GOOGLE_CLIENT_ID:", process.env.GOOGLE_CLIENT_ID);
@@ -117,6 +122,25 @@ const handler = NextAuth(authOptions as any);
 export { handler as GET, handler as POST };
 
 export async function auth() {
+  const scopedReq = authRequestStore.getStore();
+  if (scopedReq) {
+    const token = await getToken({
+      req: scopedReq as any,
+      secret: process.env.NEXTAUTH_SECRET,
+      cookieName: "next-auth.session-token",
+      secureCookie: true,
+    });
+    if (!token?.sub) return null;
+    return {
+      user: {
+        id: token.sub,
+        email: token.email as string | undefined,
+        name: token.name as string | undefined,
+        image: token.picture as string | undefined,
+      },
+      expires: token.exp ? new Date(Number(token.exp) * 1000).toISOString() : "",
+    };
+  }
   return getServerSession(authOptions);
 }
 

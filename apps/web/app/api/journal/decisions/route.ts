@@ -40,7 +40,7 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: "Unauthorized" }, { status: 401, headers: corsHeaders(req.headers.get("origin")) });
     }
 
-    const body = await req.json();
+    const body: any = await req.json();
     const {
       title,
       topic,

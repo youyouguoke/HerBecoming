@@ -1,0 +1,13 @@
+name = "herbecoming-api"
+main = "src/index.ts"
+compatibility_date = "2024-12-05"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+NEXTAUTH_URL = "https://api.herbecoming.app"
+KIMI_MODEL = "kimi-for-coding"
+
+# Uncomment ONLY at Phase 4 cutover (after preview-domain verification):
+# routes = [
+#   { pattern = "api.herbecoming.app/*", custom_domain = true }
+# ]

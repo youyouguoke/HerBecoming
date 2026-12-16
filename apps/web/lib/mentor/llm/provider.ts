@@ -7,6 +7,15 @@ export interface LLMProvider {
 }
 
 export function loadKimiConfig(): { baseUrl: string; apiKey: string; model: string } | null {
+  // Worker / serverless: read from environment secrets first.
+  if (process.env.KIMI_BASE_URL && process.env.KIMI_API_KEY) {
+    return {
+      baseUrl: process.env.KIMI_BASE_URL,
+      apiKey: process.env.KIMI_API_KEY,
+      model: process.env.KIMI_MODEL || "kimi-for-coding",
+    };
+  }
+  // Local Node server fallback: hot-reload from openclaw.json.
   try {
     const raw = fs.readFileSync("/root/.openclaw/openclaw.json", "utf8");
     const config = JSON.parse(raw);
