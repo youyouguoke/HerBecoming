@@ -9,117 +9,123 @@ import { migrateAnonymousSessionToUser } from "@/lib/auth/migrate";
 /** Request scope for non-Next runtimes (Cloudflare Workers / Hono). */
 export const authRequestStore = new AsyncLocalStorage<Request>();
 
-console.log("[auth] Loading auth module...");
-console.log("[auth] GOOGLE_CLIENT_ID:", process.env.GOOGLE_CLIENT_ID);
-console.log("[auth] GOOGLE_CLIENT_SECRET length:", process.env.GOOGLE_CLIENT_SECRET?.length);
-console.log("[auth] NEXTAUTH_SECRET length:", process.env.NEXTAUTH_SECRET?.length);
-console.log("[auth] NEXTAUTH_URL:", process.env.NEXTAUTH_URL);
+let cachedOptions: any = null;
 
-const authOptions = {
-  adapter: PrismaAdapter(prisma),
-  providers: [
-    GoogleProvider({
-      clientId: process.env.GOOGLE_CLIENT_ID || "",
-      clientSecret: process.env.GOOGLE_CLIENT_SECRET || "",
-      allowDangerousEmailAccountLinking: true,
-    }),
-  ],
-  session: {
-    strategy: "jwt" as const,
-    maxAge: 30 * 24 * 60 * 60,
-  },
-  logger: {
-    error(code: any, ...args: any[]) {
-      console.error("[auth][ERROR]", code, ...args);
+/** Lazy factory so Worker secrets injected at fetch() time are respected. */
+export function getAuthOptions() {
+  if (cachedOptions) return cachedOptions;
+
+  cachedOptions = {
+    adapter: PrismaAdapter(prisma),
+    providers: [
+      GoogleProvider({
+        clientId: process.env.GOOGLE_CLIENT_ID || "",
+        clientSecret: process.env.GOOGLE_CLIENT_SECRET || "",
+        allowDangerousEmailAccountLinking: true,
+      }),
+    ],
+    session: {
+      strategy: "jwt" as const,
+      maxAge: 30 * 24 * 60 * 60,
     },
-    warn(code: any, ...args: any[]) {
-      console.warn("[auth][WARN]", code, ...args);
+    logger: {
+      error(code: any, ...args: any[]) {
+        console.error("[auth][ERROR]", code, ...args);
+      },
+      warn(code: any, ...args: any[]) {
+        console.warn("[auth][WARN]", code, ...args);
+      },
+      debug(code: any, ...args: any[]) {
+        // silent in production
+      },
     },
-    debug(code: any, ...args: any[]) {
-      // silent in production
-    },
-  },
-  callbacks: {
-    async signIn({ user, account }: any) {
-      console.log("[auth][signIn] user:", user?.id, user?.email);
-      console.log("[auth][signIn] account:", JSON.stringify(account));
-      try {
-        const rawState = account?.state as string | undefined;
-        if (rawState && user.id) {
-          const parsed = JSON.parse(rawState);
-          if (parsed?.anonymousSessionId) {
-            await migrateAnonymousSessionToUser(parsed.anonymousSessionId, user.id);
+    callbacks: {
+      async signIn({ user, account }: any) {
+        try {
+          const rawState = account?.state as string | undefined;
+          if (rawState && user.id) {
+            const parsed = JSON.parse(rawState);
+            if (parsed?.anonymousSessionId) {
+              await migrateAnonymousSessionToUser(parsed.anonymousSessionId, user.id);
+            }
           }
+        } catch (err) {
+          console.error("[auth] Failed to migrate anonymous session:", err);
         }
-      } catch (err) {
-        console.error("[auth] Failed to migrate anonymous session:", err);
-      }
-      return true;
-    },
-    async jwt({ token, user }: any) {
-      if (user) {
-        token.sub = user.id;
-        token.email = user.email;
-        token.name = user.name;
-        token.picture = user.image;
-      }
-      return token;
-    },
-    async session({ session, token }: any) {
-      if (token?.sub) {
-        session.user.id = token.sub;
-      }
-      return session;
-    },
-    async redirect({ url, baseUrl }: any) {
-      // After OAuth callback, always redirect to the frontend
-      // The callbackUrl cookie often gets overwritten to api.herbecoming.app
-      // during the CSRF exchange, so we force redirect to the frontend
-      if (url.startsWith("https://herbecoming.app")) {
-        return url;
-      }
-      // For any other URL (including api.herbecoming.app), go to chat
-      return "https://herbecoming.app/chat";
-    },
-  },
-  trustHost: true,
-  cookies: {
-    sessionToken: {
-      name: "next-auth.session-token",
-      options: {
-        httpOnly: true,
-        sameSite: "lax" as const,
-        path: "/",
-        secure: true,
-        domain: ".herbecoming.app",
+        return true;
+      },
+      async jwt({ token, user }: any) {
+        if (user) {
+          token.sub = user.id;
+          token.email = user.email;
+          token.name = user.name;
+          token.picture = user.image;
+        }
+        return token;
+      },
+      async session({ session, token }: any) {
+        if (token?.sub) {
+          session.user.id = token.sub;
+        }
+        return session;
+      },
+      async redirect({ url, baseUrl }: any) {
+        // After OAuth callback, always redirect to the frontend
+        // The callbackUrl cookie often gets overwritten to api.herbecoming.app
+        // during the CSRF exchange, so we force redirect to the frontend
+        if (url.startsWith("https://herbecoming.app")) {
+          return url;
+        }
+        // For any other URL (including api.herbecoming.app), go to chat
+        return "https://herbecoming.app/chat";
       },
     },
-    callbackUrl: {
-      name: "next-auth.callback-url",
-      options: {
-        httpOnly: true,
-        sameSite: "lax" as const,
-        path: "/",
-        secure: true,
-        domain: ".herbecoming.app",
+    trustHost: true,
+    cookies: {
+      sessionToken: {
+        name: "next-auth.session-token",
+        options: {
+          httpOnly: true,
+          sameSite: "lax" as const,
+          path: "/",
+          secure: true,
+          domain: ".herbecoming.app",
+        },
+      },
+      callbackUrl: {
+        name: "next-auth.callback-url",
+        options: {
+          httpOnly: true,
+          sameSite: "lax" as const,
+          path: "/",
+          secure: true,
+          domain: ".herbecoming.app",
+        },
+      },
+      csrfToken: {
+        name: "next-auth.csrf-token",
+        options: {
+          httpOnly: true,
+          sameSite: "lax" as const,
+          path: "/",
+          secure: true,
+          domain: ".herbecoming.app",
+        },
       },
     },
-    csrfToken: {
-      name: "next-auth.csrf-token",
-      options: {
-        httpOnly: true,
-        sameSite: "lax" as const,
-        path: "/",
-        secure: true,
-        domain: ".herbecoming.app",
-      },
-    },
-  },
-  secret: process.env.NEXTAUTH_SECRET,
-};
+    secret: process.env.NEXTAUTH_SECRET,
+  };
+  return cachedOptions;
+}
 
-const handler = NextAuth(authOptions as any);
-export { handler as GET, handler as POST };
+let cachedHandler: ReturnType<typeof NextAuth> | null = null;
+function getNextAuthHandler() {
+  if (!cachedHandler) cachedHandler = NextAuth(getAuthOptions() as any);
+  return cachedHandler;
+}
+
+export const GET: typeof NextAuth = (...args: any[]) => getNextAuthHandler()(...args);
+export const POST: typeof NextAuth = (...args: any[]) => getNextAuthHandler()(...args);
 
 export async function auth() {
   const scopedReq = authRequestStore.getStore();
@@ -141,7 +147,7 @@ export async function auth() {
       expires: token.exp ? new Date(Number(token.exp) * 1000).toISOString() : "",
     };
   }
-  return getServerSession(authOptions);
+  return getServerSession(getAuthOptions());
 }
 
 export type AuthUser = {

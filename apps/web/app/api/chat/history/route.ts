@@ -1,10 +1,9 @@
-import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db/prisma";
 import { corsHeaders } from "@/lib/cors";
 
-export async function OPTIONS(req: NextRequest) {
-  return new NextResponse(null, { status: 204, headers: corsHeaders(req.headers.get("origin")) });
+export async function OPTIONS(req: Request) {
+  return new Response(null, { status: 204, headers: corsHeaders(req.headers.get("origin")) });
 }
 
 /**
@@ -17,7 +16,7 @@ export async function OPTIONS(req: NextRequest) {
  *   (auth session) ?type=conversations — list user's conversations
  *   (auth session) ?conversationId=...&type=messages — messages for a conversation
  */
-export async function GET(req: NextRequest) {
+export async function GET(req: Request) {
   try {
     const { searchParams } = new URL(req.url);
     const type = searchParams.get("type") || "messages";
@@ -29,7 +28,7 @@ export async function GET(req: NextRequest) {
 
     if (type === "conversations") {
       if (!userId) {
-        return NextResponse.json({ error: "Unauthorized" }, { status: 401, headers: corsHeaders(req.headers.get("origin")) });
+        return Response.json({ error: "Unauthorized" }, { status: 401, headers: corsHeaders(req.headers.get("origin")) });
       }
 
       const conversations = await prisma.conversation.findMany({
@@ -44,12 +43,12 @@ export async function GET(req: NextRequest) {
         },
       });
 
-      return NextResponse.json({ conversations }, { headers: corsHeaders(req.headers.get("origin")) });
+      return Response.json({ conversations }, { headers: corsHeaders(req.headers.get("origin")) });
     }
 
     // type === "messages"
     if (!conversationId) {
-      return NextResponse.json({ error: "Missing conversationId" }, { status: 400, headers: corsHeaders(req.headers.get("origin")) });
+      return Response.json({ error: "Missing conversationId" }, { status: 400, headers: corsHeaders(req.headers.get("origin")) });
     }
 
     const conversation = await prisma.conversation.findUnique({
@@ -57,23 +56,23 @@ export async function GET(req: NextRequest) {
     });
 
     if (!conversation) {
-      return NextResponse.json({ messages: [] }, { headers: corsHeaders(req.headers.get("origin")) });
+      return Response.json({ messages: [] }, { headers: corsHeaders(req.headers.get("origin")) });
     }
 
     // Authorization
     if (conversation.userId) {
       if (conversation.userId !== userId) {
-        return NextResponse.json({ error: "Forbidden" }, { status: 403, headers: corsHeaders(req.headers.get("origin")) });
+        return Response.json({ error: "Forbidden" }, { status: 403, headers: corsHeaders(req.headers.get("origin")) });
       }
     } else if (conversation.anonymousSessionId) {
       if (!sessionId) {
-        return NextResponse.json({ error: "Missing sessionId" }, { status: 400, headers: corsHeaders(req.headers.get("origin")) });
+        return Response.json({ error: "Missing sessionId" }, { status: 400, headers: corsHeaders(req.headers.get("origin")) });
       }
       const anonSession = await prisma.anonymousSession.findUnique({
         where: { fingerprintId: sessionId },
       });
       if (!anonSession || anonSession.id !== conversation.anonymousSessionId) {
-        return NextResponse.json({ error: "Forbidden" }, { status: 403, headers: corsHeaders(req.headers.get("origin")) });
+        return Response.json({ error: "Forbidden" }, { status: 403, headers: corsHeaders(req.headers.get("origin")) });
       }
     }
 
@@ -89,9 +88,9 @@ export async function GET(req: NextRequest) {
       },
     });
 
-    return NextResponse.json({ messages }, { headers: corsHeaders(req.headers.get("origin")) });
+    return Response.json({ messages }, { headers: corsHeaders(req.headers.get("origin")) });
   } catch (error) {
     console.error("[chat/history GET] error:", error);
-    return NextResponse.json({ error: "Internal server error" }, { status: 500, headers: corsHeaders(req.headers.get("origin")) });
+    return Response.json({ error: "Internal server error" }, { status: 500, headers: corsHeaders(req.headers.get("origin")) });
   }
 }

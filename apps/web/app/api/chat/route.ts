@@ -1,4 +1,3 @@
-import { NextRequest, NextResponse } from "next/server";
 import { auth } from "@/lib/auth";
 import { prisma } from "@/lib/db/prisma";
 import { runMentorEngine } from "@/lib/mentor/engine";
@@ -11,19 +10,19 @@ import { nanoid } from "nanoid";
 const DAILY_FREE_LIMIT_ANON = 10;
 const DAILY_FREE_LIMIT_USER=30;
 
-export async function OPTIONS(req: NextRequest) {
-  return new NextResponse(null, {
+export async function OPTIONS(req: Request) {
+  return new Response(null, {
     status: 204,
     headers: corsHeaders(req.headers.get("origin")),
   });
 }
 
-export async function POST(req: NextRequest) {
+export async function POST(req: Request) {
   return handleChatPost(req);
 }
 
 export async function handleChatPost(
-  req: NextRequest,
+  req: Request,
   waitUntil?: (task: Promise<unknown>) => void
 ) {
   try {
@@ -31,7 +30,7 @@ export async function handleChatPost(
     const { sessionId, messageId, content, anonymous = true } = body;
 
     if (!content || typeof content !== "string") {
-      return NextResponse.json({ error: "Missing content" }, { status: 400, headers: corsHeaders(req.headers.get("origin")) });
+      return Response.json({ error: "Missing content" }, { status: 400, headers: corsHeaders(req.headers.get("origin")) });
     }
 
     // Authenticated users can send with userId derived from session.
@@ -40,7 +39,7 @@ export async function handleChatPost(
     const userId = isAuthenticated ? authSession.user.id : undefined;
 
     if (!anonymous && !userId) {
-      return NextResponse.json({ error: "Login required" }, { status: 401, headers: corsHeaders(req.headers.get("origin")) });
+      return Response.json({ error: "Login required" }, { status: 401, headers: corsHeaders(req.headers.get("origin")) });
     }
 
     // 1. Get or create anonymous session
@@ -78,7 +77,7 @@ export async function handleChatPost(
       const message = userId
         ? "You've used your 30 questions for today."
         : "You've used your 10 free questions for today. Sign in to continue.";
-      return NextResponse.json(
+      return Response.json(
         { error: "DAILY_LIMIT_REACHED", message },
         { status: 429, headers: corsHeaders(req.headers.get("origin")) }
       );
@@ -181,7 +180,7 @@ export async function handleChatPost(
       });
     }
 
-    return NextResponse.json(
+    return Response.json(
       {
         ...response,
         conversationId: conversation.id,
@@ -191,7 +190,7 @@ export async function handleChatPost(
     );
   } catch (error) {
     console.error("Chat API error:", error);
-    return NextResponse.json(
+    return Response.json(
       { error: "Internal server error", details: String(error) },
       { status: 500, headers: corsHeaders(req.headers.get("origin")) }
     );
