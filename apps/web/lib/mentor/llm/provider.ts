@@ -51,7 +51,7 @@ class KimiProvider implements LLMProvider {
 
   async generateMentorResponse(ctx: MentorContext): Promise<string> {
     const messages = buildOpenAIMessages(ctx);
-    return this.callMessages(messages, 1024, "");
+    return this.callMessages(messages, 4096, "");
   }
 
   async generateRawText(prompt: string, maxTokens = 1024): Promise<string> {
@@ -92,8 +92,11 @@ class KimiProvider implements LLMProvider {
         throw new Error(`Kimi API error: ${res.status} ${text}`);
       }
 
-      const data = (await res.json()) as { content: { type: string; text: string }[] };
+      const data = (await res.json()) as { content: { type: string; text: string }[]; stop_reason?: string };
       const text = extractTextFromKimiResponse(data);
+      if (!text) {
+        console.warn("Kimi returned empty text:", { stopReason: data.stop_reason, blockTypes: data.content?.map((b) => b.type) });
+      }
       return text;
     } catch (err) {
       console.warn("Kimi API call failed, falling back to mock provider:", err);

@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/db/prisma";
 import { Memory, MemoryType } from "@prisma/client";
 import { getEmbeddingProvider } from "@/lib/mentor/llm/embeddings";
+import { searchMemoryVectors, storeMemoryVector } from "@/lib/mentor/vector-search";
 
 export interface MemoryRetrievalInput {
   userId?: string | null;
@@ -52,56 +53,25 @@ async function retrieveMemoriesByVector(
   provider: { embed(text: string): Promise<number[]> }
 ): Promise<Memory[]> {
   const embedding = await provider.embed(userMessage);
-  const vectorLiteral = `[${embedding.join(", ")}]`;
-
-  // First try vector search for memories with embeddings
-  const vectorRows = await prisma.$queryRawUnsafe<
-    Array<Memory & { distance: number }>
-  >(
-    `
-    SELECT
-      m.id,
-      m."userId",
-      m.type,
-      m.content,
-      m."contentEn",
-      m."sourceMessageId",
-      m."sourceConversationId",
-      m."isArchived",
-      m."isDeleted",
-      m."createdAt",
-      m."updatedAt",
-      m.embedding <-> $1::vector AS distance
-    FROM memories m
-    WHERE m."userId" = $2
-      AND m."isDeleted" = false
-      AND m.embedding IS NOT NULL
-    ORDER BY distance ASC
-    LIMIT $3
-    `,
-    vectorLiteral,
-    userId,
-    topK
-  );
+  const vectorRows = await searchMemoryVectors(userId, embedding, topK);
 
   // If we have enough vector results, return them
   if (vectorRows.length >= topK) {
     return vectorRows;
   }
 
-  // Otherwise, fill with keyword-based search for memories without embeddings
-  const vectorIds = new Set(vectorRows.map(r => r.id));
+  // Otherwise, fill with recent memories without vectors
+  const vectorIds = new Set(vectorRows.map((r) => r.id));
   const remaining = topK - vectorRows.length;
 
-  const keywordMemories = await prisma.memory.findMany({
+  const keywordMemories = (await prisma.memory.findMany({
     where: {
       userId,
       isDeleted: false,
-      embedding: null,
     },
     orderBy: { updatedAt: "desc" },
-    take: remaining,
-  });
+    take: 50,
+  })).filter((m) => !vectorIds.has(m.id)).slice(0, remaining);
 
   return [...vectorRows, ...keywordMemories];
 }
@@ -174,14 +144,7 @@ export async function persistMemory(input: PersistMemoryInput): Promise<Memory |
       const provider = getEmbeddingProvider();
       if (provider.name !== "keyword-fallback") {
         const embedding = await provider.embed(content);
-        const vectorLiteral = `[${embedding.join(", ")}]`;
-
-        // Store embedding via raw SQL because Prisma does not yet support vector columns natively.
-        await prisma.$executeRawUnsafe(
-          `UPDATE memories SET embedding = $1::vector WHERE id = $2`,
-          vectorLiteral,
-          memory.id
-        );
+        await storeMemoryVector(memory.id, userId, embedding);
       }
     } catch (embeddingErr) {
       // Embedding generation failed, but memory was still created

@@ -7,6 +7,16 @@ compatibility_flags = ["nodejs_compat"]
 NEXTAUTH_URL = "https://api.herbecoming.app"
 KIMI_MODEL = "kimi-for-coding"
 
+[[d1_databases]]
+binding = "DB"
+database_name = "herbecoming"
+database_id = "e78c6ef5-b1ee-4cdd-98cf-1bb1e825804e"
+migrations_dir = "migrations"
+
+[[vectorize]]
+binding = "VECTORIZE"
+index_name = "herbecoming-embeddings"
+
 # Uncomment ONLY at Phase 4 cutover (after preview-domain verification):
 # routes = [
 #   { pattern = "api.herbecoming.app/*", custom_domain = true }

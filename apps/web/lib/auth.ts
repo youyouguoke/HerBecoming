@@ -1,4 +1,4 @@
-import NextAuth, { getServerSession } from "next-auth";
+import NextAuth, { getServerSession, type Session } from "next-auth";
 import { getToken } from "next-auth/jwt";
 import { AsyncLocalStorage } from "async_hooks";
 import GoogleProvider from "next-auth/providers/google";
@@ -8,6 +8,18 @@ import { migrateAnonymousSessionToUser } from "@/lib/auth/migrate";
 
 /** Request scope for non-Next runtimes (Cloudflare Workers / Hono). */
 export const authRequestStore = new AsyncLocalStorage<Request>();
+
+function parseCookieHeader(header: string | null): Record<string, string> {
+  const out: Record<string, string> = {};
+  if (!header) return out;
+  for (const part of header.split(";")) {
+    const idx = part.indexOf("=");
+    if (idx > 0) {
+      out[part.slice(0, idx).trim()] = decodeURIComponent(part.slice(idx + 1).trim());
+    }
+  }
+  return out;
+}
 
 let cachedOptions: any = null;
 
@@ -127,11 +139,18 @@ function getNextAuthHandler() {
 export const GET: typeof NextAuth = (...args: any[]) => getNextAuthHandler()(...args);
 export const POST: typeof NextAuth = (...args: any[]) => getNextAuthHandler()(...args);
 
-export async function auth() {
+export type AuthSession = Omit<Session, "user"> & {
+  user: { id: string; name?: string | null; email?: string | null; image?: string | null };
+};
+
+export async function auth(): Promise<AuthSession | null> {
   const scopedReq = authRequestStore.getStore();
   if (scopedReq) {
     const token = await getToken({
-      req: scopedReq as any,
+      req: {
+        headers: scopedReq.headers,
+        cookies: parseCookieHeader(scopedReq.headers.get("cookie")),
+      } as any,
       secret: process.env.NEXTAUTH_SECRET,
       cookieName: "next-auth.session-token",
       secureCookie: true,
@@ -147,7 +166,7 @@ export async function auth() {
       expires: token.exp ? new Date(Number(token.exp) * 1000).toISOString() : "",
     };
   }
-  return getServerSession(getAuthOptions());
+  return getServerSession(getAuthOptions()) as Promise<AuthSession | null>;
 }
 
 export type AuthUser = {

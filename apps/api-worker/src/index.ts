@@ -11,9 +11,13 @@ import {
   OPTIONS as decisionsOptions,
 } from "../../web/app/api/journal/decisions/route";
 import { corsHeaders } from "../../web/lib/cors";
+import { setCloudBindings } from "../../web/lib/db/prisma";
+import type { D1DatabaseBinding, VectorizeIndexBinding } from "../../web/lib/db/d1";
 
 type Bindings = {
-  DATABASE_URL: string;
+  DB: D1DatabaseBinding;
+  VECTORIZE?: VectorizeIndexBinding;
+  DATABASE_URL?: string;
   NEXTAUTH_SECRET: string;
   NEXTAUTH_URL: string;
   GOOGLE_CLIENT_ID: string;
@@ -29,6 +33,7 @@ function syncEnv(env: Bindings) {
   for (const [key, value] of Object.entries(env)) {
     if (typeof value === "string") process.env[key] = value;
   }
+  setCloudBindings({ DB: env.DB, VECTORIZE: env.VECTORIZE });
 }
 
 app.options("/api/*", (c) => {

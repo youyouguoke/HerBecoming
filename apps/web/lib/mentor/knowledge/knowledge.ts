@@ -4,6 +4,7 @@ import {
   EmbeddingProvider,
   getEmbeddingProvider,
 } from "@/lib/mentor/llm/embeddings";
+import { searchKnowledgeVectors } from "@/lib/mentor/vector-search";
 
 export interface KnowledgeRetrievalInput {
   userMessage: string;
@@ -127,99 +128,7 @@ export async function retrieveKnowledgeByVector(
   provider: EmbeddingProvider = getEmbeddingProvider()
 ): Promise<RetrievedKnowledge[]> {
   const embedding = await provider.embed(userMessage);
-  const vectorLiteral = `[${embedding.join(", ")}]`;
-
-  // Use L2 distance via pgvector. Filter by domain and exclude blocked nodes.
-  const rawNodes = await prisma.$queryRawUnsafe<
-    Array<{
-      id: string;
-      domain: string;
-      category: string;
-      title: string;
-      title_en: string | null;
-      core_idea: string;
-      core_idea_en: string | null;
-      mentor_interpretation: string | null;
-      mentor_interpretation_en: string | null;
-      counterpoints: string[];
-      application_contexts: string[];
-      reflection_questions: string[];
-      examples: string[];
-      knowledge_type: string;
-      safety_class: string;
-      evidence_level: string;
-      source_reference: string | null;
-      source_type: string | null;
-      retrieval_count: number;
-      last_retrieved_at: Date | null;
-      created_at: Date;
-      updated_at: Date;
-      distance: number;
-    }>
-  >(
-    `
-    SELECT
-      kn.id,
-      kn.domain,
-      kn.category,
-      kn.title,
-      kn.title_en,
-      kn.core_idea,
-      kn.core_idea_en,
-      kn.mentor_interpretation,
-      kn.mentor_interpretation_en,
-      kn.counterpoints,
-      kn.application_contexts,
-      kn.reflection_questions,
-      kn.examples,
-      kn.knowledge_type,
-      kn.safety_class,
-      kn.evidence_level,
-      kn.source_reference,
-      kn.source_type,
-      kn.retrieval_count,
-      kn.last_retrieved_at,
-      kn.created_at,
-      kn.updated_at,
-      ke.embedding <-> $1::vector AS distance
-    FROM knowledge_embeddings ke
-    JOIN knowledge_nodes kn ON kn.id = ke.knowledge_node_id
-    WHERE kn.domain::text = ANY($2::text[])
-      AND kn.safety_class <> 'DO_NOT_GENERATE'
-    ORDER BY distance ASC
-    LIMIT $3
-    `,
-    vectorLiteral,
-    domains,
-    topK * 2
-  );
-
-  const vectorResults: RetrievedKnowledge[] = rawNodes.map((n) => ({
-    id: n.id,
-    domain: n.domain as any,
-    category: n.category,
-    title: n.title,
-    titleEn: n.title_en,
-    coreIdea: n.core_idea,
-    coreIdeaEn: n.core_idea_en,
-    mentorInterpretation: n.mentor_interpretation,
-    mentorInterpretationEn: n.mentor_interpretation_en,
-    counterpoints: n.counterpoints,
-    applicationContexts: n.application_contexts,
-    reflectionQuestions: n.reflection_questions,
-    examples: n.examples,
-    knowledgeType: n.knowledge_type as any,
-    safetyClass: n.safety_class as any,
-    evidenceLevel: n.evidence_level as any,
-    sourceReference: n.source_reference,
-    sourceType: n.source_type,
-    retrievalCount: n.retrieval_count,
-    lastRetrievedAt: n.last_retrieved_at,
-    createdAt: n.created_at,
-    updatedAt: n.updated_at,
-    score: 1 - Math.min(n.distance, 1), // convert L2 distance to a [0, 1] score
-    relationDepth: 0,
-  }));
+  const vectorResults = await searchKnowledgeVectors(embedding, domains, topK);
 
   // Graph expansion starting from vector results
   const sourceIds = vectorResults.map((r) => r.id);

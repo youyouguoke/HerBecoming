@@ -15,8 +15,6 @@ import {
   RetrievedKnowledge,
 } from "@/lib/mentor/types";
 
-const llm = getLLMProvider();
-
 export interface ChatEngineInput {
   conversationId: string;
   userId?: string | null;
@@ -28,6 +26,7 @@ export async function runMentorEngine(input: ChatEngineInput): Promise<{
   response: ChatResponse;
   mentorContext: MentorContext;
 }> {
+  const llm = getLLMProvider();
   const { conversationId, userId, anonymousSessionId, userMessage } = input;
 
   // 1. Load recent conversation history
