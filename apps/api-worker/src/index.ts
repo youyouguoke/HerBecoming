@@ -12,6 +12,7 @@ import {
 } from "../../web/app/api/journal/decisions/route";
 import { corsHeaders } from "../../web/lib/cors";
 import { setCloudBindings } from "../../web/lib/db/prisma";
+import { handleGoogleCallback, handleGoogleSignIn } from "./google-auth";
 import type { D1DatabaseBinding, VectorizeIndexBinding } from "../../web/lib/db/d1";
 
 type Bindings = {
@@ -117,6 +118,13 @@ async function handleAuthRequest(req: Request) {
 
 app.all("/api/auth/*", async (c) => {
   syncEnv(c.env);
+  const pathname = new URL(c.req.url).pathname;
+  if (pathname === "/api/auth/signin/google") {
+    return handleGoogleSignIn(c.req.raw, c.env);
+  }
+  if (pathname === "/api/auth/callback/google") {
+    return handleGoogleCallback(c.req.raw, c.env);
+  }
   return handleAuthRequest(c.req.raw);
 });
 

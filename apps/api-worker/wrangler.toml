@@ -2,6 +2,10 @@ name = "herbecoming-api"
 main = "src/index.ts"
 compatibility_date = "2024-12-05"
 compatibility_flags = ["nodejs_compat"]
+workers_dev = true
+routes = [
+  { pattern = "api.herbecoming.app", custom_domain = true }
+]
 
 [vars]
 NEXTAUTH_URL = "https://api.herbecoming.app"
@@ -16,8 +20,3 @@ migrations_dir = "migrations"
 [[vectorize]]
 binding = "VECTORIZE"
 index_name = "herbecoming-embeddings"
-
-# Uncomment ONLY at Phase 4 cutover (after preview-domain verification):
-# routes = [
-#   { pattern = "api.herbecoming.app/*", custom_domain = true }
-# ]
