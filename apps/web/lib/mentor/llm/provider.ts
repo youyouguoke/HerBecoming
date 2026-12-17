@@ -235,6 +235,10 @@ export function getLLMProvider(): LLMProvider {
 }
 
 function extractTextFromKimiResponse(data: { content: { type: string; text: string }[] }): string {
+  if (!Array.isArray(data?.content)) {
+    console.warn("[llm] Unexpected response shape:", JSON.stringify(data).slice(0, 300));
+    return "";
+  }
   // Some Kimi responses include `thinking` blocks before text blocks; skip them.
   // Also strip markdown fences (```json ... ```) if the model wraps JSON.
   const text = data.content

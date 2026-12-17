@@ -9,7 +9,7 @@ routes = [
 
 [vars]
 NEXTAUTH_URL = "https://api.herbecoming.app"
-KIMI_MODEL = "kimi-for-coding"
+KIMI_MODEL = "glm-4.7"
 
 [[d1_databases]]
 binding = "DB"
