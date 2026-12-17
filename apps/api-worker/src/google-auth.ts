@@ -67,11 +67,13 @@ export async function handleGoogleSignIn(req: Request, env: GoogleEnv): Promise<
   const url = new URL(req.url);
   let customState = url.searchParams.get("state") || "";
   let callbackUrl = url.searchParams.get("callbackUrl") || "";
+  let wantsJson = false;
 
   if (req.method === "POST") {
     const form = new URLSearchParams(await req.text());
     customState = form.get("state") || customState;
     callbackUrl = form.get("callbackUrl") || callbackUrl;
+    wantsJson = form.get("json") === "true";
   }
 
   const codeVerifier = randomToken(48);
@@ -88,9 +90,14 @@ export async function handleGoogleSignIn(req: Request, env: GoogleEnv): Promise<
   authUrl.searchParams.set("code_challenge", codeChallenge);
   authUrl.searchParams.set("code_challenge_method", "S256");
 
-  return redirect(authUrl.toString(), [
-    serializeCookie(OAUTH_COOKIE, cookiePayload, 600, "api.herbecoming.app"),
-  ]);
+  const oauthCookie = serializeCookie(OAUTH_COOKIE, cookiePayload, 600, "api.herbecoming.app");
+  if (wantsJson) {
+    return Response.json(
+      { url: authUrl.toString() },
+      { status: 200, headers: { "Set-Cookie": oauthCookie, "Cache-Control": "no-store" } }
+    );
+  }
+  return redirect(authUrl.toString(), [oauthCookie]);
 }
 
 export async function handleGoogleCallback(req: Request, env: GoogleEnv): Promise<Response> {

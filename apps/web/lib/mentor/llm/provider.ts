@@ -77,6 +77,8 @@ class KimiProvider implements LLMProvider {
           "Content-Type": "application/json",
           "x-api-key": this.apiKey,
           "anthropic-version": "2023-06-01",
+          "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        ...(process.env.KIMI_RELAY_SECRET ? { "X-Relay-Auth": process.env.KIMI_RELAY_SECRET } : {}),
         },
         body: JSON.stringify({
           model: this.model,

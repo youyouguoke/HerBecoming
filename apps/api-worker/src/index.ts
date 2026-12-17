@@ -26,6 +26,7 @@ type Bindings = {
   KIMI_BASE_URL: string;
   KIMI_API_KEY: string;
   KIMI_MODEL: string;
+  KIMI_RELAY_SECRET?: string;
 };
 
 const app = new Hono<{ Bindings: Bindings }>();
